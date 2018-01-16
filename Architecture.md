@@ -1,10 +1,14 @@
 *The only way to go fast, is to go well.* (Robert Martin)
 
 - Design APIs so, that they can stay untouched forever.
+- Prefer to introduce a new endpoint over changing (and breaking) an existing one.
+- Be conservative in what you do, be liberal in what you accept from others. (Postel's Law)
+- Use consumer-driven contracts.
 - For legacy systems without unit tests first write acceptance tests and then start refactoring with unit tests.
+- *Strangler pattern:* capture and intercept calls to the old system and decide to route either to the legacy or new code.
 - *Partial boundary* is to do all the work necessart to create independently compilable and deployable components, and then simply keep them together in the same component.
 - Passing database rows and tables around the system as object couples the use-cases, business rules and even the UI to the relational structure of the data.
-- Performance is an architectual concern.
+- Performance is an architectural concern.
 - There is no such thing as an object relational mapper (ORM). Reason is simple: Object are not data structures. At least, they are not data structures from their users' point of view. The users of an object cannot see the data, sunce it is all private. Those users see only the public methods of that object. So, from the user's point of view, an object is simply a set of operations.
 - The devil is the implementation details, and it's really easy to fall at the last hurdle if you don't give that some thought, too.
 
@@ -62,10 +66,19 @@
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
 - A microservice for an aggregate (DDD) is a perfect match.
 - Small teams working on small codebasis tend to be more productive.
-- A microservice can be deployed independently of the rest of the system.
+- A microservice can be **deployed independently** of the rest of the system.
 - Think of microservices as a specific approach for SOA.
+- Shared code can create very coupling.
 - Shared libraries are okay for common tasks that are not specific to the business domain.
+- Don't violate DRY within a microservice, but be relaxed about violating DRY across all services.
 - Microservices have all the associated complexities of distributed systems.
+- Keep the middleware (as a message queue) dumb, and keep the smarts in the endpoints.
+- Shared database is a bad idea: allows external parties to view and bind to internal implementation details, and ties consumers to a specific technology choice - we lose both strong cohesion and loose coupling.
+- Event-based collaboration is highly decoupled.
+- Asynchronous programming style is more decoupled and scalable, but increases in complexity.
+- Try to avoid overusing the API Gateway (anti)pattern. Don't put too much logic in it.
+- Implementation of the pattern *backends for frontends* should stay in the services themselves.
+- Prefer choreography over orchestration.
 
 ## Deployment
 - Separate deployment from the domain (as Maven modules: `ear`, `war` etc).
