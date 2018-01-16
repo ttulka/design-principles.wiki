@@ -60,6 +60,7 @@ Principles for building software-as-a-service.
 - Not very Java relevant
 
 13. **Audit**
+- Audit all actions and changes
 
 14. **Security**
 - AuthN/AuthZ
