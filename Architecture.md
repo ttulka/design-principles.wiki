@@ -1,6 +1,9 @@
 - Design APIs so, that they can stay untouched forever.
 - For legacy systems without unit tests first write acceptance tests and then start refactoring with unit tests.
 
+## Microservices
+*Conways's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
+
 ## Clean Code
 - Use `RuntimeException` only. 
 - Create domain-specific exceptions to give a hint to a user of the service.
