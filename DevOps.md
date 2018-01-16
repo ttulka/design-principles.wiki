@@ -9,6 +9,8 @@ DevOps: a working culture where all *product owner*, development, QA, IT operati
 
 ## Learning Culture
 *By removing blame, you remove fear; by removing fear, you enable honesty; and honesty enables prevention.* (Bethany Marci)
+- When engineers make mistakes and feel safe when giving details about it, they are not only willing to be held accountable, they are also enthusiastic in helping the rest of the company avoid the same error in the future.
+- DevOps must allow this sort of innovation and the resulting risks of people making mistakes.
 
 - The most organizations rely on change approvals, the worse their IT performance in terms of both stability an throughput.
 *Ask a programmer to review ten lines of code, he'll find ten issues. Ask him to do five hundred lines, and he'll say it looks good.* (Giray Özil)
@@ -27,10 +29,18 @@ DevOps: a working culture where all *product owner*, development, QA, IT operati
 
 *Paired programmers are 15% slower then two independent individual programmers, while "error-free" code increased from 70% to 85%. Since testing an debugging are often many times more costly than initial programming, this is an impressive result.* (Laurie Williams)
 
-## Ideal Testing Pyramid
+#### Game Day
+Helps teams to simulate and rehearse accidents to give them the ability to practice. First, schedule a catastrophic event, such as the simulated destruction of an entire data center. Then give teams time to prepare, to eliminate all the single points of failure and to create the necessary monitoring procedures, failover procedures etc.
+
+## Testing
+### Ideal Testing Pyramid
 1. Manual testing
 2. Automated GUI tests
 3. Automated API tests
 4. Automated integration tests
 5. Automated component tests
 6. Automated unit tests
+
+## Documentation
+- Instead of putting the expertise into Word documents, transform these documented standards and processes, which encompass the sum of the organization learnings and knowledge, into an **executable** form that makes them easier to reuse.
+- Ensuring that each library has significant amounts of automated tests included means the library becomes *self-documenting* and shows other engineers how to use it.
