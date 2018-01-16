@@ -2,6 +2,11 @@
 
 - Design APIs so, that they can stay untouched forever.
 - For legacy systems without unit tests first write acceptance tests and then start refactoring with unit tests.
+- *Partial boundary* is to do all the work necessart to create independently compilable and deployable components, and then simply keep them together in the same component.
+- Passing database rows and tables around the system as object couples the use-cases, business rules and even the UI to the relational structure of the data.
+- Performance is an architectual concern.
+- There is no such thing as an object relational mapper (ORM). Reason is simple: Object are not data structures. At least, they are not data structures from their users' point of view. The users of an object cannot see the data, sunce it is all private. Those users see only the public methods of that object. So, from the user's point of view, an object is simply a set of operations.
+- The devil is the implementation details, and it's really easy to fall at the last hurdle if you don't give that some thought, too.
 
 ## Clean Architecture
 - A service must get what it needs; example: by image processing must get the image as file or inputstream, not only an id to get the file via a service in a higher layer -> violate clean architecture layers.
@@ -18,6 +23,8 @@
 - Web is a delivery mechanism - an I/O device - and the architecture should treat it as such. The fact that the application is delivered over the web is a detail and should not dominate the system structure.
 - Application screams about the use-cases of the application.
 - Architectures are not (or should not be) about frameworks.
+- In the *Main component* the dependencies should be injected by a dependency injection framework. Then, Main should distribute those dependencies normally, without using the framework.
+- You can use a framework - just don't couple to it.
 
 ### Single Responsibility Principle (SRP)
 - A class should have only a single responsibility.
@@ -53,6 +60,12 @@
 
 ## Microservices
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
+- A microservice for an aggregate (DDD) is a perfect match.
+- Small teams working on small codebasis tend to be more productive.
+- A microservice can be deployed independently of the rest of the system.
+- Think of microservices as a specific approach for SOA.
+- Shared libraries are okay for common tasks that are not specific to the business domain.
+- Microservices have all the associated complexities of distributed systems.
 
 ## Deployment
 - Separate deployment from the domain (as Maven modules: `ear`, `war` etc).
