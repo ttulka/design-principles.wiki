@@ -18,4 +18,4 @@ DevOps: a working culture where all *product owner*, development, QA, IT operati
 - When can we check?
 
 ### Reserve 20 % for non-functional requirements and reducing technical debt
-*When organizations do not pay their "20 % tax", technical debt will increase to the point where an organization inevitably spends all of its cycles paying down the technical debt.*  (Marty Cagan)
+*When organizations do not pay their "20% tax", technical debt will increase to the point where an organization inevitably spends all of its cycles paying down the technical debt.*  (Marty Cagan)
