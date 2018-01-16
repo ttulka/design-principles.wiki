@@ -56,11 +56,17 @@ Principles for building software-as-a-service.
 - Log to the `stdout` and `stderr` - the platform implements them
 
 12. **Admin Processes**
+- Run admin/management tasks as one-off processes
+- Not very Java relevant
 
-1. **Codebase**
-1. **Codebase**
-1. **Codebase**
-1. **Codebase**
+13. **Audit**
+
+14. **Security**
+- AuthN/AuthZ
+
+15. **API First**
+- Design APIs so, that they don't need to be changed over time
+- Avoid API versioning
 
 ## Well-Architected Framework Pillars 
 
