@@ -5,7 +5,7 @@
 - Store config in environment, not in properties files (they're code); use properties (yaml) only to create a hierarchical abstraction.
 - Use a configuration server (as Spring Cloud Config Server).
 
-## Pillars 
+## Well-Architected Framework Pillars 
 
 ### Security
 - Identity and access management
