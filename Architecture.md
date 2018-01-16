@@ -4,10 +4,20 @@
 - For legacy systems without unit tests first write acceptance tests and then start refactoring with unit tests.
 
 ## Clean Architecture
-- UI as a plugin.
 - A service must get what it needs; example: by image processing must get the image as file or inputstream, not only an id to get the file via a service in a higher layer -> violate clean architecture layers.
 - A workaround as a decoupled component, to be removed easily in one step.
-- Application mustn't be aware of the logging implementation, should talk only to an abstraction (like `commons-logging`).
+- Application must not be aware of the logging implementation, should talk only to an abstraction (like `commons-logging`).
+- Software architects are the best programmers, and they continue to take programming tasks.
+- Source code dependencies must point only inward, toward higher-level policies. The name of something declared in an outer circle must not be mentioned by the code in an inner circle.
+- Definition of the data structure is on the calling side if the boundary. Data passed across a boundary is always in the form most convenient for the inner circle.
+- Entity is pure business and *nothing* else.
+- Use-cases depend on Entities; Entities do not depend on Use-cases.
+- Use-case describes *application-specific* business rules as opposed to the Critical Business Rules within the Entities.
+- Use-case does not describe the UI other than to informally specify the data coming in from and coming out through an interface.
+- Input/Output is irrelevant. Consider UI as a plugin.
+- Web is a delivery mechanism - an I/O device - and the architecture should treat it as such. The fact that the application is delivered over the web is a detail and should not dominate the system structure.
+- Application screams about the use-cases of the application.
+- Architectures are not (or should not be) about frameworks.
 
 ### Single Responsibility Principle (SRP)
 - A class should have only a single responsibility.
