@@ -87,6 +87,7 @@ Principles for building software-as-a-service.
 
 ### Reliability
 - What could fail, will fail.
+- Network fails.
 - Instead of bringing the entire system down, each component should be designed to gracefully degrade. For example (Netflix): during traffic surges instead of showing a list of movies personalized to the user, a static content is shown.
 
 #### Reliability Principles
