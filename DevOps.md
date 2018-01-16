@@ -8,6 +8,8 @@ DevOps model encourages the whole team to make decisions and overtake responsibi
 
 - In the absence of improvements, processes don't stay the same - due to chaos and entropy, processes actually degrade over time.
 
+- Strategic goals should speak to where the company is going, and **how** it sees itself as best making its customers happy. May not include technology at all. 
+
 ## Learning Culture
 *By removing blame, you remove fear; by removing fear, you enable honesty; and honesty enables prevention.* (Bethany Marci)
 - When engineers make mistakes and feel safe when giving details about it, they are not only willing to be held accountable, they are also enthusiastic in helping the rest of the company avoid the same error in the future.
