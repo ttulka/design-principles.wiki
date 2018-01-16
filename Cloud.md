@@ -5,6 +5,63 @@
 - Store config in environment, not in properties files (they're code); use properties (yaml) only to create a hierarchical abstraction.
 - Use a configuration server (as Spring Cloud Config Server).
 
+## The Twelve Factors App
+Principles for building software-as-a-service.
+
+1. **Codebase**
+- One mainline in revision control, many deploys
+- No need to recompile the app for different environments
+
+2. **Dependencies**
+- **Explicit** declared and isolated
+- No implicit system-wide packages
+
+3. **Config**
+- Store config in the environment 
+- Anything which differs in the dev/prod environment
+
+4. **Backing Services**
+- Treat backing services as attached resources
+- Reference thru URL, never locally
+- Embedded, without a code-change need
+- Examples: databases, REST-services, SMTP servers, ...
+
+5. **Design, Build, Release, Run**
+- Strictly separate stages
+
+6. **Processes**
+- Execute the app as one or more **stateless** processes
+- Design for failures
+- Shared-nothing architecture
+- Routing
+
+7. **Port Binding**
+- Export services via port-binding
+- Use a port per service
+- Mapping is done by the platform
+
+8. **Concurrency**
+- Ability to horizontal scaling 
+- Scale out via the process model
+
+9. **Disposability**
+- Maximize robustness with fast startup and graceful shutdown
+
+10. **Dev/Prov Parity**
+- Design for continuous delivery
+- Stages as similar as possible
+
+11. **Logs**
+- Treat logs as event streams
+- Log to the `stdout` and `stderr` - the platform implements them
+
+12. **Admin Processes**
+
+1. **Codebase**
+1. **Codebase**
+1. **Codebase**
+1. **Codebase**
+
 ## Well-Architected Framework Pillars 
 
 ### Security
