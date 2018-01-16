@@ -8,7 +8,7 @@
 - Application mustn't be aware of the logging implementation, should talk only to an abstraction (like `commons-logging`).
 
 ## Microservices
-*Conways's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
+*Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
 
 ## Deployment
 - Separate deployment from the domain (as Maven modules: `ear`, `war` etc).
