@@ -41,12 +41,14 @@
 +------+ +------+     +---------------+     +---------------+
        Silo                 Bridge                 Pool
 ```
-### Silo
+**Silo**
 - Isolated
-### Bridge
+
+**Bridge**
 - Hybrid
 - Some layers are isolated, some are shared
-### Pool
+
+**Pool**
 - Shared infrastructure
 
 ### Principles
