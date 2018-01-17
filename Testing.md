@@ -6,3 +6,7 @@
 - `@DisplayName` to name a test.
 - Disabling conditions (instead of `@Ignore`).
 - `TestInfo` parameter to get information about the test within the test itself.
+- `@RepeatedTest` for repeating the test.
+- `@ParametrizedTest` for dynamical parametrization of the test.
+- Extension for Spring framework `@SpringJUnitConfig` allows to use Spring autowiring etc in the unit test.
+- `@DisableIf` disables the test under a condition.
