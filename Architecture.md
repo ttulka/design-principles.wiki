@@ -30,6 +30,8 @@
 - In the *Main component* the dependencies should be injected by a dependency injection framework. Then, Main should distribute those dependencies normally, without using the framework.
 - You can use a framework - just don't couple to it.
 
+![Clean Architecture: Web App](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/clean_architecture_web.jpg)
+
 ### Single Responsibility Principle (SRP)
 - A class should have only a single responsibility.
 - Only one reason for a change.
@@ -61,6 +63,8 @@
 ### Stable Abstractions Principle (SAP)
 - Stable component should also be abstract so that its stability does not prevent it from being extended.
 - Unstable component should be concrete since it its instability allows the concrete code within it to be easily changed.
+
+![Cohesion principles: tension diagram](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/CohesionPrinciplesTensionDiagram.jpg)
 
 ## Microservices
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
