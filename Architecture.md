@@ -13,6 +13,8 @@
 - The devil is the implementation details, and it's really easy to fall at the last hurdle if you don't give that some thought, too.
 
 ## Clean Architecture
+![Clean Architecture](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/CleanArchitecture.png)
+
 - A service must get what it needs; example: by image processing must get the image as file or inputstream, not only an id to get the file via a service in a higher layer -> violate clean architecture layers.
 - A workaround as a decoupled component, to be removed easily in one step.
 - Application must not be aware of the logging implementation, should talk only to an abstraction (like `commons-logging`).
