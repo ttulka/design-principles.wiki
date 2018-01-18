@@ -1,3 +1,5 @@
+*Program testing can be used to show the presence of bugs, but never to show their absence!* (Edsger Dijkstra)
+
 ## Types of Tests
 
 ### Unit Testing
@@ -42,9 +44,9 @@ An end-to-end test verifies that a system meets external requirements and achiev
 - `assertTimeout` checks the timeout was not reached by a call.
 - `@Tag` annotation to compose a custom annotations.
 - `@DisplayName` to name a test.
-- Disabling conditions (instead of `@Ignore`).
+- `@DisableIf` disables the test under a condition.
 - `TestInfo` parameter to get information about the test within the test itself.
 - `@RepeatedTest` for repeating the test.
 - `@ParametrizedTest` for dynamical parametrization of the test.
+- Extensions support - Mocktio, Spring, Cucumber, Selenium, Docker, Android - @ExtendWith(SpringExtension.class)
 - Extension for Spring framework `@SpringJUnitConfig` allows to use Spring autowiring etc in the unit test.
-- `@DisableIf` disables the test under a condition.
