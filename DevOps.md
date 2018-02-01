@@ -10,6 +10,15 @@ DevOps model encourages the whole team to make decisions and overtake responsibi
 
 - Strategic goals should speak to where the company is going, and **how** it sees itself as best making its customers happy. May not include technology at all. 
 
+## Lean Software Development
+1. Eliminate waste (everything what doesn't add a value to the customer is waste).
+1. Learning in small iterations.
+1. Decide as late as possible.
+1. Deliver as fast as possible.
+1. Empower the team (don't see people as resources).
+1. Build integrity in (refactoring).
+1. See the whole (think big, act small, fail fast, learn rapidly).
+
 ## Learning Culture
 *By removing blame, you remove fear; by removing fear, you enable honesty; and honesty enables prevention.* (Bethany Marci)
 - When engineers make mistakes and feel safe when giving details about it, they are not only willing to be held accountable, they are also enthusiastic in helping the rest of the company avoid the same error in the future.
