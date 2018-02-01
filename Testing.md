@@ -51,6 +51,9 @@ An end-to-end test verifies that a system meets external requirements and achiev
 - Extensions support - Mocktio, Spring, Cucumber, Selenium, Docker, Android - @ExtendWith(SpringExtension.class)
 - Extension for Spring framework `@SpringJUnitConfig` allows to use Spring autowiring etc in the unit test.
 
+## Testing microservices
+- Run the tested version of a microservice against the production infrastructure (don't duplicate/simulate all the dependencies for the test).
+
 ## Test anti-patterns
 
 - **Second class citizens**: Test code containing a lot of duplicated code, making it hard to maintain.
