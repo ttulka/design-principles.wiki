@@ -5,3 +5,6 @@
 ## Continuous Integration
 
 ## Continuous Delivery
+
+**Deployment pipeline** - automated implementation of the applications's build, deploy, test, and release process.
+- Every change made to an application's configuration, source code, environment, or data, triggers the creation of a new instance of the pipeline.
