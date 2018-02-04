@@ -56,3 +56,6 @@ Helps teams to simulate and rehearse accidents to give them the ability to pract
 ## Documentation
 - Instead of putting the expertise into Word documents, transform these documented standards and processes, which encompass the sum of the organization learnings and knowledge, into an **executable** form that makes them easier to reuse.
 - Ensuring that each library has significant amounts of automated tests included means the library becomes *self-documenting* and shows other engineers how to use it.
+
+## References
+- Gene Kim, John Willis, Patrick Debois, Jez Humble: The DevOPS Handbook
