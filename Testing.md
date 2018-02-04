@@ -83,3 +83,9 @@ An end-to-end test verifies that a system meets external requirements and achiev
 - **Line hitter**: A test without any kind of real verification of the SUT.
 - **The conjoined twins**: Tests that are called unit tests but are really integration tests since there is no isolation between the SUT and the DOC(s).
 - **The liar**: A test that does not test what was supposed to test.
+
+## References
+
+- https://martinfowler.com/articles/microservice-testing
+- https://martinfowler.com/articles/mocksArentStubs.html
+- Kent Beck: Test Driven Development: By Example
