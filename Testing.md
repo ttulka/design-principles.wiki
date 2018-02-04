@@ -1,5 +1,9 @@
 *Program testing can be used to show the presence of bugs, but never to show their absence!* (Edsger Dijkstra)
 
+- Testing is a cross-functional activity that involves the whole team, and should be done continuously from the beginning of the project.
+- A good automated test suite should give you the confidence necessary to perform refactorings and even rearchitecting of your application knowing that if the tests pass, your application’s behavior really hasn’t been affected.
+- Unit tests, component tests, and deployment tests are written and maintained exclusively by developers.
+
 ## Types of Tests
 
 ### Unit Testing
@@ -38,6 +42,28 @@ An end-to-end test verifies that a system meets external requirements and achiev
 - Rely on infrastructure-as-code for repeatability.
 - Make tests data-independent.
 
+### Acceptance Testing (given-when-then)
+For each story or requirement there is a single canonical path through the application in terms of the actions that the user will perform. This is known as the *happy path*. This is often expressed using the form **Given** [a few important
+characteristics of the state of the system when testing begins], **when** [the user performs some set of actions], **then** [a few important characteristics of the new state of the system] will result.
+- Acceptance tests should be run when your system is in a production-like mode.
+
+## Testing microservices
+- Run the tested version of a microservice against the production infrastructure (don't duplicate/simulate all the dependencies for the test).
+
+## Test Doubles
+- **Dummy objects** are passed around but never actually used. Usually they are just used to fill parameter lists.
+- **Fake objects** actually have working implementations, but usually take some shortcut that makes them not suitable for production. A good example of this is the in-memory database.
+- **Stubs** provide canned answers to the calls made during the test, usually not responding at all to anything outside what’s programmed in for the test.
+- **Spies** are stubs that also record some information based on how they were called. One form of this might be an email service that records how many messages it was sent.
+
+### State Testing
+Classic style of running the code with fake objects and test the expected results.
+- `assertThat("should be one", result, is(1));`
+
+### Mock Testing
+Behavior style of testing when a mock object tests whether an expected life cycle process was run.
+- `verify(mockedList).add(1);`
+
 ## JUnit 5
 - `@Test` methods don't have to `public` anymore.
 - `assertThrows` checks an exception is thrown from a call.
@@ -50,9 +76,6 @@ An end-to-end test verifies that a system meets external requirements and achiev
 - `@ParametrizedTest` for dynamical parametrization of the test.
 - Extensions support - Mocktio, Spring, Cucumber, Selenium, Docker, Android - @ExtendWith(SpringExtension.class)
 - Extension for Spring framework `@SpringJUnitConfig` allows to use Spring autowiring etc in the unit test.
-
-## Testing microservices
-- Run the tested version of a microservice against the production infrastructure (don't duplicate/simulate all the dependencies for the test).
 
 ## Test anti-patterns
 
@@ -89,3 +112,4 @@ An end-to-end test verifies that a system meets external requirements and achiev
 - https://martinfowler.com/articles/microservice-testing
 - https://martinfowler.com/articles/mocksArentStubs.html
 - Kent Beck: Test Driven Development: By Example
+- Jez Humble: Continuous Delivery
