@@ -5,3 +5,7 @@
 - Create domain-specific exceptions to give a hint to a user of the service.
 - Don't use the same code (a method) if it doesn't belong to the same use case (it's better to violate DRY here).
 - *Events* (sender doesn't expect anything particular to happen) vs *Commands* (sender expects something particular to happen) - naming semantic is different here and it's important to be consistent in the system.
+- **Tell, Don't Ask** - as the caller, you should not be making decisions based on the state of the called object that result in you then changing the state of the object. The logic you are implementing is probably the called object’s responsibility, not yours. For you to make decisions outside the object violates its encapsulation.
+
+## References 
+- https://pragprog.com/articles/tell-dont-ask
