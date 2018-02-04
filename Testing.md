@@ -3,6 +3,7 @@
 - Testing is a cross-functional activity that involves the whole team, and should be done continuously from the beginning of the project.
 - A good automated test suite should give you the confidence necessary to perform refactorings and even rearchitecting of your application knowing that if the tests pass, your application’s behavior really hasn’t been affected.
 - Unit tests, component tests, and deployment tests are written and maintained exclusively by developers.
+- Test the code that you change.
 
 ## Types of Tests
 
@@ -19,6 +20,9 @@ An integration test verifies the communication paths and interactions between co
 
 - **Gateway integration tests** (protocol level errors)
 - **Persistence integration tests** (assurance between the schema and the code)
+
+- Isolate access to the external system.
+- Have a configuration setting in your application that makes it talk to a simulated version of the external system.
 
 ### Component Testing
 A component test limits the scope of the exercised software to a portion of the system under test, manipulating the system through internal code interfaces and using test doubles to isolate the code under test from other components.
