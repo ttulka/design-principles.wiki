@@ -4,22 +4,47 @@
 
 ## Continuous Integration
 
-The goal of continuous integration is that the software is in a working state all the time.
+- The goal of CI is that the software is in a working state all the time.
+- CI mainly focuses on development teams.
+- CI is a practice, not a tool.
+- CI server should take no more than a few minutes. We think that ten minutes is about the limit, five minutes is better, and about ninety seconds is ideal.
+- Group your acceptance tests into functional areas.
+- Don’t check in on a broken build.
+- Always run all commit tests locally before committing.
+- Wait for commit tests to pass before moving on.
+- Never go home on a broken build.
+- Always be prepared to revert to the previous revision: If we can’t fix the problem quickly (10 minutes), for whatever reason, we should revert to the previous change-set.
+- Take responsibility for all breakages That result from your changes.
 
 ## Continuous Delivery
 
-**Deployment pipeline** - automated implementation of the applications's build, deploy, test, and release process.
+**Deployment pipeline** - automated implementation (manifestation) of the applications's build, deploy, test, and release process for getting software from version control into the hands of your users.
 - Every change made to an application's configuration, source code, environment, or data, triggers the creation of a new instance of the pipeline (every change is a release candidate).
 - If the release candidate passes all the tests, i can be released (on a button click).
 - Deployment should tend towards being fully automated.
+- If any part of the pipeline fails, stop the line.
 - All aspects of each of your testing, staging, and production environments, specifically the configuration of any third-party elements of your system, should be applied from version control through an automated process.
 - A working software application can be usefully decomposed into four components: executable code, configuration, host environment, and data.
 - Feedback must be received as soon as possible.
 - When something needs doing, it is the responsibility of the whole team to stop what they are doing and decide on a course of action.
 - The earlier you catch defects, the cheaper they are to fix.
 - If testing is left to the end, it will be too late.
+- A new instance of your deployment pipeline is created upon every check-in and, if the first stage passes, results in the creation of a release candidate.
 - Everybody on the delivery team is responsible for the quality of the application all the time.
 - Feature is only done when it is delivering value to users.
+- Prevented from releasing into production builds that are not thoroughly tested and found to be fit for their intended purpose.
+- Releases are automated, they are rapid, repeatable, and reliable.
+- Only build your binaries once, during the commit stage of the build. Every time you compile the code, you run the risk of introducing some difference.
+- The binaries that get deployed into production should be exactly the same as those that went through the acceptance test process.
+- Deploy the same way to every environment to ensure that the build and deployment process is tested effectively.
+- Keep the settings that are unique for each environment separate.
+- It should be possible to consult one single source (a version control repository, a directory service, or a database) to find configuration settings for all your applications in all of your environments.
+- Always roll back either by keeping an old version of the application deployed or by completely redeploying a previous known-good version.
+- It may make sense to have a minipipeline for each component, and then a pipeline that assembles all the components and puts the entire application through acceptance tests, nonfunctional tests, and then deployment to testing, staging, and production environments.
+- The whole pipeline does not need to be implemented at once. It should be implemented incrementally.
+- Deployment pipeline is a living system. As you work continuously to improve your delivery process, you should continue to take care of your deployment pipeline.
+- Ensure the deployment process is idempotent.
+- Use a build master for very large teams. The build master should never be a permanent role.
 
 **Configuration Management** (synonym for version control) - process by which all artifacts relevant to your project, and the relationships between them, are stored, retrieved, uniquely identified, and modified.
 - Create a repository for your organization containing approved versions of libraries to use.
