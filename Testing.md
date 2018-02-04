@@ -41,6 +41,7 @@ An end-to-end test verifies that a system meets external requirements and achiev
 
 ![End-to-End Testing](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/testing_end2end.gif)
 
+- For many systems, some form of manual testing is desirable before release, even when you have a comprehensive set of automated tests.
 - Writing and maintaining end-to-end tests can be very difficult.
 - Write as few end-to-end tests as possible.
 - Rely on infrastructure-as-code for repeatability.
@@ -50,6 +51,7 @@ An end-to-end test verifies that a system meets external requirements and achiev
 For each story or requirement there is a single canonical path through the application in terms of the actions that the user will perform. This is known as the *happy path*. This is often expressed using the form **Given** [a few important
 characteristics of the state of the system when testing begins], **when** [the user performs some set of actions], **then** [a few important characteristics of the new state of the system] will result.
 - The goal of the acceptance test stage is to assert that the system delivers the value the customer is expecting and that it meets the acceptance criteria.
+- Acceptance tests should be expressed in the language of the business (**ubiquitous language**).
 - Acceptance tests should be run when your system is in a production-like mode.
 
 ## Testing microservices
