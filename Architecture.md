@@ -100,3 +100,7 @@
 - In build descriptor (`pom.xml`) mustn't be anything build-not-specific (no IDE configs etc.).
 - Think of a service in Java as a set of abstract classes in one or more JAR files. Think of each new feature or feature extension as another JAR file that contains classes that extend the abstract classes in the first JAR files.
 - Think of the tests as the outermost circle in the architecture. Nothing within the system depends on the tests, and the tests always depend inward on the components of the system.
+
+## References 
+- Robert C. Martin: Clean Architecture
+- Sam Newman: Building Microservices
