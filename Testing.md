@@ -49,6 +49,8 @@ An end-to-end test verifies that a system meets external requirements and achiev
 - Make tests data-independent.
 
 ### Acceptance Testing (given-when-then)
+Acceptance tests are executable specifications of the behavior of the software being developed.
+
 For each story or requirement there is a single canonical path through the application in terms of the actions that the user will perform. This is known as the *happy path*. This is often expressed using the form **Given** [a few important
 characteristics of the state of the system when testing begins], **when** [the user performs some set of actions], **then** [a few important characteristics of the new state of the system] will result.
 - The goal of the acceptance test stage is to assert that the system delivers the value the customer is expecting and that it meets the acceptance criteria.
