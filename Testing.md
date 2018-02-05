@@ -12,6 +12,7 @@ A unit test exercises the smallest piece of testable software in the application
 
 ![Unit Testing](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/testing_unit.gif)
 - Unit testing alone doesn't provide guarantees about the behaviour of the system.
+- Avoid asynchrony in unit tests - Asynchronous behaviors within the scope of a single test case make systems difficult to test.
 
 ### Integration Testing
 An integration test verifies the communication paths and interactions between components to detect interface defects.
