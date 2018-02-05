@@ -1,5 +1,6 @@
 *1. Make it work, 2. Make it right, 3. Make it fast, 4. Make it cheap.* (Kent Beck)
 
+- Before a solution can be found, the source of the problem has to be identified.
 - A method should take as a parameter exactly the same format (datatype) as it uses.
 - Use `RuntimeException` only. 
 - Create domain-specific exceptions to give a hint to a user of the service.
@@ -9,3 +10,4 @@
 
 ## References 
 - https://pragprog.com/articles/tell-dont-ask
+- Jez Humble: Continuous Delivery
