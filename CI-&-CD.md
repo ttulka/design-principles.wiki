@@ -45,6 +45,19 @@
 - Deployment pipeline is a living system. As you work continuously to improve your delivery process, you should continue to take care of your deployment pipeline.
 - Ensure the deployment process is idempotent.
 - Use a build master for very large teams. The build master should never be a permanent role.
+- Focusing too early and too heavily on optimizing the capacity of the application is inefficient, expensive, and rarely delivers a high-performance system.
+- Be able to roll back a deployment in case it goes wrong. Practice your rollback plan.
+- Ensure that the state of your production system, including databases and state held on the filesystem, is backed up before doing a release.
+- Emergency Fixes: Do not, under any circumstances, subvert your process.
+- If the upgrade process fails, the application should automatically revert to the previous version and report the failure to the development team.
+- The application should be able to upgrade from any version to any other version.
+- Test the upgrade process as part of your deployment pipeline.
+
+**Zero-Downtime Releases** (hot deployments) - Decoupling the various parts of the release process so they can happen independently as far as possible.
+
+**Blue-Green Deployments** - Two identical versions of your production environment.
+
+**Canary Releasing** - rolling out a new version of an application to a subset of the production servers to get fast feedback.
 
 **Configuration Management** (synonym for version control) - process by which all artifacts relevant to your project, and the relationships between them, are stored, retrieved, uniquely identified, and modified.
 - Create a repository for your organization containing approved versions of libraries to use.
@@ -54,3 +67,7 @@ can kill a project. It frequently leads to analysis paralysis, in which the prob
 - Passwords and other sensitive information should not be checked in to version control at all.
 - It should always be cheaper to create a new environment than to repair an old one.
 - Production environment should be completely locked down.
+
+## References
+
+- Jez Humble: Continuous Delivery
