@@ -12,6 +12,10 @@
 - There is no such thing as an object relational mapper (ORM). Reason is simple: Object are not data structures. At least, they are not data structures from their users' point of view. The users of an object cannot see the data, sunce it is all private. Those users see only the public methods of that object. So, from the user's point of view, an object is simply a set of operations.
 - The devil is the implementation details, and it's really easy to fall at the last hurdle if you don't give that some thought, too.
 
+**Component** is a reasonably large-scale code structure within an application, with a well-defined API, that could potentially be swapped out for another implementation.
+
+**Module** is a unit of deployment.
+
 ## Clean Architecture
 ![Clean Architecture](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/CleanArchitecture.png)
 
