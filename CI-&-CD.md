@@ -60,6 +60,9 @@
 **Canary Releasing** - rolling out a new version of an application to a subset of the production servers to get fast feedback.
 
 **Configuration Management** (synonym for version control) - process by which all artifacts relevant to your project, and the relationships between them, are stored, retrieved, uniquely identified, and modified.
+
+**Branch by Abstraction** (no branching, still working on mainline) - an alternative to branching when you need to make a large-scale change to an application. Instead of branching, an abstraction layer is created over the piece to be changed. A new implementation is then created in parallel with the existing implementation, and then when it is complete, the original implementation and (optionally) the abstraction layer are removed.
+
 - Create a repository for your organization containing approved versions of libraries to use.
 - The desire to achieve flexibility may lead to the common antipattern of “ultimate configurability” which is, all too frequently, stated as a requirement for software projects. It is at best unhelpful, and at worst, this one requirement
 can kill a project. It frequently leads to analysis paralysis, in which the problem seems so big and so intractable that the team spends all of their time thinking about how to solve it and none of their time actually solving anything. The system becomes so complex to configure that many of the benefits of its flexibility are lost.
@@ -67,6 +70,8 @@ can kill a project. It frequently leads to analysis paralysis, in which the prob
 - Passwords and other sensitive information should not be checked in to version control at all.
 - It should always be cheaper to create a new environment than to repair an old one.
 - Production environment should be completely locked down.
+- Shipping semicompleted functionality along with the rest of your application is a good practice because it means you’re always integrating and testing the entire system as it exists at any time.
+- If other teams are working in the meantime, the merge at the end can be hard—and the bigger the change, the harder it will be. The bigger the apparent reason to branch, the more you shouldn’t branch.
 
 ## References
 
