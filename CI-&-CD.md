@@ -4,6 +4,8 @@
 
 ## Continuous Integration
 
+- Always commit to trunk, and do it at least once a day.
+
 - The goal of CI is that the software is in a working state all the time.
 - CI mainly focuses on development teams.
 - CI is a practice, not a tool.
@@ -64,6 +66,10 @@
 **Canary Releasing** - rolling out a new version of an application to a subset of the production servers to get fast feedback.
 
 **Configuration Management** (synonym for version control) - process by which all artifacts relevant to your project, and the relationships between them, are stored, retrieved, uniquely identified, and modified.
+
+### Branches
+
+- If different members of the team are working on separate branches or streams, then by definition they’re not continuously integrating.
 
 **Branch by Abstraction** (no branching, still working on mainline) - an alternative to branching when you need to make a large-scale change to an application. Instead of branching, an abstraction layer is created over the piece to be changed. A new implementation is then created in parallel with the existing implementation, and then when it is complete, the original implementation and (optionally) the abstraction layer are removed.
 
