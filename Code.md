@@ -1,14 +1,65 @@
 *1. Make it work, 2. Make it right, 3. Make it fast, 4. Make it cheap.* (Kent Beck)
 
 - Before a solution can be found, the source of the problem has to be identified.
-- A method should take as a parameter exactly the same format (datatype) as it uses.
-- Use `RuntimeException` only. 
-- Create domain-specific exceptions to give a hint to a user of the service.
-- Don't use the same code (a method) if it doesn't belong to the same use case (it's better to violate DRY here).
-- *Events* (sender doesn't expect anything particular to happen) vs *Commands* (sender expects something particular to happen) - naming semantic is different here and it's important to be consistent in the system.
-- **Tell, Don't Ask** - as the caller, you should not be making decisions based on the state of the called object that result in you then changing the state of the object. The logic you are implementing is probably the called object’s responsibility, not yours. For you to make decisions outside the object violates its encapsulation.
 - **You Ain’t ’Gonna Need It** (YAGNI) - any behavior we add defensively is potentially wasted effort.
 
+## Clean Code
+- LeBlanc’s law: Later equals never.
+- Most managers want the truth, even when they don’t act like it. Most managers want good code, even when they are obsessing about the schedule. So too it is unprofessional for programmers to bend to the will of managers who don’t understand the risks of making messes.
+- You will not make the deadline by making the mess. Indeed, the mess will slow you down instantly, and will force you to miss the deadline. The only way to make the deadline—the only way to go fast—is to keep the code as clean as possible at all times.
+- Code, without tests, is not clean.
+- Don't use the same code (a method) if it doesn't belong to the same use case (it's better to violate DRY here).
+
+### Naming
+- The name of a variable, function, or class, should tell you why it exists, what it does, and how it is used.
+- Say what you mean. Mean what you say.
+- Single-letter names can ONLY be used as local variables inside short methods. The length of a name should correspond to the size of its scope.
+- It is a bad idea to prefix every class.
+- When constructors are overloaded, use static factory methods with names that describe the arguments.
+
+### Functions
+- Functions should do one thing. Do it well and do it only.
+- Functions should be small.
+- Statements within the function must be all at the same level of abstraction.
+- **Stepdown Rule** - descending one level of abstraction at a time as the list of functions reads itself down.
+- Three arguments (triadic) should be avoided where possible. More than three (polyadic) requires very special justification—and then shouldn’t be used anyway.
+- Flag arguments are ugly (it does one thing if the flag is true and another if the flag is false).
+- When a function seems to need more than two or three arguments, it is likely that some of those arguments ought to be wrapped into a class of their own.
+- A method should take as a parameter exactly the same format (datatype) as it uses.
+- **Command Query Separation** - functions should either do something or answer something, but not both.
+- Returning error codes from command functions is a subtle violation of command query separation - it is better to extract the bodies of the `try` and `catch` blocks out into functions of their own. Functions should do one thing. Error handing is one thing.
+- Keeping functions small, then the occasional multiple `return`, `break`, or `continue` statement does no harm and can sometimes even be more expressive than the *single-entry, single-exit rule*.
+
+### Comments
+- Don’t comment bad code - rewrite it.
+- It is just plain silly to have a rule that says that every function must have a javadoc, or every variable must have a comment.
+
+### Objects and Data Structures
+- Procedural code makes it hard to add new data structures because all the functions must change. OO code makes it hard to add new functions because all the classes must change.
+
+#### The Law of Demeter
+A module should not know about the innards of the objects it manipulates.
+
+*A method f of a class C should only call the methods of these:*
+- *C*
+- *An object created by f*
+- *An object passed as an argument to f*
+- *An object held in an instance variable of*
+
+The method should not invoke methods on objects that are returned by any of the allowed functions. In other words, talk to friends, not to strangers.
+
+#### Objects Cooperation
+- *Events* (sender doesn't expect anything particular to happen) vs *Commands* (sender expects something particular to happen) - naming semantic is different here and it's important to be consistent in the system.
+- **Tell, Don't Ask** - as the caller, you should not be making decisions based on the state of the called object that result in you then changing the state of the object. The logic you are implementing is probably the called object’s responsibility, not yours. For you to make decisions outside the object violates its encapsulation.
+
+### Error Handling
+- Use `RuntimeException` only. 
+- Create domain-specific exceptions to give a hint to a user of the service.
+
+## Functional Programming
+TODO
+
 ## References 
+- Robert C. Martin: Clean Code
 - https://pragprog.com/articles/tell-dont-ask
 - Jez Humble: Continuous Delivery
