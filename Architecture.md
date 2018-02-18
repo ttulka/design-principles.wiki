@@ -112,4 +112,5 @@
 
 ## References 
 - Robert C. Martin: Clean Architecture
+- Robert C. Martin: Clean Code
 - Sam Newman: Building Microservices
