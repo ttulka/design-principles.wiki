@@ -4,7 +4,7 @@
 - **You Ain’t ’Gonna Need It** (YAGNI) - any behavior we add defensively is potentially wasted effort.
 
 ## Clean Code
-- LeBlanc’s law: Later equals never.
+- To write clean code, you must first write dirty code and then clean it (*LeBlanc’s law*: later equals never).
 - Most managers want the truth, even when they don’t act like it. Most managers want good code, even when they are obsessing about the schedule. So too it is unprofessional for programmers to bend to the will of managers who don’t understand the risks of making messes.
 - You will not make the deadline by making the mess. Indeed, the mess will slow you down instantly, and will force you to miss the deadline. The only way to make the deadline—the only way to go fast—is to keep the code as clean as possible at all times.
 - Code, without tests, is not clean.
@@ -30,12 +30,11 @@
 - Returning error codes from command functions is a subtle violation of command query separation - it is better to extract the bodies of the `try` and `catch` blocks out into functions of their own. Functions should do one thing. Error handing is one thing.
 - Keeping functions small, then the occasional multiple `return`, `break`, or `continue` statement does no harm and can sometimes even be more expressive than the *single-entry, single-exit rule*.
 
-### Comments
-- Don’t comment bad code - rewrite it.
-- It is just plain silly to have a rule that says that every function must have a javadoc, or every variable must have a comment.
-
-### Objects and Data Structures
+### Objects, Classes and Data Structures
 - Procedural code makes it hard to add new data structures because all the functions must change. OO code makes it hard to add new functions because all the classes must change.
+- **Single Responsibility Principle (SRP)** - class or module should have one, and only one, reason to change.
+- **Open-Closed Principle (OCP)** - class should be open for extension but closed for modification.
+- Incorporate new features by extending the system, not by making modifications to existing code.
 
 #### The Law of Demeter
 A module should not know about the innards of the objects it manipulates.
@@ -48,13 +47,25 @@ A module should not know about the innards of the objects it manipulates.
 
 The method should not invoke methods on objects that are returned by any of the allowed functions. In other words, talk to friends, not to strangers.
 
-#### Objects Cooperation
+- Data structures with no behavior, then they naturally expose their internal structure, and so *Demeter* does not apply (eg. `String outputDir = ctxt.options.scratchDir.absolutePath;`).
+
+#### Boundaries and Cooperation
 - *Events* (sender doesn't expect anything particular to happen) vs *Commands* (sender expects something particular to happen) - naming semantic is different here and it's important to be consistent in the system.
 - **Tell, Don't Ask** - as the caller, you should not be making decisions based on the state of the called object that result in you then changing the state of the object. The logic you are implementing is probably the called object’s responsibility, not yours. For you to make decisions outside the object violates its encapsulation.
 
 ### Error Handling
 - Use `RuntimeException` only. 
+- Checked exceptions violate the *Open/Closed Principle* (encapsulation is broken because all functions in the path of a throw must know about details of that low-level exception).
 - Create domain-specific exceptions to give a hint to a user of the service.
+- Wrap third-party APIs.
+
+### Concurrency
+- Design of a concurrent algorithm can be remarkably different from the design of a single-threaded system. The decoupling of *what* from *when* usually has a huge effect on the structure of the system.
+- Keep your concurrency-related code separate from other code.
+
+### Comments
+- Don’t comment bad code - rewrite it.
+- It is just plain silly to have a rule that says that every function must have a javadoc, or every variable must have a comment.
 
 ## Functional Programming
 TODO
