@@ -105,6 +105,11 @@
 - Think of a service in Java as a set of abstract classes in one or more JAR files. Think of each new feature or feature extension as another JAR file that contains classes that extend the abstract classes in the first JAR files.
 - Think of the tests as the outermost circle in the architecture. Nothing within the system depends on the tests, and the tests always depend inward on the components of the system.
 
+### EJB and tightly coupling to the application "container"
+- Because of this coupling to the heavyweight container, isolated unit testing is difficult. It is necessary to mock out the container, which is hard, or waste a lot of time deploying EJBs and tests to a real server. 
+- Reuse outside of the EJB architecture is effectively impossible, due to the tight coupling.
+- Even object-oriented programming is undermined. One bean cannot inherit from another bean.
+
 ## References 
 - Robert C. Martin: Clean Architecture
 - Sam Newman: Building Microservices
