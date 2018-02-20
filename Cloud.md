@@ -180,8 +180,8 @@ Lambda Architecture without the batch layer is called *Kappa Architecture*.
 ## Amazon Web Services (AWS)
 
 ## References
-- AWS Well-Architected Framework - https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
-- AWS Serverless Applications Lens - https://d1.awsstatic.com/whitepapers/architecture/AWS-Serverless-Applications-Lens.pdf
+- https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
+- https://d1.awsstatic.com/whitepapers/architecture/AWS-Serverless-Applications-Lens.pdf
 - https://12factor.net
 - Kenny Bastani, Josh Long: Cloud Native Java
 - Tomcy John, Pankaj Misra: Data Lake for Enterprises
