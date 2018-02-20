@@ -155,4 +155,34 @@ Principles for building software-as-a-service.
 
 Lambda Architecture without the batch layer is called *Kappa Architecture*.
 
+## Serverless
+
+- Modularize code into separate functions outside of the handler.
+- Orchestrate the application with state machines (AWS Step Functions), not within the functions (Lambdas) - chaining function executions within the code results in a monolithic and tightly coupled application.
+-  State machines should be used to minimize the amount of custom try/catch, back-off, and retries within your serverless applications.
+- Saga pattern can also be achieved by using state machines, which will decouple and simplify the logic of the application.
+- Reduce costs by implementing the waiting state using state machines.
+- Reduce unnecessary function invocations by leveraging caching when possible at the API level (AWS API Gateway).
+- Lambda environment variables help separate source code from configuration.
+- Establish externalized connection code (such as a connection pool to a relational database) referenced in the Lambda function’s static constructor/initialization code (that is, global scope, outside the handler) to reuse.
+
+### Security
+- Follow least-privileged access and strictly allow only what’s necessary to perform a given operation.
+
+### Deployment
+- Separate API Gateway endpoints, Lambda functions, and state machines for each stage over aliases and versions alone.
+- API Gateway stage variables and Lambda aliases/versions should not be used to separate stages as they can add additional operational and tooling complexity including reduced monitoring visibility as a unit of deployment.
+
+### Testing
+- Integration tests shouldn’t mock services you can’t control, since they may change and may provide unexpected results. These tests are better performed when using real services because they can provide the exact same environment a serverless application would use when processing requests in production.
+- Acceptance or end-to-end tests should be performed without any changes because the primary goal is to simulate end users’ actions through the external interface available to them.
+
 ## Amazon Web Services (AWS)
+
+## References
+- AWS Well-Architected Framework - https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
+- AWS Serverless Applications Lens - https://d1.awsstatic.com/whitepapers/architecture/AWS-Serverless-Applications-Lens.pdf
+- https://12factor.net
+- Kenny Bastani, Josh Long: Cloud Native Java
+- Tomcy John, Pankaj Misra: Data Lake for Enterprises
+- https://martinfowler.com/bliki/DataLake.html
