@@ -1,6 +1,7 @@
 *1. Make it work, 2. Make it right, 3. Make it fast, 4. Make it cheap.* (Kent Beck)
 
 - Before a solution can be found, the source of the problem has to be identified.
+- Always understand one level below your normal abstraction layer.
 - **You Ain’t ’Gonna Need It** (YAGNI) - any behavior we add defensively is potentially wasted effort.
 
 ## Clean Code
@@ -68,9 +69,62 @@ The method should not invoke methods on objects that are returned by any of the 
 - It is just plain silly to have a rule that says that every function must have a javadoc, or every variable must have a comment.
 
 ## Functional Programming
-TODO
+*OO makes code understandable by encapsulating mutable state. FP makes code understandable by minimizing mutable state.* (Michael Feathers)
+
+**Pure function** is one that has no side effects: it references no other mutable class fields, doesn’t set any values other than the return value, and relies only on the parameters for input.
+
+Imperative programming often forces you to complect your tasks so that you can fit them all within a single loop, for efficiency. Functional programming via higher-order functions such as map() and filter() allows you to elevate your level of abstraction, seeing problems with better clarity.
+
+- FP constructs make it easier to reuse code at a more atomic level.
+- FP prefers a few key data structures (such as `list`, `set`, and `map`) with highly optimized operations on those data structures.
+- FP describes programs as expressions and transformations, modeling mathematical formulas, and tries to avoid mutable state.
+
+A common source of confusion in Java is the presence of `null`: is it a legitimate return value or does it represent the absence of a value? In many functional languages (Scala included), that ambiguity is avoided by the `Option` class, which contains either None, indicating no return, or Some, containing the returned values.
+
+One of the advantages of switching from an imperative to a functional style lies in the runtime’s ability to make efficiency decisions for you.
+
+Instead of thinking of a list as indexed slots, think of it as a combination of the first element in the list (the *head*) plus the remainder of the list (the *tail*).
+- Recursion allows you to cede state management to the runtime.
+```groovy
+def filterR(list, pred) {
+  if (list.size() == 0) return list
+  if (pred(list.head()))
+    [] + list.head() + filterR(list.tail(), pred)
+  else
+    filterR(list.tail(), pred)
+}
+```
+
+- Focus on results over steps.
+- Filter/fold rather than iterate.
+
+**Useful Things:** filter, map, reduce and fold (collecting), 
+
+**Closures** allow us to model behavior by encapsulating both code and context into a single construct.
+- Capture the context, not the state.
+
+**Currying** describes the conversion of a multiargument function into a chain of single-argument functions. It describes the transformation process, not the invocation of the converted function. The caller can decide how many arguments to apply, thereby creating a derived function with that smaller number of arguments.
+- Example: the fully curried version of the `process(x, y, z)` function is `process(x)(y)(z)`
+```groovy
+def product = { x, y -> x * y }
+def quadrate = product.curry(4)
+println "4x5: ${quadrate.call(5)}"
+```
+
+**Partial application** describes the conversion of a multiargument function into one that accepts fewer arguments. It partially applies some arguments to a function, returning a function with a signature that consists of the remaining arguments.
+- Example: using partial application for a single argument on `process(x, y, z)` yields a function that accept two arguments: `process(y, z)`
+```groovy
+def adder = { x, y -> x + y}
+def incrementer = adder.curry(1)
+println "increment 7: ${incrementer(7)}" // 8
+```
+
+**Memoization** is a feature built into a programming language that enables automatic caching of recurring function-return values.
+
+**Lazy evaluation** - deferral of expression evaluation for as long as possible.
 
 ## References 
 - Robert C. Martin: Clean Code
+- Neal Ford: Functional Thinking
 - https://pragprog.com/articles/tell-dont-ask
 - Jez Humble: Continuous Delivery
