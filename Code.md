@@ -2,6 +2,7 @@
 
 - Before a solution can be found, the source of the problem has to be identified.
 - Always understand one level below your normal abstraction layer.
+- Evolve your program toward the problem, not the other way around.
 - **You Ain’t ’Gonna Need It** (YAGNI) - any behavior we add defensively is potentially wasted effort.
 
 ## Clean Code
@@ -78,8 +79,35 @@ Imperative programming often forces you to complect your tasks so that you can f
 - FP constructs make it easier to reuse code at a more atomic level.
 - FP prefers a few key data structures (such as `list`, `set`, and `map`) with highly optimized operations on those data structures.
 - FP describes programs as expressions and transformations, modeling mathematical formulas, and tries to avoid mutable state.
+- FP tends to deal with *values*, preferring to react to return values that indicate an error rather than interrupt program flow (throwing an exception is a side effect that causes unusual /exceptional/ program flow).
+```java
+public static Either<Exception, Integer> parseInteger(String s) {
+  if (s.matches("[0-9]+"))
+    return Either.right(Integer.parseInt(s));
+  else 
+    return Either.left(new Exception("Invalid number format."));
+}
+```
+```java
+public static Either<Exception, Integer> divide(int x, int y) {
+  try {
+    return Either.right(x / y);
+  } catch (Exception e) {
+    return Either.left(e); }
+}
+```
+
+- Prefer a few data structures and many operations.
+*It is better to have 100 functions operate on one data structure than 10 functions on 10 data structures.* (Alan Perlis)
 
 A common source of confusion in Java is the presence of `null`: is it a legitimate return value or does it represent the absence of a value? In many functional languages (Scala included), that ambiguity is avoided by the `Option` class, which contains either None, indicating no return, or Some, containing the returned values.
+```java
+public static Option<Double> divide(double x, double y) {
+  if (y == 0)
+    return Option.none();
+  return Option.some(x / y);
+}
+```
 
 One of the advantages of switching from an imperative to a functional style lies in the runtime’s ability to make efficiency decisions for you.
 
@@ -122,6 +150,28 @@ println "increment 7: ${incrementer(7)}" // 8
 **Memoization** is a feature built into a programming language that enables automatic caching of recurring function-return values.
 
 **Lazy evaluation** - deferral of expression evaluation for as long as possible.
+
+### Design Patterns in Functional Languages
+**Template Method**
+```groovy
+def process() {
+  checkCredit?.call()
+  checkInventory?.call()
+  ship?.call()
+}
+```
+**Strategy**
+```java
+MyInterface impl = new MyInterface() {
+  public void process() { ... }
+};
+```
+**Factory and Currying**
+- Use currying to construct specific functions from general ones.
+```groovy
+def adder = { x, y -> x + y}
+def incrementer = adder.curry(1)
+```
 
 ## References 
 - Robert C. Martin: Clean Code
