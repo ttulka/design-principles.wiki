@@ -97,8 +97,10 @@ public static Either<Exception, Integer> divide(int x, int y) {
 }
 ```
 
-- Prefer a few data structures and many operations.
+Web programming is a terrific fit for functional programming: one can view the entire Web as a series of transformations from request to response.
+
 *It is better to have 100 functions operate on one data structure than 10 functions on 10 data structures.* (Alan Perlis)
+- Prefer a few data structures and many operations.
 
 A common source of confusion in Java is the presence of `null`: is it a legitimate return value or does it represent the absence of a value? In many functional languages (Scala included), that ambiguity is avoided by the `Option` class, which contains either None, indicating no return, or Some, containing the returned values.
 ```java
