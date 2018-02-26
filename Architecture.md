@@ -72,6 +72,13 @@
 
 ![Cohesion principles: tension diagram](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/CohesionPrinciplesTensionDiagram.jpg)
 
+## Hexagonal Architecture (Ports and Adapters)
+- Every piece of functionality the application offers is available through an API.
+- The application can be deployed in *headless* mode, so only the API is available, and other programs can make use of its functionality.
+- The application communicates over *ports* to external agencies.
+- For each external device there is an *adapter* that converts the API definition to the signals needed by that device and vice versa (GUI is an example of an adapter). 
+- There will typically be multiple adapters for any one port, for various technologies that may plug into that port.
+
 ## Microservices
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
 - Model around business concepts.
@@ -113,4 +120,5 @@
 ## References 
 - Robert C. Martin: Clean Architecture
 - Robert C. Martin: Clean Code
+- http://alistair.cockburn.us/Hexagonal+architecture
 - Sam Newman: Building Microservices
