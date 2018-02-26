@@ -155,7 +155,9 @@ Principles for building software-as-a-service.
 
 Lambda Architecture without the batch layer is called *Kappa Architecture*.
 
-## Serverless
+## Serverless (FaaS)
+
+**FaaS** is about running backend code without managing your own server systems or your own server applications.
 
 - Modularize code into separate functions outside of the handler.
 - Orchestrate the application with state machines (AWS Step Functions), not within the functions (Lambdas) - chaining function executions within the code results in a monolithic and tightly coupled application.
@@ -189,13 +191,12 @@ Amazon Cognito enables you to save data locally on users' devices, allowing your
 
 *User Pool* is a user directory that you can use to sign up and sign in users and to manage user profiles. User pools also provide tokens for your users when they sign in. You can use these tokens to control access for the user (via your app) to resources such as backend APIs. User pools can contain both native users who sign in directly (i.e., with a username and password stored in the user pool) and federated users who sign in via an external identity provider. 
 
-
-
 ## References
 - https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
 - https://d1.awsstatic.com/whitepapers/architecture/AWS-Serverless-Applications-Lens.pdf
 - https://12factor.net
 - Kenny Bastani, Josh Long: Cloud Native Java
+- https://martinfowler.com/articles/serverless.html
 - Tomcy John, Pankaj Misra: Data Lake for Enterprises
 - https://martinfowler.com/bliki/DataLake.html
 - https://docs.aws.amazon.com/cognito/latest/developerguide
