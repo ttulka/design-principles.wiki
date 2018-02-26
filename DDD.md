@@ -15,10 +15,6 @@
 - Aggregates are chiefly about consistency boundaries and not driven by a desire to design object graphs.
 - Large cluster aggregate will never perform or scale well.
 
--  If instances can be completely replaced,
-it points to the use of a value object rather than an
-entity.
-
 ## References 
 - Vaughn Vernon: Effective Aggregate Design
 - https://lostechies.com/jimmybogard/2014/05/13/a-better-domain-events-pattern
