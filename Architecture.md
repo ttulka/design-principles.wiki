@@ -16,6 +16,12 @@
 
 **Module** is a unit of deployment.
 
+**Service** is an organization of ownership; can be built, deployed and run independently; autonomous, owns all its data, owns it communication contact.
+
+**Layer** is an organization of code; interface -> logic -> resources.
+
+**Tier** is a runtime organization (e.g. gateway tier, backend tier, storage tier).
+
 ## Clean Architecture
 ![Clean Architecture](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/CleanArchitecture.png)
 
