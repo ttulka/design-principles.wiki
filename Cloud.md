@@ -173,6 +173,8 @@ Lambda Architecture without the batch layer is called *Kappa Architecture*.
 - Separate API Gateway endpoints, Lambda functions, and state machines for each stage over aliases and versions alone.
 - API Gateway stage variables and Lambda aliases/versions should not be used to separate stages as they can add additional operational and tooling complexity including reduced monitoring visibility as a unit of deployment.
 
+![Serverless Deployment Best Practices](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/serverless_deployment_best_practices.png)
+
 ### Testing
 - Integration tests shouldn’t mock services you can’t control, since they may change and may provide unexpected results. These tests are better performed when using real services because they can provide the exact same environment a serverless application would use when processing requests in production.
 - Acceptance or end-to-end tests should be performed without any changes because the primary goal is to simulate end users’ actions through the external interface available to them.
