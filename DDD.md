@@ -1,4 +1,4 @@
-
+*Design is how it works.* (Steve Jobs)
 
 ## References 
 - https://lostechies.com/jimmybogard/2014/05/13/a-better-domain-events-pattern
