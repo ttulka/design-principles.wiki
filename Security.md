@@ -1,6 +1,6 @@
 ## HTTP Security
 - **HTTP Basic Auth:** - browser is able to authenticate to a web page using a username and password.
-- **HTTP Digest Auth:** - password is not used directly in the digest, but rather HA1 = MD5(username:realm:password).
+- **HTTP Digest Auth:** - password is not used directly in the digest, but rather `HA1 = MD5(username:realm:password)`.
 
 ### OAuth 2.0
 *The Goal:* Give the client access to the protected resource on behalf of the resource owner.
