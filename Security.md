@@ -13,11 +13,29 @@ OAuth replaces the password-sharing antipattern with a delegation protocol that�
 
 OAuth systems often follow the principle of *TOFU: Trust On First Use*. In a TOFU model, the first time a **security decision needs to be made at runtime**, and there is no existing context or configuration under which the decision can be made, the user is prompted (“Do you want this client to do what it’s asking to do?”).
 
+Components use direct (**back channel**) and indirect (**front channel**) HTTP to communicate with each other.
+
 - OAuth isn’t an authentication protocol, even though it can be used to build one.
 - OAuth doesn’t define a mechanism for user-to-user delegation.
 - OAuth doesn’t define authorization-processing mechanisms.
 - OAuth doesn’t define a token format.
 - OAuth 2.0 defines no cryptographic methods (unlike OAuth 1.0).
+
+**OAuth Access Token** - artifact issued by the authorization server to a client that indicates the rights that the client has been delegated.
+- OAuth tokens are opaque to the client, which means that the client has no need (and often no ability) to look at the token itself.
+- The client’s job is to carry the token, requesting it from the authorization server and presenting it to the protected resource.
+- The authorization server’s job is to issue the token, and the protected resource’s job is to validate the token.
+
+**OAuth Scope** - representation of a set of rights at a protected resource.
+- Scopes are defined by the protected resource, based on the API that it’s offering.
+- *Example:* `read-photo` scope, `read-metadata` scope.
+
+**OAuth Refresh Token** - used by the client to request new access tokens without involving the resource owner.
+- The refresh token is never sent to the protected resource.
+- Access token could stop working for a client at any point => need of a refresh token.
+- Refresh tokens also give the client the ability to down-scope its access (this lets a smart client follow the security principle of least privilege).
+
+**OAuth Authorization Grant** - method for getting a token (the entire OAuth process) - the flow of the OAuth protocol.
 
 ## References
 - Justin Richer, Antonio Sanso: OAuth 2 in Action
