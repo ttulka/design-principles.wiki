@@ -181,6 +181,16 @@ Lambda Architecture without the batch layer is called *Kappa Architecture*.
 
 ## Amazon Web Services (AWS)
 
+### Amazon Cognito
+
+Amazon Cognito lets you easily add user sign-up and sign-in and manage permissions for your mobile and web apps. You can create your own user directory within Amazon Cognito. You can also choose to authenticate users through social identity providers such as Facebook, or Amazon; with SAML identity solutions; or by using your own identity system.
+
+Amazon Cognito enables you to save data locally on users' devices, allowing your applications to work even when the devices are offline. You can then synchronize data across users' devices so that their app experience remains consistent regardless of the device they use.
+
+*User Pool* is a user directory that you can use to sign up and sign in users and to manage user profiles. User pools also provide tokens for your users when they sign in. You can use these tokens to control access for the user (via your app) to resources such as backend APIs. User pools can contain both native users who sign in directly (i.e., with a username and password stored in the user pool) and federated users who sign in via an external identity provider. 
+
+
+
 ## References
 - https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
 - https://d1.awsstatic.com/whitepapers/architecture/AWS-Serverless-Applications-Lens.pdf
@@ -188,3 +198,4 @@ Lambda Architecture without the batch layer is called *Kappa Architecture*.
 - Kenny Bastani, Josh Long: Cloud Native Java
 - Tomcy John, Pankaj Misra: Data Lake for Enterprises
 - https://martinfowler.com/bliki/DataLake.html
+- https://docs.aws.amazon.com/cognito/latest/developerguide
