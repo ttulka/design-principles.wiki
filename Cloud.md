@@ -134,27 +134,6 @@ Principles for building software-as-a-service.
 2. Single database, multiple schemas
 3. Shared database, a single schema (ForeignKey to TenantId)
 
-## DataLake
-- **All** data in one place (as S3)
-- Heterogeneous (schemaless) data in a centralized repository
-- Schema is created on read, not on write
-
-- Data in the DataLake are immutable.
-- DataLake consists from *packages*, packages contain *datasets* (files) and are tagged (metadata).
-
-### DataLake vs. Data Warehouse
-- In a data warehouse data are cleaned by putting them into the warehouse, same schema is then used for all users.
-- DataLake contains all the data in the raw form; schema is create on the fly for the concrete user.
-
-![DataLake vs Data Warehouse](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/DataLakeVsDataWareHouse.png)
-
-### Lambda Architecture
-
-![Lambda Architecture](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/lambda_architecture.png)
-![Lambda Architecture Flow](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/LambdaArchitectureFlow.png)
-
-Lambda Architecture without the batch layer is called *Kappa Architecture*.
-
 ## Serverless (FaaS)
 
 **FaaS** is about running backend code without managing your own server systems or your own server applications.
@@ -180,6 +159,28 @@ Lambda Architecture without the batch layer is called *Kappa Architecture*.
 ### Testing
 - Integration tests shouldn’t mock services you can’t control, since they may change and may provide unexpected results. These tests are better performed when using real services because they can provide the exact same environment a serverless application would use when processing requests in production.
 - Acceptance or end-to-end tests should be performed without any changes because the primary goal is to simulate end users’ actions through the external interface available to them.
+
+## DataLake
+
+- **All** data in one place (as S3)
+- Heterogeneous (schemaless) data in a centralized repository
+- Schema is created on read, not on write
+
+- Data in the DataLake are immutable.
+- DataLake consists from *packages*, packages contain *datasets* (files) and are tagged (metadata).
+
+### DataLake vs. Data Warehouse
+- In a data warehouse data are cleaned by putting them into the warehouse, same schema is then used for all users.
+- DataLake contains all the data in the raw form; schema is create on the fly for the concrete user.
+
+![DataLake vs Data Warehouse](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/DataLakeVsDataWareHouse.png)
+
+### Lambda Architecture
+
+![Lambda Architecture](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/lambda_architecture.png)
+![Lambda Architecture Flow](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/LambdaArchitectureFlow.png)
+
+Lambda Architecture without the batch layer is called *Kappa Architecture*.
 
 ## Amazon Web Services (AWS)
 
