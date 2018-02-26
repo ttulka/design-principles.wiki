@@ -117,8 +117,30 @@
 - Reuse outside of the EJB architecture is effectively impossible, due to the tight coupling.
 - Even object-oriented programming is undermined. One bean cannot inherit from another bean.
 
+## Big Ball of Mud
+*Big Ball of Mud* is haphazardly structured, sprawling, sloppy, duct-tape and bailing wire, spaghetti code jungle.
+
+**Complexity:** One reason for a muddled architecture is that software often reflects the inherent complexity of the application domain.
+**Change:** may cut directly across the grain of fundamental architectural decisions made in the light of the certainty that these new contingencies could never arise.
+**Scale**: Managing a large project is a qualitatively different problem from managing a small one
+
+### Antipatterns (and their solutions)
+
+**Throwaway code (Quick Hack)** - You need an immediate fix for a small problem, or a quick prototype or proof of concept,
+- Produce, by any means available, simple, expedient, disposable code that adequately addresses just the problem at-hand.
+
+**Keep it working** - Maintenance needs have accumulated, but an overhaul is unwise, since you might break the system.
+- Do what it takes to maintain the software and keep it going. 
+
+**Shearing layers** - Different artifacts change at different rates.
+- Factor your system so that artifacts that change at similar rates are together.
+
+**Sweeping it under the rug** - Overgrown, tangled, haphazard spaghetti code is hard to comprehend, repair, or extend, and tends to grow even worse if it is not somehow brought under control.
+- If you can’t easily make a mess go away, at least cordon it off. 
+
 ## References 
 - Robert C. Martin: Clean Architecture
 - Robert C. Martin: Clean Code
 - http://alistair.cockburn.us/Hexagonal+architecture
 - Sam Newman: Building Microservices
+- http://www.laputan.org/mud
