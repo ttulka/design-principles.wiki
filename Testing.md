@@ -123,5 +123,6 @@ Behavior style of testing when a mock object tests whether an expected life cycl
 
 - https://martinfowler.com/articles/microservice-testing
 - https://martinfowler.com/articles/mocksArentStubs.html
+- https://martinfowler.com/articles/practical-test-pyramid.html
 - Kent Beck: Test Driven Development: By Example
 - Jez Humble: Continuous Delivery
