@@ -15,6 +15,9 @@ A unit test exercises the smallest piece of testable software in the application
 ![Unit Testing](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/testing_unit.gif)
 - Unit testing alone doesn't provide guarantees about the behaviour of the system.
 - Avoid asynchrony in unit tests - Asynchronous behaviors within the scope of a single test case make systems difficult to test.
+- Unit tests shouldn't be tied to your implementation too closely.
+- Private methods should generally be considered an implementation detail. That's why you shouldn't even have the urge to test them.
+- Don't test trivial code.
 
 ### Integration Testing
 An integration test verifies the communication paths and interactions between components to detect interface defects.
@@ -26,6 +29,8 @@ An integration test verifies the communication paths and interactions between co
 
 - Isolate access to the external system.
 - Have a configuration setting in your application that makes it talk to a simulated version of the external system.
+- If there's no way to run a third-party service locally you should opt for running a dedicated test instance and point at this test instance when running your integration tests. 
+- Avoid integrating with the real production system in your automated tests.
 
 ### Component Testing
 A component test limits the scope of the exercised software to a portion of the system under test, manipulating the system through internal code interfaces and using test doubles to isolate the code under test from other components.
@@ -49,6 +54,7 @@ An end-to-end test verifies that a system meets external requirements and achiev
 - Write as few end-to-end tests as possible.
 - Rely on infrastructure-as-code for repeatability.
 - Make tests data-independent.
+- Testing your user interface doesn't have to be done in an end-to-end fashion.
 
 ### Acceptance Testing (given-when-then)
 Acceptance tests are executable specifications of the behavior of the software being developed. They should verify that your application delivers value to its users.
