@@ -6,8 +6,14 @@
 - Test the code that you change.
 - The ideal test should be atomic. Having atomic tests means that the order in which they execute does not matter, eliminating a major cause of hard-to-track bugs.
 - Organize tests so that each test’s data is only visible to that test.
+- Readability matters. Duplication is okay, if it improves readability. 
 
-## Types of Tests
+## Test Pyramid
+
+- If a higher-level test spots an error and there's no lower-level test failing, you need to write a lower-level test.
+- Push your tests as far down the test pyramid as you can.
+- Delete high-level tests that are already covered on a lower level (given they don't provide extra value). 
+- Replace higher-level tests with lower-level tests if possible.
 
 ### Unit Testing
 A unit test exercises the smallest piece of testable software in the application to determine whether it behaves as expected.
