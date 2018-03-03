@@ -103,5 +103,17 @@ def adder = { x, y -> x + y}
 def incrementer = adder.curry(1)
 ```
 
+## Actor Model
+- All objects are modeled as independent, computational entities that only respond to the messages received. 
+- There is no shared state between actors.
+- Messages are immutable.
+- Messages are passed between actors asynchronously.
+- Each actor has a queue attached where the incoming messages are enqueued.
+- Messages are picked from the queue and processed by the actor, one at a time.
+- An actor can respond to the received message by sending immutable messages to other actors, creating a new set of actors, updating their own state, or designating the computational logic to be used when the next message arrives (behavior change).
+- Communication between the sender and receiver is decoupled and asynchronous, allowing them to execute in different threads.
+
+
 ## References 
 - Neal Ford: Functional Thinking
+- xxx Akka Essentials
