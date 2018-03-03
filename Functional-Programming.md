@@ -102,3 +102,6 @@ MyInterface impl = new MyInterface() {
 def adder = { x, y -> x + y}
 def incrementer = adder.curry(1)
 ```
+
+## References 
+- Neal Ford: Functional Thinking
