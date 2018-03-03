@@ -130,10 +130,12 @@ def incrementer = adder.curry(1)
 - The smallest unit in the grand scheme of things.
 - Can change their state and behavior based on the message passed.
 
-- The connection wire between the sender sending a message and the receiver actor receiving the message is called the **mailbox**.
+An actor has no defined interface. An actor has no expectation about which messages other components can understand.
+
+The connection wire between the sender sending a message and the receiver actor receiving the message is called the **mailbox**.
 - Every actor is attached to exactly one mailbox.
 
-- Supervisor hierarchies of actors dedicated to lifecycle management of workers and sophisticated error recovery.
+Supervisor hierarchies of actors dedicated to lifecycle management of workers and sophisticated error recovery.
 
 ### Actor System
 - Container that manages the actor behavior, lifecycle, hierarchy, and configuration among other things.
