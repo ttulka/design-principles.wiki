@@ -20,3 +20,4 @@
 - https://lostechies.com/jimmybogard/2014/05/13/a-better-domain-events-pattern
 - https://blog.jayway.com/2013/03/08/aggregates-event-sourcing-distilled
 - https://blog.jayway.com/2013/06/20/dont-publish-domain-events-return-them
+- http://debasishg.blogspot.de/2014/04/functional-patterns-in-domain-modeling.html
