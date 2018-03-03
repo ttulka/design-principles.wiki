@@ -56,7 +56,19 @@ def filterR(list, pred) {
 - Focus on results over steps.
 - Filter/fold rather than iterate.
 
-**Useful Things:** filter, map, reduce and fold (collecting), 
+**Useful Things:** filter, map, reduce and fold (collecting).
+
+**First-class functions** -  The language supports passing functions as arguments to other functions, returning them as the values from other functions, and assigning them to variables or storing them in data structures.
+```python
+def shout(text):
+    return text.upper()
+ 
+print shout('Hello')
+ 
+yell = shout
+ 
+print yell('Hello')
+```
 
 **Closures** allow us to model behavior by encapsulating both code and context into a single construct.
 - Capture the context, not the state.
@@ -103,7 +115,7 @@ def adder = { x, y -> x + y}
 def incrementer = adder.curry(1)
 ```
 
-## Actor Model
+## Actor Programming Model
 - All objects are modeled as independent, computational entities that only respond to the messages received. 
 - There is no shared state between actors.
 - Messages are immutable.
@@ -113,7 +125,23 @@ def incrementer = adder.curry(1)
 - An actor can respond to the received message by sending immutable messages to other actors, creating a new set of actors, updating their own state, or designating the computational logic to be used when the next message arrives (behavior change).
 - Communication between the sender and receiver is decoupled and asynchronous, allowing them to execute in different threads.
 
+### Actor
+- Actor is an independent, concurrent computational entity that responds to messages.
+- The smallest unit in the grand scheme of things.
+- Can change their state and behavior based on the message passed.
+
+- The connection wire between the sender sending a message and the receiver actor receiving the message is called the **mailbox**.
+- Every actor is attached to exactly one mailbox.
+
+- Supervisor hierarchies of actors dedicated to lifecycle management of workers and sophisticated error recovery.
+
+### Actor System
+- Container that manages the actor behavior, lifecycle, hierarchy, and configuration among other things.
 
 ## References 
 - Neal Ford: Functional Thinking
-- xxx Akka Essentials
+- Munish K. Gupta: Akka Essentials
+- R. Roestenburg, R. Bakker: Akka in Action
+- https://deanwampler.github.io/polyglotprogramming/papers/ReactiveDesignLanguagesAndParadigms.pdf
+- https://deanwampler.github.io/polyglotprogramming/papers/HowFPChangesDevPractices.pdf
+- https://en.wikipedia.org/wiki/First-class_function
