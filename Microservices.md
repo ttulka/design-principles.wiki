@@ -21,3 +21,6 @@
 - Implementation of the pattern *backends for frontends* should stay in the services themselves.
 - Prefer choreography over orchestration.
 - Prefer self-contained deployable microservices as artifacts.
+
+## References 
+- Sam Newman: Building Microservices
