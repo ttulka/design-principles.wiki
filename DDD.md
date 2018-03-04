@@ -1,5 +1,45 @@
 *Design is how it works.* (Steve Jobs)
 
+## Core Domain
+**Problem domain** refers to the subject area for which you are building software.
+- Software projects fail when you don’t understand the business domain you are working within well enough.
+- A lack of focus on a shared language and knowledge of the problem domain results in a codebase that works but does not reveal the intent of the business.
+- Complexities of the problem domain are often mixed with the accidental complexities of the technical solution -> *Big Ball of Mud*.
+- Entire experience can be frustrating for the business that saw a great return on investment (ROI) in terms of features and speed of delivery at the beginning but over time, even with additional investment in resources.
+- To avoid accidental technical complexity the model is kept isolated from infrastructure code.
+
+DDD stresses the importance of collaboration between the development teams and business experts to produce useful models to solve problems.
+- Knowledge crunching is an ongoing process.
+- It’s important to ensure that communication between teams always occurs for knowledge and skill‐sharing benefits.
+
+You are the enabler. Don’t blindly follow the user’s requirements. Business users may not be able to write effective features or effectively express goals. You must share and understand the underlying vision and be aware of what the business is trying to achieve so you can offer real business value.
+
+### Ubiquitous Language (UL)
+Expression language of the shared understanding.
+- UL must be made explicit and be used when describing the domain model and problem domain. 
+- UL should be used in the code implementation of the model, with the same terms and concepts used as class names, properties, and method names.
+- Invest in your problem by giving yourself time to think.
+
+The team members must communicate with each other using the UL. The development team must use it in code, and the domain experts must use it when talking to the team.
+- Talk only in business terms; don’t get technical.
+
+### Anticorruption layer
+Wraps the communication with legacy or third‐party code to protect the integrity of a bounded context.
+
+### Model-Driven Design
+A domain model is not a model of real life; it is a system of abstractions on reality, an interpretation that only includes aspects of the problem domain that are prevalent to solving specific business use cases.
+- Any changes from a business perspective need to be reflected in the code model.
+- The code *is* the model; the code *is* the truth.
+
+### Bounded Context
+Models are defined based on team structure, ambiguity in language, business process alignment, or physical deployment.
+- Names can have different meanings in different contexts.
+- Ideally there would be a one‐to‐one mapping between models and subdomains, but this is not always the case.
+- Subdomain could contain more than a single model and a model could span more than a single subdomain.
+
+Bounded contexts combine at run time to carry out full use cases, so teams need a big‐picture understanding of how their bounded context(s) fit into the wider system.
+- Retain some communication between teams.
+
 ## Entity
 
 ## Value Object
