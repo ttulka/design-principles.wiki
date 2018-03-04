@@ -1,5 +1,10 @@
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
 
+## Architecture of Microservices
+
+- Think of microservices as a specific approach for SOA.
+- The architectural decisions here shouldn’t be made by the individual developer who is building a microservice, but should be part of the architectural design of the microservice ecosystem as a whole.
+
 - Model around business concepts.
 - Consider starting monolithic first and break things out when they are stable.
 - Adopt a culture of automation.
@@ -7,12 +12,43 @@
 - Decentralize all the things.
 - A microservice for an aggregate (DDD) is a perfect match.
 - Small teams working on small codebasis tend to be more productive (two-pizza teams).
-- A microservice can be **deployed independently** of the rest of the system.
-- Think of microservices as a specific approach for SOA.
+
+### Layers
+
+#### Hardware Layer
+- The physical servers (owned by the company or rented from cloud providers)
+- Databases (dedicated and/or shared)
+- The operating system
+- Resource isolation and abstraction
+- Configuration management
+- Logging and monitoring
+
+#### Communication Layer
+- Network
+- DNS
+- Endpoints
+- Messaging
+- Service registry & Service discovery
+- Load balancing
+
+#### Application Platform Layer
+- Self-service internal development tools
+- Development environment
+- Test, package, build, and release tools
+- Deployment pipeline
+- Microservice-level logging and monitoring
+
+#### Microservice Layer
+- The microservices
+- All microservice-specific configurations
+
+## Implementing Microservices
 - Shared code can create very coupling.
 - Shared libraries are okay for common tasks that are not specific to the business domain.
 - Don't violate DRY within a microservice, but be relaxed about violating DRY across all services.
 - Microservices have all the associated complexities of distributed systems.
+- There is no one “best” language to write a microservice in, but there are languages that are better suited than others to certain types of microservices.
+
 - Keep the middleware (as a message queue) dumb, and keep the smarts in the endpoints.
 - Shared database is a bad idea: allows external parties to view and bind to internal implementation details, and ties consumers to a specific technology choice - we lose both strong cohesion and loose coupling.
 - Event-based collaboration is highly decoupled.
@@ -20,7 +56,23 @@
 - Try to avoid overusing the API Gateway (anti)pattern. Don't put too much logic in it.
 - Implementation of the pattern *backends for frontends* should stay in the services themselves.
 - Prefer choreography over orchestration.
+
+## Deploying Microservices
+- A microservice can be **deployed independently** of the rest of the system.
 - Prefer self-contained deployable microservices as artifacts.
+- Treat staging and production as separate “deployments” or “phases” of the same microservice.
+- Avoid versioning microservices and endpoints (Microservices should be treated as living, changing things, not static releases or libraries).
+- Run health checks on a separate channel (“200 OK” on a `/health` endpoint).
+- Avoid single points of failure.
+
+**Full staging** - No communication between production and staging.
+- Coordinate and/or schedule deployments to staging to avoid the deployment of one service breaking the staging environment for all other related services.
+**Partial staging** - Microservices have their own staging environment, they communicate with the upstream clients and downstream dependencies that are running in production.
+- Production services can easily be taken down by bad staging deploys.
+
+**Resiliency testing**: code testing, load testing, chaos testing.
+- Chaos testing is best provided as a service, and not implemented in various ad hoc manners across development teams.
 
 ## References 
 - Sam Newman: Building Microservices
+- Susan J. Fowler: Production‑Ready Microservices
