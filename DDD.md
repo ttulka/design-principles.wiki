@@ -60,6 +60,16 @@ Value objects represent the elements or concepts of your domain that are known o
 - If instances can be completely replaced, it points to the use of a value object rather than an entity.
 - *Example:* money.
 
+#### Characteristics
+- identity-less
+- attribute-based equality
+- behavior-rich
+- immutable
+- cohesive
+- combinable
+- self-validating
+- testable
+
 ### Aggregate
 
 **Invariant** is a business rule then must always be consistent.
