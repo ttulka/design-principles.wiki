@@ -85,30 +85,6 @@
 - For each external device there is an *adapter* that converts the API definition to the signals needed by that device and vice versa (GUI is an example of an adapter). 
 - There will typically be multiple adapters for any one port, for various technologies that may plug into that port.
 
-## Microservices
-*Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
-- Model around business concepts.
-- Consider starting monolithic first and break things out when they are stable.
-- Adopt a culture of automation.
-- Hide internal implementation details.
-- Decentralize all the things.
-- A microservice for an aggregate (DDD) is a perfect match.
-- Small teams working on small codebasis tend to be more productive (two-pizza teams).
-- A microservice can be **deployed independently** of the rest of the system.
-- Think of microservices as a specific approach for SOA.
-- Shared code can create very coupling.
-- Shared libraries are okay for common tasks that are not specific to the business domain.
-- Don't violate DRY within a microservice, but be relaxed about violating DRY across all services.
-- Microservices have all the associated complexities of distributed systems.
-- Keep the middleware (as a message queue) dumb, and keep the smarts in the endpoints.
-- Shared database is a bad idea: allows external parties to view and bind to internal implementation details, and ties consumers to a specific technology choice - we lose both strong cohesion and loose coupling.
-- Event-based collaboration is highly decoupled.
-- Asynchronous programming style is more decoupled and scalable, but increases in complexity.
-- Try to avoid overusing the API Gateway (anti)pattern. Don't put too much logic in it.
-- Implementation of the pattern *backends for frontends* should stay in the services themselves.
-- Prefer choreography over orchestration.
-- Prefer self-contained deployable microservices as artifacts.
-
 ## Deployment
 - Separate deployment from the domain (as Maven modules: `ear`, `war` etc).
 - Installer is a kind of deployment, must be stupid.
@@ -131,7 +107,6 @@
 **Scale**: Managing a large project is a qualitatively different problem from managing a small one
 
 ### Antipatterns (and their solutions)
-
 **Throwaway code (Quick Hack)** - You need an immediate fix for a small problem, or a quick prototype or proof of concept,
 - Produce, by any means available, simple, expedient, disposable code that adequately addresses just the problem at-hand.
 
