@@ -64,6 +64,8 @@
 - Avoid versioning microservices and endpoints (Microservices should be treated as living, changing things, not static releases or libraries).
 - Run health checks on a separate channel (“200 OK” on a `/health` endpoint).
 - Avoid single points of failure.
+- Avoid adding debugging logs in code that will be deployed to production — such logs are very costly.
+- Alerts must be set up for all key metrics.
 
 **Full staging** - No communication between production and staging.
 - Coordinate and/or schedule deployments to staging to avoid the deployment of one service breaking the staging environment for all other related services.
