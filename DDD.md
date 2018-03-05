@@ -11,7 +11,7 @@ The real value of DDD: **collaboration, communication, and context**.
 - Entire experience can be frustrating for the business that saw a great return on investment (ROI) in terms of features and speed of delivery at the beginning but over time, even with additional investment in resources.
 - To avoid accidental technical complexity the model is kept isolated from infrastructure code.
 
-DDD stresses the importance of collaboration between the development teams and business experts to produce useful models to solve problems.
+DDD stresses the importance of **collaboration between the development teams and business experts** to produce useful models to solve problems.
 - Knowledge crunching is an ongoing process.
 - Problems are solved not only in code but through collaboration, communication, and exploration with domain experts. 
 - Developers should not be judged on how quickly they can churn out code; they must be judged on how they solve problems.
@@ -20,7 +20,7 @@ DDD stresses the importance of collaboration between the development teams and b
 You are the enabler. Don’t blindly follow the user’s requirements. Business users may not be able to write effective features or effectively express goals. You must share and understand the underlying vision and be aware of what the business is trying to achieve so you can offer real business value.
 
 ### Ubiquitous Language (UL)
-Expression language of the shared understanding.
+Expression language of the **shared understanding**.
 - UL must be made explicit and be used when describing the domain model and problem domain. 
 - UL should be used in the code implementation of the model, with the same terms and concepts used as class names, properties, and method names.
 - Invest in your problem by giving yourself time to think.
@@ -29,10 +29,10 @@ The team members must communicate with each other using the UL. The development 
 - Talk only in business terms; don’t get technical.
 
 ### Anticorruption layer
-Wraps the communication with legacy or third‐party code to protect the integrity of a bounded context.
+Wraps the communication with legacy or third‐party code to **protect the integrity** of a bounded context.
 
 ### Model-Driven Design
-A domain model is not a model of real life; it is a system of abstractions on reality, an interpretation that only includes aspects of the problem domain that are prevalent to solving specific business use cases.
+A domain model is not a model of real life; it is a system of **abstractions on reality**, an interpretation that only includes aspects of the problem domain that are prevalent to solving specific **business use cases**.
 - Any changes from a business perspective need to be reflected in the code model.
 - The code *is* the model; the code *is* the truth.
 
@@ -53,8 +53,12 @@ An entity represents a concept in your domain that is defined by its **identity*
 - Identity remains fixed throughout its lifecycle, its attributes may change.
 - *Example:* a product.
 
+Entities should be **behavior oriented**.
+- Expose expressive methods that communicate domain behaviors instead of exposing state (“Tell Don’t Ask”).
+- Be wary of exposing getters and extremely sensitive to exposing setters (making them public).
+
 ### Value Object
-Value objects represent the elements or concepts of your domain that are known only by their characteristics - their **attributes** determine their identity.
+Value objects represent the elements or concepts of your domain that are known only by their characteristics - their **attributes determine their identity**.
 - Always associated with another object.
 - Can never alter their state.
 - If instances can be completely replaced, it points to the use of a value object rather than an entity.
@@ -71,6 +75,10 @@ Value objects represent the elements or concepts of your domain that are known o
 - testable
 
 ### Aggregate
+Aggregate pattern to ensure consistency and to define **transactional concurrency boundaries** for object graphs.
+
+- Any changes to objects in the aggregate need to come through the root.
+- The root encapsulates the data of the aggregate and only exposes behaviors to change it.
 
 **Invariant** is a business rule then must always be consistent.
 
@@ -79,6 +87,36 @@ Value objects represent the elements or concepts of your domain that are known o
 - User interface should concentrate each request to execute a single command on just one aggregate instance.
 - Aggregates are chiefly about consistency boundaries and not driven by a desire to design object graphs.
 - Large cluster aggregate will never perform or scale well.
+
+### Repository
+The repository is the mechanism that you should use to **retrieve and persist aggregates**.
+- Because an aggregate is treated as an atomic unit, you should **not** be able to persist changes to an aggregate without persisting the entire aggregate.
+
+### Factory
+If the **creation of an entity or a value object** is sufficiently complex, you should delegate the construction to a factory.
+
+**Static factory method** - for wrapping the complexities of object construction behind a simpler, more expressive interface.
+
+### Domain Service
+Domain services encapsulate **domain logic** and concepts that are not naturally modeled as value objects or entities.
+- No identity or state.
+- Orchestrate business logic using entities and value objects.
+
+Domain services represent concepts that exist within the problem domain, their interface lives in the domain model.
+- In opposite, **application services** do not represent domain concepts, and they don’t contain business rules.
+- *Application services* live in the service layer and deal will pulling together infrastructural concerns, like 
+transactions, to carry out full business use cases.
+```java 
+// Application Service
+public class MultiMemberInsurancePremium {
+  
+}
+```
+
+### Domain Events
+Domain events signify something that **has happened** in the problem domain that the business cares about.
+
+You can use events to record **changes to a model** or as a form of **communication across aggregates**.
 
 ## Domain Specific Language (DSL)
 A DSL is a programming language that is specific to the domain.
