@@ -102,14 +102,26 @@ Domain services encapsulate **domain logic** and concepts that are not naturally
 - No identity or state.
 - Orchestrate business logic using entities and value objects.
 
+#### Domain services vs. Application services
 Domain services represent concepts that exist within the problem domain, their interface lives in the domain model.
 - In opposite, **application services** do not represent domain concepts, and they don’t contain business rules.
 - *Application services* live in the service layer and deal will pulling together infrastructural concerns, like 
 transactions, to carry out full business use cases.
 ```java 
-// Application Service
-public class MultiMemberInsurancePremium {
+// application service
+public class InsurancePremium {
+  private PolicyRepository policyRepository;
+
+  // domain service
+  private PremiumCalculator calculator;
+
+  public InsurancePremium(PolicyRepository policyRepository, PremiumCalculator calculator) { 
+    this.calculator = calculator;
+    this.policyRepository = policyRepository; }
   
+  public Quote getQuote(int policyId) {
+    Policy policy = policyRepository.get(policyId);
+    return calculator.calculateQuote(policy); /* pass entity into domain service */  }
 }
 ```
 
