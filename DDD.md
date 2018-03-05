@@ -130,6 +130,14 @@ Domain events signify something that **has happened** in the problem domain that
 
 You can use events to record **changes to a model** or as a form of **communication across aggregates**.
 
+**Internal events** are internal to a domain model–they are not shared between bounded contexts.
+- Because internal events are limited in scope to a single bounded context, it is okay to put domain objects on them.
+
+**External events** tend to be flat in structure, exposing just a few properties.
+- External events need to be versioned to avoid breaking changes.
+
+![Domain Events](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/DomainEvents-ExternalVsInternal.png)
+
 ## Domain Specific Language (DSL)
 A DSL is a programming language that is specific to the domain.
 
