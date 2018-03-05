@@ -130,6 +130,9 @@ def incrementer = adder.curry(1)
 - The smallest unit in the grand scheme of things.
 - Can change their state and behavior based on the message passed.
 
+When a mutation is required, a message is sent to the actor, which performs all such changes sequentially, thereby avoiding synchronization problems.
+A similar model is to allow multiple actors to modify the same state, but only one at a time. A special “semaphore” message is exchanged that tells the receiver that it is safe to modify the state. When finished, the semaphore is sent to another actor.
+
 An actor has no defined interface. An actor has no expectation about which messages other components can understand.
 
 The connection wire between the sender sending a message and the receiver actor receiving the message is called the **mailbox**.
@@ -140,8 +143,41 @@ Supervisor hierarchies of actors dedicated to lifecycle management of workers an
 ### Actor System
 - Container that manages the actor behavior, lifecycle, hierarchy, and configuration among other things.
 
+```java
+public class AkkaActorExample {
+  // server code
+  static class MemoryActor extends UntypedActor {
+    final Map<String,Date> seen = new HashMap<String,Date>();
+
+    public void onReceive(Object messageObject) {
+      String message = messageObject.toString(); // simplifying assumption
+      if (message.equals("DUMP")) {
+        getContext().replySafe(seen.toString());
+      } else {
+        Date date = new Date();
+        seen.put(message.toString(), date);
+        getContext().replySafe("'" + message + "' recorded at " + date);
+      }
+    }
+  } 
+
+  public static void main(String[] args) {
+    ActorRef remActor = Actors.actorOf(MemoryActor.class).start();
+    for (String arg: args) {
+      // client code
+      Object response = remActor.sendRequestReply(arg);
+      System.out.println("Reply received: "+response);
+    }
+    Object response = remActor.sendRequestReply("DUMP");
+    System.out.println("Dump of remembered strings: "+response);
+    System.exit(0);
+  }
+}
+```
+
 ## References 
 - Neal Ford: Functional Thinking
+- Dean Wampler: Functional Programming for Java Developers
 - Munish K. Gupta: Akka Essentials
 - R. Roestenburg, R. Bakker: Akka in Action
 - https://deanwampler.github.io/polyglotprogramming/papers/ReactiveDesignLanguagesAndParadigms.pdf
