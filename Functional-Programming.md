@@ -147,7 +147,7 @@ Supervisor hierarchies of actors dedicated to lifecycle management of workers an
 public class AkkaActorExample {
   // server code
   static class MemoryActor extends UntypedActor {
-    final Map<String,Date> seen = new HashMap<String,Date>();
+    final Map<String, Date> seen = new HashMap<String, Date>();
 
     public void onReceive(Object messageObject) {
       String message = messageObject.toString(); // simplifying assumption
@@ -166,10 +166,10 @@ public class AkkaActorExample {
     for (String arg: args) {
       // client code
       Object response = remActor.sendRequestReply(arg);
-      System.out.println("Reply received: "+response);
+      System.out.println("Reply received: " + response);
     }
     Object response = remActor.sendRequestReply("DUMP");
-    System.out.println("Dump of remembered strings: "+response);
+    System.out.println("Dump of remembered strings: " + response);
     System.exit(0);
   }
 }
