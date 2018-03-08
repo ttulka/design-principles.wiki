@@ -1,4 +1,4 @@
-## Reactive programming
+## Reactive Programming Model
 **Reactive programming** is a subset of asynchronous programming and a paradigm where the availability of new information drives the logic forward rather than having control flow driven by a thread-of-execution.
 
 Reactive programming supports decomposing the problem into multiple discrete steps where each can be executed in an asynchronous and non-blocking fashion, and then be composed to produce a workflow—possibly unbounded in its inputs or outputs.
@@ -122,3 +122,6 @@ public class VlingoExampleTest {
 - R. Roestenburg, R. Bakker: Akka in Action
 - https://forcomprehension.com/2018/01/26/vlingo-actors-tutorial-1
 - https://www.oreilly.com/ideas/reactive-programming-vs-reactive-systems
+- https://www.reactivemanifesto.org
+- http://www.reactive-streams.org
+- https://docs.oracle.com/javase/9/docs/api/java/util/concurrent/Flow.html
