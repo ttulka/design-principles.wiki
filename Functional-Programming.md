@@ -118,8 +118,6 @@ def incrementer = adder.curry(1)
 ## References 
 - Neal Ford: Functional Thinking
 - Dean Wampler: Functional Programming for Java Developers
-- Munish K. Gupta: Akka Essentials
-- R. Roestenburg, R. Bakker: Akka in Action
 - https://deanwampler.github.io/polyglotprogramming/papers/ReactiveDesignLanguagesAndParadigms.pdf
 - https://deanwampler.github.io/polyglotprogramming/papers/HowFPChangesDevPractices.pdf
 - https://en.wikipedia.org/wiki/First-class_function
