@@ -5,6 +5,7 @@ Reactive programming supports decomposing the problem into multiple discrete ste
 - Event-driven (events are facts for others to observe) - focuses on addressable event sources.
 - Callback-based and/or Declarative (through functional composition like `map`, `filter`, `fold` etc.) API
 
+### Reactive System
 **Reactive system** is an architectural style that allows multiple individual applications to coalesce as a single unit, reacting to its surroundings, while remaining aware of each other—this could manifest as being able to scale up/down, load balancing, and even taking some of these steps proactively.
 - Message-driven (messages have a clear (single) destination) - concentrates on addressable recipients.
 
