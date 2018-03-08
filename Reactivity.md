@@ -1,3 +1,17 @@
+## Reactive programming
+**Reactive programming** is a subset of asynchronous programming and a paradigm where the availability of new information drives the logic forward rather than having control flow driven by a thread-of-execution.
+
+Reactive programming supports decomposing the problem into multiple discrete steps where each can be executed in an asynchronous and non-blocking fashion, and then be composed to produce a workflow—possibly unbounded in its inputs or outputs.
+- Event-driven (events are facts for others to observe) - focuses on addressable event sources.
+- Callback-based and/or Declarative (through functional composition like `map`, `filter`, `fold` etc.) API
+
+**Reactive system** is an architectural style that allows multiple individual applications to coalesce as a single unit, reacting to its surroundings, while remaining aware of each other—this could manifest as being able to scale up/down, load balancing, and even taking some of these steps proactively.
+- Message-driven (messages have a clear (single) destination) - concentrates on addressable recipients.
+
+Messaging forces us to embrace the reality and **constraints of distributed systems** (things like partial failures, failure detection, dropped/duplicated/reordered messages, eventual consistency, managing multiple concurrent realities, etc.) and tackle them head on instead of hiding them behind a leaky abstraction—pretending that the network is not there—as has been done too many times in the past (e.g. EJB, RPC, CORBA, and XA).
+
+In a reactive system, especially one which uses reactive programming, both events and messages will be present—as one is a great tool for communication (messages), and another is a great way of representing facts (events).
+
 ## Actor Programming Model
 - All objects are modeled as independent, computational entities that only respond to the messages received. 
 - There is no shared state between actors.
@@ -107,3 +121,4 @@ public class VlingoExampleTest {
 - Munish K. Gupta: Akka Essentials
 - R. Roestenburg, R. Bakker: Akka in Action
 - https://forcomprehension.com/2018/01/26/vlingo-actors-tutorial-1
+- https://www.oreilly.com/ideas/reactive-programming-vs-reactive-systems
