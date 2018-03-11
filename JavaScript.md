@@ -2,6 +2,8 @@
 - **Automatic semicolon insertion (ASI)** will take effect in the presence of a newline.
 
 ### Variables, constants and scopes
+- Any variable that you declare is by default defined in global scope.
+- As a global variable is visible in all other scopes, a global variable can be modified by any scope.
 ```
 var myv = 1;
 let myl = "a";
@@ -27,6 +29,15 @@ prints:
 3 c false
 3 a true
 ```
+- No block-level scope; instead, **function-level scope**.
+```
+var a = 1;
+(function() {
+  var a = 2;
+  console.log( a ); // 2
+})();
+console.log( a ); // 1
+```
 #### Special values `null` and `undefined`
 Absence of meaningful values is indicated by two special values — `null`, when the non-value is deliberate, and `undefined`, when the value is not assigned to the variable yet.
 ```
@@ -43,7 +54,6 @@ Absence of meaningful values is indicated by two special values — `null`, when
 ```
 'use strict';
 ```
-
 
 ### Numbers
 ```
@@ -117,10 +127,10 @@ JavaScript store dates as the number of milliseconds since January 1, 1970, 00:0
 var say = console.log;
 say("I can also say things");
 ```
-
-#### Self-invoking function expressions
+- Self-invoking function expressions
 ```
-(function sayHello() {
+// prints `hello!` immediately.
+(function() {
   console.log("hello!");
 })();
 ```
