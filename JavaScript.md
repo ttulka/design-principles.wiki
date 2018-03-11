@@ -165,9 +165,34 @@ eventHandler(function(){
   console.log("Event fired");
 });
 ```
+#### Default parameters (ES6)
+```javascript
+function sum(a=0, b=0){
+  return (a + b);
+}
+console.log(sum(9,9)); // 18
+console.log(sum(9));   // 9
+```
+#### Arrow functions (ES6)
+```javascript
+console.log(( x => x * 3 )( 3 )); // 9
+
+var f1 = () => console.log("Hello!"); 
+f1(); // Hello!
+
+var multiply = (a,b) => a * b;
+console.log(multiply(2,2)); // 4
+
+var multiply = (x,y) => {
+  if(x != 0 && y != 0) {
+    return x * y;
+  }
+}
+console.log(multiply(2,2));  // 4
+```
 #### Modules
 Modules are used to mimic classes and focus on public and private access to variables and functions.
-```
+```javascript
 var moduleName = function() {
   // private state
   // private functions
@@ -178,8 +203,20 @@ var moduleName = function() {
 }
 ```
 
-### Regular expressions
+### Control Blocks
+#### For loops (ES6)
+```javascript
+var list = ['Apple','Orange','Banana'];
+for (let i in list){
+  console.log(i); // 0 1 2
+}
+for (let i of list){
+  console.log(i); // Apple Orange Banana
+}
 ```
+
+### Regular Expressions
+```javascript
 var pattern = /test/flag;
 var pattern = new RegExp("test", flag); /* alternatively */
 ```
@@ -289,6 +326,23 @@ mySet.size; // 2
 for (let item of mySet) console.log(item);
 // 1
 // "Howdy"
+```
+
+### Exceptions
+```javascript
+try {
+  var a = doesnotexist; // throws a runtime exception
+} catch(e) {
+  console.log(e.message); // doesnotexist is not defined
+} finally {
+  // will be always executed
+}
+```
+#### Throwing an exception
+```javascript
+function willThrowException(){
+  throw new Error("Invalid State");
+}
 ```
 
 ## Object-Oriented JavaScript
