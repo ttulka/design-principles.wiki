@@ -4,6 +4,16 @@
 ### Variables, constants and scopes
 - Any variable that you declare is by default defined in global scope.
 - As a global variable is visible in all other scopes, a global variable can be modified by any scope.
+- No block-level scope; instead, **function-level scope**.
+```
+var a = 1;
+(function() {
+  var a = 2;
+  console.log( a ); // 2
+})();
+console.log( a ); // 1
+```
+- `let` keyword to introduce traditional **block scope**.
 ```
 var myv = 1;
 let myl = "a";
@@ -28,15 +38,6 @@ prints:
 2 b false
 3 c false
 3 a true
-```
-- No block-level scope; instead, **function-level scope**.
-```
-var a = 1;
-(function() {
-  var a = 2;
-  console.log( a ); // 2
-})();
-console.log( a ); // 1
 ```
 #### Special values `null` and `undefined`
 Absence of meaningful values is indicated by two special values — `null`, when the non-value is deliberate, and `undefined`, when the value is not assigned to the variable yet.
