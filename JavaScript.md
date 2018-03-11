@@ -13,7 +13,7 @@ var a = 1;
 })();
 console.log( a ); // 1
 ```
-- `let` keyword to introduce traditional **block scope**.
+- `let` keyword to introduce traditional **block scope** (ES6).
 ```
 var myv = 1;
 let myl = "a";
@@ -48,7 +48,7 @@ Absence of meaningful values is indicated by two special values — `null`, when
 > null==undefined;  // true
 ```
 
-### The Strict Mode (>= ECMAScript 5)
+### The Strict Mode (ES5)
 - Variables must be explicitly declared
 - The with statement is not allowed.
 - Octal literals are not allowed (eg. `010 === 8 true`)
