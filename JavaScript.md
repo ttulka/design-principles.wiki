@@ -355,6 +355,7 @@ var author = {
     pages:"172"
   }
 };
+Object.keys(author);  // [ 'firstname', 'lastname', 'book' ]
 ```
 ### Prototypes
 There is one default property for almost all objects, called a **prototype**.
