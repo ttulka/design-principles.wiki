@@ -203,6 +203,25 @@ const numbers = [2, 2, 9, 6, 0, 1, 2, 4, 5, 6];
 const maxArray = arr => Math.max(...arr);
 const maxA = maxArray(numbers); // 9
 ```
+#### Closures
+The key concept is that when you define a function, it can refer to not only its own local variables, but also to everything outside of the context of the function:
+```javascript
+function newCounter() {
+  let count = 0;
+  return function() {
+    return ++count;
+  };
+} 
+const nc = newCounter();
+console.log(nc()); // 1
+console.log(nc()); // 2
+console.log(nc()); // 3
+```
+#### Currying
+```javascript
+sum3 = x => y => z => x + y + z;
+sum3(1)(2)(3); // 6
+```
 #### Modules
 Modules are used to mimic classes and focus on public and private access to variables and functions.
 ```javascript
