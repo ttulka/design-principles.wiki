@@ -1,4 +1,5 @@
 ## Basics
+- **Automatic semicolon insertion (ASI)** will take effect in the presence of a newline.
 
 ### Variables, constants and scopes
 ```
@@ -35,6 +36,15 @@ Absence of meaningful values is indicated by two special values — `null`, when
 > null==undefined;  // true
 ```
 
+### The Strict Mode (>= ECMAScript 5)
+- Variables must be explicitly declared
+- The with statement is not allowed.
+- Octal literals are not allowed (eg. `010 === 8 true`)
+```
+'use strict';
+```
+
+
 ### Numbers
 ```
 > var aNumber = 555;  // 32-bit integer
@@ -66,7 +76,7 @@ Absence of meaningful values is indicated by two special values — `null`, when
 
 ### Booleans
 The following rules govern what becomes false and what turns out to be true:
-- `false`, `0`, the empty string (`""`), `NaN`, `null`, and `undefined `are represented as `false`
+- `false`, `0` (and `"0"`), the empty string (`""`), `NaN`, `null`, and `undefined `are represented as `false`
 - everything else is `true`
 ```
 > var oFalse = new Boolean(false);
@@ -80,6 +90,39 @@ The following rules govern what becomes false and what turns out to be true:
 > if (pFalse) "It's true!"  // undefined
 > if (oFalse) "It's true (but don't believe it)!"  // It's true (but don't believe it)!
 > if (oFalse.valueOf()) "It false!" // undefined
+
+> typeof oFalse;             // object
+> oFalse instanceof Boolean; // true
+> typeof pFalse;             // boolean
+> pFalse instanceof Boolean; // false
+```
+
+### Dates
+JavaScript store dates as the number of milliseconds since January 1, 1970, 00:00:00.
+```
+> new Date(); /* today */     // 2018-03-11T14:05:50.094Z
+> new Date(2000, 1, 25);      // 2000-02-24T23:00:00.000Z
+> new Date(2000, 1, 25, 10, 20, 30, 444); // 2000-02-25T09:20:30.444Z
+
+> Date.now();  // 1520777339877
+> Date.now();  // 1520777340140
+```
+#### Special date methods
+- `get/setFullYear`, `get/setMonth`, `get/setDate`, `get/setHours`, `get/setMinutes`, `get/setSeconds` (and sets)
+- `get/setTime`
+
+### Functions, Closures, and Modules
+- Functions can be assigned to variables
+```
+var say = console.log;
+say("I can also say things");
+```
+
+#### Self-invoking function expressions
+```
+(function sayHello() {
+  console.log("hello!");
+})();
 ```
 
 ## References
