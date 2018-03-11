@@ -190,6 +190,17 @@ var multiply = (x,y) => {
 }
 console.log(multiply(2,2));  // 4
 ```
+#### Spreads (ES6)
+The spread operator expands an expression in places where you would otherwise require multiple arguments, elements, or variables.
+```javascript
+function sum3(a, b, c) { return a + b + c; }
+const x = [1, 2, 3];
+const y = sum3(...x);  // 6
+
+const numbers = [2, 2, 9, 6, 0, 1, 2, 4, 5, 6];
+const maxArray = arr => Math.max(...arr);
+const maxA = maxArray(numbers); // 9
+```
 #### Modules
 Modules are used to mimic classes and focus on public and private access to variables and functions.
 ```javascript
@@ -396,3 +407,4 @@ console.log(person.fullname);  // "Issac Newton"
 
 ## References
 - Ved Antani: Mastering JavaScript
+- Federico Kereki: Mastering JavaScript Functional Programming
