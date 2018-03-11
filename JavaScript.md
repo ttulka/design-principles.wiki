@@ -123,11 +123,13 @@ JavaScript store dates as the number of milliseconds since January 1, 1970, 00:0
 - `get/setTime`
 
 ### Functions, Closures, and Modules
-- Functions can be assigned to variables
-```javascript
-var say = console.log;
-say("I can also say things");
-```
+There are many ways how to create a function:
+- named function declaration: `function first(...) {...};`
+- anonymous function expression: `var second = function(...) {...};`
+- named function expression: `var third = function someName(...) {...};`
+- function constructor: `var fifth = new Function(...);`
+- arrow function: `var sixth = (...) => {...};`
+
 - Self-invoking function expressions
 ```javascript
 // prints `hello!` immediately.
