@@ -5,7 +5,7 @@
 - Any variable that you declare is by default defined in global scope.
 - As a global variable is visible in all other scopes, a global variable can be modified by any scope.
 - No block-level scope; instead, **function-level scope**.
-```
+```javascript
 var a = 1;
 (function() {
   var a = 2;
@@ -14,7 +14,7 @@ var a = 1;
 console.log( a ); // 1
 ```
 - `let` keyword to introduce traditional **block scope** (ES6).
-```
+```javascript
 var myv = 1;
 let myl = "a";
 const myc = true;
@@ -124,16 +124,46 @@ JavaScript store dates as the number of milliseconds since January 1, 1970, 00:0
 
 ### Functions, Closures, and Modules
 - Functions can be assigned to variables
-```
+```javascript
 var say = console.log;
 say("I can also say things");
 ```
 - Self-invoking function expressions
-```
+```javascript
 // prints `hello!` immediately.
 (function() {
   console.log("hello!");
 })();
+```
+- The `this` parameter refers to an object that's implicitly associated with the function invocation, termed as a *function context*.
+
+#### Constructor functions
+```javascript
+var Person = function (name) {
+  this.name = name;
+};
+Person.prototype.greet = function () {
+  return "Hello " + this.name + "!";
+};
+var albert = new Person('Albert Einstein');
+console.log(albert.greet());
+```
+#### Anonymous functions
+```javascript
+var santa = {
+  say: function() {
+    console.log("ho ho ho");
+  }
+}
+santa.say();
+```
+```javascript
+function eventHandler(event){
+  event();
+}
+eventHandler(function(){
+  console.log("Event fired");
+});
 ```
 
 ## References
