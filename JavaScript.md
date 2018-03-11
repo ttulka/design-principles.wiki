@@ -8,10 +8,13 @@ const myc = true;
     var myv = 2;
     let myl = "b";
     const myc = false;
+
     console.log(myv + " " + myl + " " + myc);
+
     myv = 3;
     myl = "c";
     // myc = true;  /* cannot redefine a constant */
+
     console.log(myv + " " + myl + " " + myc);
 }
 console.log(myv + " " + myl + " " + myc);
