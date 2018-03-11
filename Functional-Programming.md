@@ -73,6 +73,21 @@ print yell('Hello')
 **Closures** allow us to model behavior by encapsulating both code and context into a single construct.
 - Capture the context, not the state.
 
+The key concept is that when you define a function, it can refer to not only its own local variables, but also to everything outside of the context of the function:
+```javascript
+function newCounter() {
+  let count = 0;
+  return function() {
+    return ++count;
+  };
+} 
+const nc = newCounter();
+console.log(nc()); // 1
+console.log(nc()); // 2
+console.log(nc()); // 3
+```
+Even after function `newCounter` exits, the **inner function still has access** to `count`, but that variable is **not accessible to any other parts** of your code.
+
 **Currying** describes the conversion of a multiargument function into a chain of single-argument functions. It describes the transformation process, not the invocation of the converted function. The caller can decide how many arguments to apply, thereby creating a derived function with that smaller number of arguments.
 - Example: the fully curried version of the `process(x, y, z)` function is `process(x)(y)(z)`
 ```groovy
