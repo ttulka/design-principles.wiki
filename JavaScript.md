@@ -165,6 +165,179 @@ eventHandler(function(){
   console.log("Event fired");
 });
 ```
+#### Modules
+Modules are used to mimic classes and focus on public and private access to variables and functions.
+```
+var moduleName = function() {
+  // private state
+  // private functions
+  return {
+    // public state
+    // public variables
+  }
+}
+```
+
+### Regular expressions
+```
+var pattern = /test/flag;
+var pattern = new RegExp("test", flag); /* alternatively */
+```
+#### Flags
+- `i`: case-insensitive.
+- `g`: matches all the instances of the pattern as opposed to the default of local, which matches the first occurrence only.
+- `m`: allows matches across multiple lines.
+#### Methods
+##### `test`
+```
+> /orange/ig.test("Orange Juice") // true
+```
+##### `exec`
+```
+/Toy/g.exec('A Toyota! Race fast, safe car! A Toyota!');
+```
+##### `match`
+```
+'A Toyota! Race fast, safe car! A Toyota!'.match(/Toy/g);
+```
+
+### Arrays
+```javascript
+var arr = new Array(1,2,3);
+var arr = Array(1,2,3);
+var arr = [1,2,3];
+```
+```javascript
+var myArray = new Array("1", "2", "3");
+var last = myArray.pop();
+// myArray = ["1", "2"], last = "3"
+```
+```javascript
+var myArray = new Array("1", "2");
+myArray.push("3");
+// myArray = ["1", "2", "3"]
+```
+```javascript
+var colors = ['Red', 'Blue', 'Yellow'];
+console.log(colors.length); // 3
+colors.length = 2;
+console.log(colors); // ["Red","Blue"] - Yellow has been removed
+colors.length = 0;
+console.log(colors); // [] the colors array is empty
+colors.length = 3;
+console.log(colors); // [undefined, undefined, undefined]
+```
+```javascript
+colors.forEach(function(color) {
+  console.log(color);
+});
+```
+```javascript
+var myArray = new Array("33", "44", "55");
+myArray = myArray.concat("3", "2", "1");
+console.log(myArray);
+// ["33", "44", "55", "3", "2", "1"]
+```
+```javascript
+var myArray = new Array('Red','Blue','Yellow');
+var list = myArray.join(", ");
+console.log(list);
+// "Red, Blue, Yellow"
+```
+```javascript
+var myArray = new Array ("1", "2", "3");
+myArray.reverse();
+// transposes the array so that myArray = [ "3", "2", "1" ]
+```
+```javascript
+var myArray = new Array("A", "C", "B");
+myArray.sort();
+// sorts the array so that myArray = [ "A","B","c" ]
+```
+```javascript
+var a = ['a', 'b', 'a', 'b', 'a','c','a'];
+console.log(a.indexOf('b')); // 1
+// Now try again, starting from after the last match
+console.log(a.indexOf('b', 2)); // 3
+console.log(a.indexOf('1')); // -1, 'q' is not found
+```
+
+### Maps and Sets (ES6)
+```javascript
+var founders = new Map();
+founders.set("facebook", "mark");
+founders.set("google", "larry");
+founders.size; // 2
+founders.get("twitter"); // undefined
+founders.has("yahoo"); // false
+
+for (var [key, value] of founders) {
+  console.log(key + " founded by " + value);
+}
+// "facebook founded by mark"
+// "google founded by larry"
+```
+```javascript
+var mySet = new Set();
+mySet.add(1);
+mySet.add("Howdy");
+mySet.add("foo");
+mySet.has(1); // true
+mySet.delete("foo");
+mySet.size; // 2
+
+for (let item of mySet) console.log(item);
+// 1
+// "Howdy"
+```
+
+## Object-Oriented JavaScript
+```javascript
+var author = {
+  firstname : "Douglas",
+  lastname : "Crockford",
+  book : {
+    title:"JavaScript- The Good Parts",
+    pages:"172"
+  }
+};
+```
+### Prototypes
+There is one default property for almost all objects, called a **prototype**.
+```javascript
+function Person() {}
+Person.prototype.cry = function() { console.log("Crying"); }
+var bob = new Person()
+bob.cry()  // Crying
+```
+### Inheritance
+```javascript
+function Child() {}
+Child.prototype = new Person();
+var aChild = new Child();
+console.log(aChild instanceof Child); //true
+console.log(aChild instanceof Person); //true
+console.log(aChild instanceof Object); //true
+```
+### Getters and setters (ES5)
+```javascript
+var person = {
+  firstname: "Albert",
+  lastname: "Einstein",
+  get fullname() {
+    return this.firstname +" "+this.lastname;
+  },
+  set fullname(_name){
+    var words = _name.toString().split(' ');
+    this.firstname = words[0];
+    this.lastname = words[1];
+  }
+};
+person.fullname = "Issac Newton";
+console.log(person.firstname); // "Issac"
+console.log(person.lastname);  // "Newton"
+console.log(person.fullname);  // "Issac Newton"
+```
 
 ## References
 - Ved Antani: Mastering JavaScript
