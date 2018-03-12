@@ -235,41 +235,6 @@ var moduleName = function() {
 }
 ```
 
-### Control Blocks
-#### For loops (ES6)
-```javascript
-var list = ['Apple','Orange','Banana'];
-for (let i in list){
-  console.log(i); // 0 1 2
-}
-for (let i of list){
-  console.log(i); // Apple Orange Banana
-}
-```
-
-### Regular Expressions
-```javascript
-var pattern = /test/flag;
-var pattern = new RegExp("test", flag); /* alternatively */
-```
-#### Flags
-- `i`: case-insensitive.
-- `g`: matches all the instances of the pattern as opposed to the default of local, which matches the first occurrence only.
-- `m`: allows matches across multiple lines.
-#### Methods
-##### `test`
-```
-> /orange/ig.test("Orange Juice") // true
-```
-##### `exec`
-```
-/Toy/g.exec('A Toyota! Race fast, safe car! A Toyota!');
-```
-##### `match`
-```
-'A Toyota! Race fast, safe car! A Toyota!'.match(/Toy/g);
-```
-
 ### Arrays
 ```javascript
 var arr = new Array(1,2,3);
@@ -330,7 +295,9 @@ console.log(a.indexOf('b')); // 1
 console.log(a.indexOf('b', 2)); // 3
 console.log(a.indexOf('1')); // -1, 'q' is not found
 ```
-
+```
+> [1, 2, 3].map(x => x * 10).reduce((sum,x) => sum + x) // 60
+```
 ### Maps and Sets (ES6)
 ```javascript
 var founders = new Map();
@@ -358,6 +325,41 @@ mySet.size; // 2
 for (let item of mySet) console.log(item);
 // 1
 // "Howdy"
+```
+
+### Control Blocks
+#### For loops (ES6)
+```javascript
+var list = ['Apple','Orange','Banana'];
+for (let i in list){
+  console.log(i); // 0 1 2
+}
+for (let i of list){
+  console.log(i); // Apple Orange Banana
+}
+```
+
+### Regular Expressions
+```javascript
+var pattern = /test/flag;
+var pattern = new RegExp("test", flag); /* alternatively */
+```
+#### Flags
+- `i`: case-insensitive.
+- `g`: matches all the instances of the pattern as opposed to the default of local, which matches the first occurrence only.
+- `m`: allows matches across multiple lines.
+#### Methods
+##### `test`
+```
+> /orange/ig.test("Orange Juice") // true
+```
+##### `exec`
+```
+/Toy/g.exec('A Toyota! Race fast, safe car! A Toyota!');
+```
+##### `match`
+```
+'A Toyota! Race fast, safe car! A Toyota!'.match(/Toy/g);
 ```
 
 ### Exceptions
