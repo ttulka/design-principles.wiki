@@ -195,7 +195,7 @@ var multiply = (x,y) => {
 }
 console.log(multiply(2,2));  // 4
 ```
-#### Spreads (ES6)
+#### Spread and rest (ES6)
 The spread operator expands an expression in places where you would otherwise require multiple arguments, elements, or variables.
 ```javascript
 function sum3(a, b, c) { return a + b + c; }
