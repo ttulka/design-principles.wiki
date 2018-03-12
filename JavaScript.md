@@ -492,6 +492,7 @@ console.log(person.fullname);  // "Issac Newton"
 ## Libraries & Frameworks
 - **Jasmine**: Behavior-driven testing (https://jasmine.github.io)
 - **Node.js**: Server-side JavaScript runtime engine (https://nodejs.org)
+- **Express**: Minimalist web framework for Node.js (https://expressjs.com)
 - **Underscore.js**: Library for functional features and utilities (http://underscorejs.org)
 - **Backbone.js**: MVC-framework for JavaScript applications (http://backbonejs.org)
 - **AngularJS**: Framework for builing interactive single-page web applications (https://angularjs.org)
