@@ -206,6 +206,19 @@ const numbers = [2, 2, 9, 6, 0, 1, 2, 4, 5, 6];
 const maxArray = arr => Math.max(...arr);
 const maxA = maxArray(numbers); // 9
 ```
+#### Generators (function*)
+```javascript
+var gen = function* dummyGenerator() {
+  yield 1;
+  yield 2;
+  yield 3;
+}
+var gen = dummyGenerator();
+gen.next(); // 1
+gen.next(); // 2
+gen.next(); // 3
+gen.next(); // undefined
+```
 #### Closures
 The key concept is that when you define a function, it can refer to not only its own local variables, but also to everything outside of the context of the function:
 ```javascript
