@@ -395,7 +395,8 @@ function willThrowException(){
 
 ### JSON (JavaScript Object Notation)
 ```javascript
-let json = JSON.stringify({ name:"Tomas", surname:"Tulka"}) // {"name":"Tomas","surname":"Tulka"}
+let json = JSON.stringify({ name:"Tomas", surname:"Tulka"}) 
+json // {"name":"Tomas","surname":"Tulka"}
 let obj = JSON.parse(json)
 ```
 
