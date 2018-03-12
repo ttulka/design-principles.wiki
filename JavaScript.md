@@ -249,6 +249,22 @@ promisify(/* do something expensive */)
   .catch(err => /* error */)
 ;
 ```
+#### async/await functions
+- The `async` function declaration defines an **asynchronous function**, which returns an `AsyncFunction` object.
+- The `await` operator is used to **wait for a Promise**. It can only be used inside an `async` function.
+```javascript
+function resolveAfter2Seconds(x) { 
+  return new Promise(resolve => {
+    setTimeout(() => { resolve(x); }, 2000);
+  });
+}
+
+async function f1() {
+  var x = await resolveAfter2Seconds(10);
+  console.log(x); // 10
+}
+f1();
+```
 #### Modules
 Modules are used to mimic classes and focus on public and private access to variables and functions.
 ```javascript
