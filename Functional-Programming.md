@@ -108,6 +108,17 @@ println "increment 7: ${incrementer(7)}" // 8
 
 **Lazy evaluation** - deferral of expression evaluation for as long as possible.
 
+**Monad** is a set of a parameterized type `M<T>`, a “unit” function `T -> M<T>` and a “bind” operation: `M<T> bind T -> M<U> = M<U>`. In Java `Stream` class and `Optional` class are monads:
+- Parameterized type: `Optional<T>`
+- unit: `Optional.of()`
+- bind: `Optional.flatMap()`
+```java
+personMap.find("Name")
+   .flatMap(Person::getAddress)
+   .flatMap(Address::getCity)
+   .ifPresent(ThisClass::process);
+```
+
 ## Design Patterns in Functional Languages
 **Template Method**
 ```groovy
@@ -136,3 +147,5 @@ def incrementer = adder.curry(1)
 - https://deanwampler.github.io/polyglotprogramming/papers/ReactiveDesignLanguagesAndParadigms.pdf
 - https://deanwampler.github.io/polyglotprogramming/papers/HowFPChangesDevPractices.pdf
 - https://en.wikipedia.org/wiki/First-class_function
+- https://dzone.com/articles/whats-wrong-java-8-part-iv
+- https://medium.com/@johnmcclean/monoids-for-java-developers-98e2ba94f708
