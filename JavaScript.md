@@ -468,6 +468,7 @@ console.log(person.fullname);  // "Issac Newton"
 - **AngularJS**: Framework for builing interactive single-page web applications (https://angularjs.org)
 - **React**: Library for building user reactive interfaces (https://reactjs.org)
 - **Redux**: State container for JavaScript apps (https://redux.js.org)
+- **CommonJS**: Modularity framework (http://requirejs.org/docs/commonjs.html)
 
 ## References
 - Ved Antani: Mastering JavaScript
