@@ -225,6 +225,17 @@ console.log(nc()); // 3
 sum3 = x => y => z => x + y + z;
 sum3(1)(2)(3); // 6
 ```
+#### Promises
+```javascript
+const promisify = fn => (...args) => new Promise((resolve, reject) =>
+  fn(...args, (err, data) => (err ? reject(err) : resolve(data)))
+);
+
+promisify(/* do something expensive */)
+  .then(data => /* success */)
+  .catch(err => /* error */)
+;
+```
 #### Modules
 Modules are used to mimic classes and focus on public and private access to variables and functions.
 ```javascript
