@@ -297,6 +297,10 @@ console.log(a.indexOf('1')); // -1, 'q' is not found
 ```
 ```
 > [1, 2, 3].map(x => x * 10).reduce((sum,x) => sum + x) // 60
+
+// reduceRight is starting at the end and looping until the beginning of the array
+> [1,2,3].map(x => x * 10).reduce((sum,x) => (sum - 10) * x)       // -300
+> [1,2,3].map(x => x * 10).reduceRight((sum,x) => (sum - 10) * x)  // 3900
 ```
 ### Maps and Sets (ES6)
 ```javascript
