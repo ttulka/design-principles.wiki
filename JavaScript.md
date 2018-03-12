@@ -442,6 +442,12 @@ console.log(person.lastname);  // "Newton"
 console.log(person.fullname);  // "Issac Newton"
 ```
 
+## JSON (JavaScript Object Notation)
+```javascript
+let json = JSON.stringify({ name:"Tomas", surname:"Tulka"}) // {"name":"Tomas","surname":"Tulka"}
+let obj = JSON.parse(json)
+```
+
 ## Libraries & Frameworks
 - **Jasmine**: Behavior-driven testing (https://jasmine.github.io)
 - **Node.js**: Server-side JavaScript runtime engine (https://nodejs.org)
@@ -454,3 +460,4 @@ console.log(person.fullname);  // "Issac Newton"
 ## References
 - Ved Antani: Mastering JavaScript
 - Federico Kereki: Mastering JavaScript Functional Programming
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
