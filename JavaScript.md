@@ -83,7 +83,10 @@ Absence of meaningful values is indicated by two special values — `null`, when
 ### Strings
 - Sequence of Unicode characters (each 16 bit)
 - Quotes `'` and double quotes `"` are equivalent.
-- Apostrophes (Grave accent) allows multiline-strings.
+- Apostrophes (Grave accent) allows multiline-strings and variables resolution.
+```javascript
+console.log(`Value: ${obj.value}`);
+```
 
 ### Booleans
 The following rules govern what becomes false and what turns out to be true:
@@ -438,6 +441,15 @@ console.log(person.firstname); // "Issac"
 console.log(person.lastname);  // "Newton"
 console.log(person.fullname);  // "Issac Newton"
 ```
+
+## Libraries & Frameworks
+- **Jasmine**: Behavior-driven testing (https://jasmine.github.io)
+- **Node.js**: Server-side JavaScript runtime engine (https://nodejs.org)
+- **Underscore.js**: Library for functional features and utilities (http://underscorejs.org)
+- **Backbone.js**: MVC-framework for JavaScript applications (http://backbonejs.org)
+- **AngularJS**: Framework for builing interactive single-page web applications (https://angularjs.org)
+- **React**: Library for building user reactive interfaces (https://reactjs.org)
+- **Redux**: State container for JavaScript apps (https://redux.js.org)
 
 ## References
 - Ved Antani: Mastering JavaScript
