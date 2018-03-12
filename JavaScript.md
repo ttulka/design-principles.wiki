@@ -295,12 +295,19 @@ console.log(a.indexOf('b')); // 1
 console.log(a.indexOf('b', 2)); // 3
 console.log(a.indexOf('1')); // -1, 'q' is not found
 ```
-```
-> [1, 2, 3].map(x => x * 10).reduce((sum,x) => sum + x) // 60
+#### Streaming
+```javascript
+[1, 2, 3].map(x => x * 10).reduce((sum,x) => sum + x) // 60
 
 // reduceRight is starting at the end and looping until the beginning of the array
-> [1,2,3].map(x => x * 10).reduce((sum,x) => (sum - 10) * x)       // -300
-> [1,2,3].map(x => x * 10).reduceRight((sum,x) => (sum - 10) * x)  // 3900
+["a","b","c"].reduce((sum,x) => sum + x)       // abc
+["a","b","c"].reduceRight((sum,x) => sum + x)  // cba
+
+[1,2,3,4,5].filter(x => x > 2)  // 3,4,5
+[1,2,3,4,5].find(x => x > 2)    // 3
+
+[1,2,3,4,5].some(x => x > 2)   // true
+[1,2,3,4,5].every(x => x > 2)  // false
 ```
 ### Maps and Sets (ES6)
 ```javascript
