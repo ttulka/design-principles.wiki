@@ -393,6 +393,12 @@ function willThrowException(){
 }
 ```
 
+### JSON (JavaScript Object Notation)
+```javascript
+let json = JSON.stringify({ name:"Tomas", surname:"Tulka"}) // {"name":"Tomas","surname":"Tulka"}
+let obj = JSON.parse(json)
+```
+
 ## Object-Oriented JavaScript
 ```javascript
 var author = {
@@ -440,12 +446,6 @@ person.fullname = "Issac Newton";
 console.log(person.firstname); // "Issac"
 console.log(person.lastname);  // "Newton"
 console.log(person.fullname);  // "Issac Newton"
-```
-
-## JSON (JavaScript Object Notation)
-```javascript
-let json = JSON.stringify({ name:"Tomas", surname:"Tulka"}) // {"name":"Tomas","surname":"Tulka"}
-let obj = JSON.parse(json)
 ```
 
 ## Libraries & Frameworks
