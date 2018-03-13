@@ -12,13 +12,13 @@ Node.js imagines JavaScript as a systems language. As a systems language, JavaSc
 - No DOM, nor any other browser capability.
 
 ## Architecture
-- **Asynchronous event-driven** model - **non-blocking**.
+- **Asynchronous event-driven** model (via `EventEmitter`) - **non-blocking**.
 - **A single execution thread** (less overhead than thread-based architectures - no waiting on I/O or context switching).
 - **Callbacks**-based simpler concurrency model.
 
 Global object `process` holds information about the environment:
-- process.argv[N]
-- process.env.ENV_VAR
+- `process.argv[N]` - program arguments.
+- `process.env.ENV_VAR` - environment variables.
 
 ## References
 - David Herron: Node.JS Web Development
