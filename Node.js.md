@@ -16,6 +16,10 @@ Node.js imagines JavaScript as a systems language. As a systems language, JavaSc
 - **A single execution thread** (less overhead than thread-based architectures - no waiting on I/O or context switching).
 - **Callbacks**-based simpler concurrency model.
 
+Global object `process` holds information about the environment:
+- process.argv[N]
+- process.env.ENV_VAR
+
 ## References
 - David Herron: Node.JS Web Development
 - Sandro Pasquali: Mastering Node.js
