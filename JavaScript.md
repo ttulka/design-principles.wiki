@@ -532,7 +532,7 @@ albert.speak();  // Ecce homo!\nE=m*c^2
 - **Node.js**: Server-side JavaScript runtime engine (https://nodejs.org)
 - **Express**: Minimalist web framework for Node.js (https://expressjs.com)
 - **Underscore.js**: Library for functional features and utilities (http://underscorejs.org)
-- **jQuery**: Library for DOM traversal and manipulation.
+- **jQuery**: Library for DOM traversal and manipulation (https://jquery.com)
 - **Backbone.js**: MVC-framework for JavaScript applications (http://backbonejs.org)
 - **AngularJS**: Framework for builing interactive single-page web applications (https://angularjs.org)
 - **React**: Library for building user reactive interfaces (https://reactjs.org)
