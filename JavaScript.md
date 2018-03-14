@@ -513,6 +513,19 @@ const square = new Rectangle(10, 10);
 console.log(square.area); // 100
 console.log(Rectangle.calcDiagonal(2,3)); // 3.605551275463989
 ```
+#### Subclasses
+```javascript
+class Human {
+  speak() { console.log('Ecce homo!'); }
+}
+class Physicist extends Human {
+  speak() { 
+    super.speak();
+    console.log('E=m*c^2'); }
+}
+var albert = new Physicist();
+albert.speak();  // Ecce homo!\nE=m*c^2
+```
 
 ## Libraries & Frameworks
 - **Jasmine**: Behavior-driven testing (https://jasmine.github.io)
