@@ -142,17 +142,6 @@ There are many ways how to create a function:
 ```
 - The `this` parameter refers to an object that's implicitly associated with the function invocation, termed as a *function context*.
 
-#### Constructor functions
-```javascript
-var Person = function (name) {
-  this.name = name;
-};
-Person.prototype.greet = function () {
-  return "Hello " + this.name + "!";
-};
-var albert = new Person('Albert Einstein');
-console.log(albert.greet());
-```
 #### Anonymous functions
 ```javascript
 var santa = {
@@ -442,6 +431,7 @@ let obj = JSON.parse(json)
 
 ## Object-Oriented JavaScript
 ```javascript
+// a direct object
 var author = {
   firstname : "Douglas",
   lastname : "Crockford",
@@ -459,6 +449,14 @@ function Person() {}
 Person.prototype.cry = function() { console.log("Crying"); }
 var bob = new Person()
 bob.cry()  // Crying
+```
+### Constructors
+```javascript
+var Person = function(name) {
+  this.name = name;
+};
+var albert = new Person('Albert Einstein');
+console.log(albert.name); // Albert Einstein
 ```
 ### Inheritance
 ```javascript
@@ -488,12 +486,40 @@ console.log(person.firstname); // "Issac"
 console.log(person.lastname);  // "Newton"
 console.log(person.fullname);  // "Issac Newton"
 ```
+### Classes (ES6)
+- Class declarations are not hoisted (you first need to declare your class and then access it) - in opposite of functions.
+```javascript
+class Rectangle {
+  // Attributes have an implicit getter/setter.
+  constructor(height, width) { 
+    this.height = height;
+    this.width = width;
+  }
+  // Getter
+  get area() {
+    return this.calcArea();
+  }
+  // Method
+  calcArea() {
+    return this.height * this.width;
+  }
+  // Static method
+  static calcDiagonal(h, w) {
+    return Math.sqrt(Math.pow(h,2) + Math.pow(w,2))
+  }
+}
+
+const square = new Rectangle(10, 10);
+console.log(square.area); // 100
+console.log(Rectangle.calcDiagonal(2,3)); // 3.605551275463989
+```
 
 ## Libraries & Frameworks
 - **Jasmine**: Behavior-driven testing (https://jasmine.github.io)
 - **Node.js**: Server-side JavaScript runtime engine (https://nodejs.org)
 - **Express**: Minimalist web framework for Node.js (https://expressjs.com)
 - **Underscore.js**: Library for functional features and utilities (http://underscorejs.org)
+- **jQuery**: Library for DOM traversal and manipulation.
 - **Backbone.js**: MVC-framework for JavaScript applications (http://backbonejs.org)
 - **AngularJS**: Framework for builing interactive single-page web applications (https://angularjs.org)
 - **React**: Library for building user reactive interfaces (https://reactjs.org)
