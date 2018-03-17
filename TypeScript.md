@@ -183,7 +183,7 @@ var complexType : IComplexType = new ComplexType(1, "test");
 
 ## Classes
 
-### Access modifiers
+### Access modifiers (`private`, `protected` and `public`)
 ```typescript
 class ClassWithPrivateProperty {
   private id: number;
@@ -233,6 +233,39 @@ class StaticProperty {
   public static readonly MAGIC_CONST : number = 42;
 }
 console.log(StaticProperty.MAGIC_CONST); // 42
+```
+
+## Namespaces
+```typescript
+namespace MyNameSpace {
+  class NotExported {
+  }
+  export class NameSpaceClass {
+    id: number;
+  }
+}
+var obj = new MyNameSpace.NameSpaceClass();
+obj.id = 1;
+```
+
+## Inheritance
+```typescript
+interface IBase {
+  id: number;
+}
+interface IDerivedFromBase extends IBase {
+  name: string;
+}
+class InterfaceInheritanceClass implements IDerivedFromBase {
+  id: number;
+  name: string;
+}
+class BaseClass implements IBase {
+  id: number;
+}
+class DerivedFromBaseClass extends BaseClass implements IDerivedFromBase {
+  name: string;
+}
 ```
 
 ## References
