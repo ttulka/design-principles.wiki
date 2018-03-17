@@ -75,6 +75,18 @@ function addNumbers(a: number, b: number) : string {
 }
 ```
 
+### Function signatures
+```typescript
+function doSomethingWithACallback(
+  initialText: string,
+  callback : (initialText: string) => string
+) {
+  console.log('callback result: ', callback(initialText));
+}
+
+doSomethingWithACallback("abc", (text) => text.toUpperCase()); // callback result:  ABC 
+```
+
 ### The `any` type
 Specifying that an object has a type of any, in essence, relaxes the compiler's strict type checking.
 ```typescript
@@ -82,17 +94,72 @@ var item1 : any = { id: 1, name: "item 1" };
 item1 = 2;   // okay
 ```
 
+### Union types
+```typescript
+var unionType : string | number;
+unionType = 1;
+unionType = "test";
+
+function addWithUnion(
+  arg1 : string | number,
+  arg2 : string | number
+) {
+  return arg1 + arg2;   // error TS2365: Operator '+' cannot be applied to types 'string | number' and 'string | number'.
+}
+```
+
+### Type aliases
+```typescript
+type StringOrNumber = string | number;
+
+function addWithAlias(
+  arg1 : StringOrNumber,
+  arg2 : StringOrNumber
+) {
+  return arg1.toString() + arg2.toString();
+}
+
+type CallbackWithString = (string) => void;
+
+function usingCallbackWithString(callback: CallbackWithString) {
+  callback("this is a string");
+}
+```
+
 ## Enums
 ```typescript
 enum DoorState {
   Open, Closed
-}
+}  
 
 var doorStatus = DoorState.Open;
 console.log(`doorStatus is: ${doorStatus}`);  // doorStatus is: 0
 
 doorStatus = DoorState.Closed;
 console.log(`doorStatus is: ${DoorState[doorStatus]}`); // doorStatus is: Closed
+```
+
+## Functions
+
+### Function overloads
+```typescript
+function add(a: string, b: string) : string;
+function add(a: number, b:number) : number;
+function add(a: any, b: any): any {
+  return a + b;
+}
+console.log(add(1, 1));      // 2
+console.log(add("1", "1"));  // 11
+```
+
+## Interfaces
+```typescript
+interface IComplexType {
+  id: number;
+  name: string;
+}
+var complexType : IComplexType;
+complexType = { id: 1, name : "test" };
 ```
 
 ## References
