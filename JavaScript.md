@@ -133,7 +133,7 @@ There are many ways how to create a function:
 - function constructor: `var fifth = new Function(...);`
 - arrow function: `var sixth = (...) => {...};`
 
-- Self-invoking function expressions
+- Immediately invoked function expression (IIFE)
 ```javascript
 // prints `hello!` immediately.
 (function() {
