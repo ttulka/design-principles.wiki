@@ -61,6 +61,20 @@ complexType = { id: 2, name: "anotherName" };
 complexType = { id: "string" };  // error TS2322: Type '{ id: string; }' is not assignable to type '{ name: string; id: number; }'
 ```
 
+### Function return types
+```typescript
+function addNumbers(a: number, b: number) : string {
+  return a + b;
+}
+var addResult = addNumbers(2,3); // error TS2322: Type 'number' is not assignable to type 'string'
+```
+```typescript
+// fixed
+function addNumbers(a: number, b: number) : string {
+  return (a + b).toString();
+}
+```
+
 ### The `any` type
 Specifying that an object has a type of any, in essence, relaxes the compiler's strict type checking.
 ```typescript
