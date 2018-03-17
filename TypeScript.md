@@ -157,10 +157,30 @@ console.log(add("1", "1"));  // 11
 interface IComplexType {
   id: number;
   name: string;
+  print() : void;
 }
-var complexType : IComplexType;
-complexType = { id: 1, name : "test" };
+var complexType : IComplexType = { 
+  id: 1, 
+  name: "test", 
+  print(){ console.log(this.id + ": " + this.name); } 
+};
 ```
+```typescript
+interface IComplexType {
+  print() : void;
+}
+class ComplexType implements IComplexType {
+  id: number;
+  name: string;     
+  constructor(id: number, name: string) {
+    this.id = id;
+    this.name = name;
+  }                  
+  print(){ console.log(this.id + ": " + this.name); } 
+}
+var complexType : IComplexType = new ComplexType(1, "test");
+```
+
 
 ## References
 - Nathan Rozentals: Mastering TypeScript
