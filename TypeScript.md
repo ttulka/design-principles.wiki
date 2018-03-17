@@ -181,6 +181,20 @@ class ComplexType implements IComplexType {
 var complexType : IComplexType = new ComplexType(1, "test");
 ```
 
+## Classes
+
+### Access modifiers
+```typescript
+class ClassWithPrivateProperty {
+  private id: number;
+  constructor(id : number) {
+    this.id = id;
+  }
+}
+let privateAccess = new ClassWithPrivateProperty(10);
+privateAccess.id = 20; // error TS2341: Property 'id' is private and only accessible within class
+```
+
 
 ## References
 - Nathan Rozentals: Mastering TypeScript
