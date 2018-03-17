@@ -195,6 +195,7 @@ let privateAccess = new ClassWithPrivateProperty(10);
 privateAccess.id = 20; // error TS2341: Property 'id' is private and only accessible within class
 ```
 #### Constructor access modifiers (shorthand)
+- This shorthand syntax is available only within the constructor function.
 ```typescript
 class ClassWithPrivateProperty {
   constructor(private id: number, public name: string) { }
@@ -202,6 +203,36 @@ class ClassWithPrivateProperty {
 let privateAccess = new ClassWithPrivateProperty(1, "test");
 privateAccess.name = "test2"; // okay
 privateAccess.id = 2;         // error TS2341: Property 'id' is private and only accessible within class 
+```
+
+### Readonly properties
+```typescript
+class ClassWithReadOnly {
+  readonly name: string;
+  constructor(name : string) {
+    this.name = name;
+  }
+}
+var readOnly = new ClassWithReadOnly("test");
+readOnly.name = "test2"; // error TS2540: Cannot assign to 'name' because it is a constant or a read-only property
+```
+
+### Static properties
+```typescript
+class StaticProperty {
+  static count = 0;
+  static updateCount() {
+    StaticProperty.count ++;
+  }
+}
+StaticProperty.updateCount();
+console.log(StaticProperty.count);
+```
+```typescript
+class StaticProperty {
+  public static readonly MAGIC_CONST : number = 42;
+}
+console.log(StaticProperty.MAGIC_CONST); // 42
 ```
 
 ## References
