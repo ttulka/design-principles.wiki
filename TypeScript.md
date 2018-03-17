@@ -281,6 +281,29 @@ var obj = new MyNameSpace.NameSpaceClass();
 obj.id = 1;
 ```
 
+## Generics
+```typescript
+class Concatenator<T> {
+  concatenateArray(inputArray: Array<T>): string {
+    let returnString = "";
+    for (let i = 0; i < inputArray.length; i++) {
+      if (i > 0) returnString += ",";
+      returnString += inputArray[i].toString();
+    }
+    return returnString;
+  }
+}
+var stringConcat = new Concatenator<string>();
+
+var stringArray: string[] = ["first", "second", "third"];
+var stringResult = stringConcat.concatenateArray(stringArray);
+```
+```typescript
+class FootballClubPrinter< T extends IFootballClub > implements IFootballClubPrinter< T > {
+  // ...
+}
+```
+
 ## Decorators (TypeScript Annotations)
 - Experimental feature of the TypeScript compiler.
 - Proposed as part of the ECMAScript 7 standard.
