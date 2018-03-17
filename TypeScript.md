@@ -194,7 +194,15 @@ class ClassWithPrivateProperty {
 let privateAccess = new ClassWithPrivateProperty(10);
 privateAccess.id = 20; // error TS2341: Property 'id' is private and only accessible within class
 ```
-
+#### Constructor access modifiers (shorthand)
+```typescript
+class ClassWithPrivateProperty {
+  constructor(private id: number, public name: string) { }
+}
+let privateAccess = new ClassWithPrivateProperty(1, "test");
+privateAccess.name = "test2"; // okay
+privateAccess.id = 2;         // error TS2341: Property 'id' is private and only accessible within class 
+```
 
 ## References
 - Nathan Rozentals: Mastering TypeScript
