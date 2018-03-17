@@ -26,3 +26,34 @@ countInstance.countUp();
 countInstance.countUp();
 console.log(countInstance.count);   // 2
 ```
+## Types, Variables, and Function Techniques
+```typescript
+function doCalculation(
+  a : number,
+  b : number,
+  c : number) {
+  return ( a * b ) + c;
+}
+var result = doCalculation(3,2,1);
+```
+
+### Inferred typing
+TypeScript will infer the type of a variable based on its first usage, and then assume the same type for this variable in the rest of your code block.
+``` typescript
+var inferredString = "this is a string";
+var inferredNumber = 1;
+inferredString = inferredNumber;   // error TS2011: Build: Cannot convert 'string' to 'number'
+```
+
+### Duck typing
+If it looks like a duck, and  quacks like a duck, then it probably is a duck.
+- Inferred typing for more complex types.
+```typescript
+var complexType = { name: "myName", id: 1 };
+complexType = { id: 2, name: "anotherName" };
+complexType = { id: "string" };  // error TS2322: Type '{ id: string; }' is not assignable to type '{ name: string; id: number; }'
+```
+
+
+## References
+- Nathan Rozentals: Mastering TypeScript
