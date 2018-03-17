@@ -235,20 +235,20 @@ class StaticProperty {
 console.log(StaticProperty.MAGIC_CONST); // 42
 ```
 
-## Namespaces
+### Abstract classes
 ```typescript
-namespace MyNameSpace {
-  class NotExported {
-  }
-  export class NameSpaceClass {
-    id: number;
-  }
+abstract class AbstractEmployee {
+  public id: number;
+  abstract getDetails(): string;
 }
-var obj = new MyNameSpace.NameSpaceClass();
-obj.id = 1;
+class NewEmployee extends AbstractEmployee {
+  public name: string;
+  getDetails(): string { return `id : ${this.id}, name : ${this.name}`; }
+}
+var employee: AbstractEmployee = new NewEmployee();
 ```
 
-## Inheritance
+### Inheritance
 ```typescript
 interface IBase {
   id: number;
@@ -265,6 +265,44 @@ class BaseClass implements IBase {
 }
 class DerivedFromBaseClass extends BaseClass implements IDerivedFromBase {
   name: string;
+}
+```
+
+## Namespaces
+```typescript
+namespace MyNameSpace {
+  class NotExported {
+  }
+  export class NameSpaceClass {
+    id: number;
+  }
+}
+var obj = new MyNameSpace.NameSpaceClass();
+obj.id = 1;
+```
+
+## Decorators (TypeScript Annotations)
+- Experimental feature of the TypeScript compiler.
+- Proposed as part of the ECMAScript 7 standard.
+```typescript
+function SimpleDecorator(constructor : Function) {
+  console.log('simpleDecorator called.');
+}
+@SimpleDecorator
+class ClassWithSimpleDecorator {
+}
+```
+```typescript
+function MethodDec(target: any, methodName: string, descriptor?: PropertyDescriptor) {
+  console.log(`target: ${target}`);
+  console.log(`methodName : ${methodName}`);
+  console.log(`target[methodName] : ${target[methodName]}`);
+}
+class ClassWithMethodDec {
+  @MethodDec
+  print(output: string) {
+    console.log(`ClassWithMethodDec.print` + `(${output}) called.`);
+  }
 }
 ```
 
