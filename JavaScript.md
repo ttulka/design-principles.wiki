@@ -224,6 +224,19 @@ console.log(nc()); // 1
 console.log(nc()); // 2
 console.log(nc()); // 3
 ```
+##### Variable capturing quirks
+```javascript
+for (var i = 0; i < 10; i++) {
+  setTimeout(function() { console.log(i); }, 100 * i);
+}
+// 10 10 10 10 10 10 10 10 10 10
+```
+```javascript
+for (let i = 0; i < 10 ; i++) {
+    setTimeout(function() { console.log(i); }, 100 * i);
+}
+// 0 1 2 3 4 5 6 7 8 9
+```
 #### Currying
 ```javascript
 sum3 = x => y => z => x + y + z;
