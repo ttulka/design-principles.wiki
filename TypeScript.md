@@ -397,5 +397,113 @@ declare module FirstNamespace {
 // can be called as FirstNamespace.SecondNamespace.ThirdNamespace.log("test");
 ```
 
+## Modularization
+Module is a separate TypeScript file that exposes classes, interfaces, or functions for reuse in other parts of the project.
+`lib/Module1.ts`:
+```typescript
+export class Module1 {
+  print() {
+    print(`Module1.print()`);
+  }
+}
+function print(functionName: string) {
+  console.log(`print() called with ${functionName}`);
+}
+```
+```typescript
+import {Module1} from './lib/Module1';
+
+let mod1 = new Module1();
+mod1.print();   // print() called with Module1.print()
+```
+
+### Exporting variables
+`lib/Module1.ts`:
+```typescript
+var myVariable = "This is a variable.";
+export { myVariable }
+```
+```typescript
+import { myVariable } from './lib/Module1';
+console.log(myVariable);
+```
+
+### Module renaming
+```typescript
+import {Module1 as m1} from './lib/Module1';
+let mod1 = new m1();
+mod1.print();
+```
+```typescript
+export class Module1 {
+  print() {
+    print(`Module1.print()`);
+  }
+}
+export {Module1 as NewModule};
+```
+
+### Default exports
+We can mark a single item as a default export.
+`lib/Module2.ts`:
+```typescript
+export default class Module2Default {
+  print() {
+    console.log(`Module2Default.print()`);
+  }
+}
+export class Module2NonDefault {
+  print() {
+    console.log(`Module2NonDefault.print()`);
+  }
+}
+```
+```typescript
+import M2 from './lib/Module2';
+
+let m2default = new M2();
+m2default.print();
+```
+
+### AMD module loading
+- Asynchronous Module Definition
+```
+npm install requirejs --save
+npm install @types/requirejs --save
+```
+`RequireConfig.js`:
+```javascript
+require.config( {
+  baseUrl: "."
+});
+```
+`index.html`:
+```html
+<script type="text/javascript" 
+  src="./node_modules/requirejs/require.js" data-main="./RequireConfig" >
+</script>
+``` 
+`tsconfig.json`:
+```json
+{ "compilerOptions": {
+    "module": "amd",
+    ...
+```
+`lib/Module3.ts`:
+```typescript
+export class Module3 {
+  print() { console.log(`Module3.print()`); }
+}
+```
+```typescript
+var m3 = require('./Module3');
+
+var module3 = new m3.Module3();
+module3.print();
+```
+
+## Testing
+TODO
+
 ## References
 - Nathan Rozentals: Mastering TypeScript
