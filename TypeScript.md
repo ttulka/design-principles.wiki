@@ -351,6 +351,15 @@ window.onload = () => {
   GlobalLogger.logGlobalsToConsole();
 }
 ```
+`index.html`:
+```html
+<script src="test.js"></script>
+<script>
+  var MY_GLOBAL_VARS = ["abc", 123];
+</script>
+```
+
+
 
 ## References
 - Nathan Rozentals: Mastering TypeScript
