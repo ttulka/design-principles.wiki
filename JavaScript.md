@@ -58,8 +58,10 @@ Absence of meaningful values is indicated by two special values — `null`, when
 
 ### Numbers
 ```
-> var aNumber = 555;  // 32-bit integer
-> var aFloat = 555.0; // 64-bit floating point
+var decimal = 6;
+var hex = 0xf00d;
+var binary = 0b1010;
+var octal = 0o744;
 ```
 #### Special constants and methods
 - `Number.MIN_VALUE` and `Number.MAX_VALUE`
