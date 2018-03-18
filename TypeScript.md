@@ -326,6 +326,29 @@ class ClassWithMethodDec {
   print(output: string) {
     console.log(`ClassWithMethodDec.print` + `(${output}) called.`);
   }
+}   
+```
+
+## Declaration Files (`.d.ts`)
+
+### Global variables
+`globals.d.ts`:
+```typescript
+declare var MY_GLOBAL_VARS: string [];
+```
+`test.d.ts`:
+```typescript
+///<reference path="globals.d.ts"/>
+
+class GlobalLogger {
+  static logGlobalsToConsole() {
+    for(let global of MY_GLOBAL_VARS) {
+      console.log(`found global var : ${global}`);
+    }
+  }
+}
+window.onload = () => {
+  GlobalLogger.logGlobalsToConsole();
 }
 ```
 
