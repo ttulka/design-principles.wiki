@@ -384,6 +384,15 @@ for (let item of mySet) console.log(item);
 // 1
 // "Howdy"
 ```
+#### Array destructuring (ES6)
+```javascript
+let input = [1, 2];
+let [first, second] = input;
+console.log(first); // outputs 1
+console.log(second); // outputs 2
+// swap variables
+[first, second] = [second, first];
+```
 
 ### Control Blocks
 #### For loops (ES6)
@@ -540,6 +549,17 @@ class Physicist extends Human {
 }
 var albert = new Physicist();
 albert.speak();  // Ecce homo!\nE=m*c^2
+```
+### Object destructuring (ES6)
+```javascript
+let obj = {
+  a: "foo",
+  b: 12,
+  c: "bar"
+};
+let { a, b } = obj;
+// Property renaming
+let { a: newName1, b: newName2 } = obj;
 ```
 
 ## Libraries & Frameworks
