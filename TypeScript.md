@@ -330,6 +330,9 @@ class ClassWithMethodDec {
 ```
 
 ## Declaration Files (`.d.ts`)
+Allow to use external and third-party JavaScript libraries within TypeScript code.
+- Generate a declaration file for a TypeScript code: `tsc test.ts -d`
+- Install a declaration via npm: `npm install @types/jquery`
 
 ### Global variables
 `globals.d.ts`:
@@ -343,7 +346,7 @@ declare var MY_GLOBAL_VARS: string [];
 class GlobalLogger {
   static logGlobalsToConsole() {
     for(let global of MY_GLOBAL_VARS) {
-      console.log(`found global var : ${global}`);
+      console.log(`found global var: ${global}`);
     }
   }
 }
@@ -359,7 +362,40 @@ window.onload = () => {
 </script>
 ```
 
+### Function overrides
+```typescript
+declare function trace(arg: string | number | boolean );
+declare function trace(arg: { id: number; name: string });
+```
 
+### Modules
+- Declare functions and classes as a single unit.
+- At a collision will be merged automatically by the compiler as if they were a single definition.
+`ErrorHelper.d.ts`:
+```typescript
+declare module ErrorHelper {
+  function containsErrors(response);
+  function trace(message);
+}
+```
+`test.ts`:
+```typescript
+// ...
+if (ErrorHelper.containsErrors(message))
+  ErrorHelper.trace(message);
+```
+
+#### Nested namespaces
+```typescript
+declare module FirstNamespace {
+  module SecondNamespace {
+    module ThirdNamespace {
+      function log(msg: string);
+    }
+  }
+}
+// can be called as FirstNamespace.SecondNamespace.ThirdNamespace.log("test");
+```
 
 ## References
 - Nathan Rozentals: Mastering TypeScript
