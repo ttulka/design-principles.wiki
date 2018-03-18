@@ -51,6 +51,29 @@ var arrayOfNumbers = [1,2,3];
 arrayOfNumbers = [3,4,5,6,7,8,9];
 arrayOfNumbers = ["1", "2", "3"];  // error TS2322: Type 'string[]' is not assignable to type 'number[]'
 ```
+``` typescript
+let x = (a: number) => 0;
+let y = (b: number, s: string) => 0;
+
+y = x; // OK
+x = y; // error TS2322: Type '(b: number, s: string) => number' is not assignable to type '(a: number) => number'.
+```
+``` typescript
+class Animal {
+  feet: number;
+  constructor(name: string, numFeet: number) { }
+}
+class Size {
+  feet: number;
+  constructor(numFeet: number) { }
+}
+let a: Animal;
+let s: Size;
+
+a = s;  // OK
+s = a;  // OK
+```
+- The second assignment is an error, because `y` has a required second parameter that `x` does not have, so the assignment is disallowed.
 
 ### Duck typing
 If it looks like a duck, and  quacks like a duck, then it probably is a duck.
@@ -90,8 +113,17 @@ doSomethingWithACallback("abc", (text) => text.toUpperCase()); // callback resul
 ### The `any` type
 Specifying that an object has a type of any, in essence, relaxes the compiler's strict type checking.
 ```typescript
-var item1 : any = { id: 1, name: "item 1" };
-item1 = 2;   // okay
+let list: any[] = [1, true, "free"];
+list[1] = "test";  // okay
+```
+- Don’t use the return type `any` for callbacks whose value will be ignored (use `void` instead).
+
+### The `void` type
+Specifying the absence of having any type at all.
+```typescript
+function warnUser(): void {
+  alert("This is my warning message");
+}
 ```
 
 ### Union types
@@ -139,6 +171,12 @@ doorStatus = DoorState.Closed;
 console.log(`doorStatus is: ${DoorState[doorStatus]}`); // doorStatus is: Closed
 ```
 
+## Tuples
+```typescript
+let x: [string, number];
+x = ["hello", 10];
+```
+
 ## Functions
 
 ### Function overloads
@@ -151,6 +189,9 @@ function add(a: any, b: any): any {
 console.log(add(1, 1));      // 2
 console.log(add("1", "1"));  // 11
 ```
+- Sort overloads by putting the more general signatures after more specific signatures.
+- Don’t write several overloads that differ only in trailing parameters (use optional parameters `?` instead).
+- Don’t write overloads that differ by type in only one argument position (use union types `|` instead).
 
 ## Interfaces
 ```typescript
@@ -180,10 +221,46 @@ class ComplexType implements IComplexType {
 }
 var complexType : IComplexType = new ComplexType(1, "test");
 ```
+### Function interfaces
+```typescript
+interface SearchFunc {
+  (source: string, subString: string): boolean;
+}
+let mySearch: SearchFunc = (source, subString) => {
+  return source.search(subString) > -1;
+}
+```
+### Interfaces extending classes
+When an interface type extends a class type it inherits the members of the class but not their implementations.
+```typescript
+class Point {
+  x: number;
+  y: number;
+}
+interface Point3d extends Point {
+  z: number;
+}
+let point3d: Point3d = {x: 1, y: 2, z: 3};
+```
+
+### Combinations
+Add additional members to an interface with another interface declaration:
+```typescript
+interface Foo {
+  x: number;
+}
+// ... elsewhere ...
+interface Foo {
+  y: number;
+}
+let a: Foo = ...;
+console.log(a.x + a.y); // OK
+```
 
 ## Classes
 
 ### Access modifiers (`private`, `protected` and `public`)
+- `public` by default
 ```typescript
 class ClassWithPrivateProperty {
   private id: number;
@@ -216,6 +293,7 @@ class ClassWithReadOnly {
 var readOnly = new ClassWithReadOnly("test");
 readOnly.name = "test2"; // error TS2540: Cannot assign to 'name' because it is a constant or a read-only property
 ```
+`readonly` vs `const`: Variables use const whereas properties use readonly.
 
 ### Static properties
 ```typescript
@@ -267,6 +345,16 @@ class DerivedFromBaseClass extends BaseClass implements IDerivedFromBase {
   name: string;
 }
 ```
+### Structural typing
+```typescript
+interface Named {
+  name: string;
+}
+class Person {
+  name: string;
+}
+let p: Named = new Person();  // OK, because of type compatibility
+```
 
 ## Namespaces
 ```typescript
@@ -280,8 +368,29 @@ namespace MyNameSpace {
 var obj = new MyNameSpace.NameSpaceClass();
 obj.id = 1;
 ```
+### Splitting across files
+`Validation.ts`:
+```typescript
+namespace Validation {
+  export interface StringValidator {
+    isAcceptable(s: string): boolean;  
+  } }
+```
+`LettersOnlyValidator.ts`:
+```typescript
+/// <reference path="Validation.ts" />
+namespace Validation {
+    const lettersRegexp = /^[A-Za-z]+$/;
+    export class LettersOnlyValidator implements StringValidator {
+        isAcceptable(s: string) {
+            return lettersRegexp.test(s);
+        } } }
+```
 
 ## Generics
+```typescript
+var list: Array<number> = [1, 2, 3];
+```
 ```typescript
 class Concatenator<T> {
   concatenateArray(inputArray: Array<T>): string {
@@ -465,6 +574,21 @@ let m2default = new M2();
 m2default.print();
 ```
 
+### Combinations
+`foo.d.ts`:
+```typescript
+export var SomeVar: { a: SomeType };
+export interface SomeType {
+  count: number;
+}
+```
+```typescript
+import * as foo from './foo';
+
+let x: foo.SomeType = foo.SomeVar.a;
+console.log(x.count);
+```
+
 ### AMD module loading
 - Asynchronous Module Definition
 ```
@@ -502,8 +626,12 @@ var module3 = new m3.Module3();
 module3.print();
 ```
 
+### Templates
+https://www.typescriptlang.org/docs/handbook/declaration-files/templates.html
+
 ## Testing
 TODO
 
 ## References
 - Nathan Rozentals: Mastering TypeScript
+- https://www.typescriptlang.org/docs
