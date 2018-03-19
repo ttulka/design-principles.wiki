@@ -300,9 +300,9 @@ var person = {
     console.log(this + ' says ' + thing);
   }
 };
-person.say("hello");  // [object Object] says hello
-person.say2("hello"); // [object global] says hello - Node.js      == say.call(global, "hello");
-                      // [object Window] says hello - HTML browser == say.call(window, "hello");
+person.say("hello");  // [object Object] says hello                == person.say.call(person, "hello");
+person.say2("hello"); // [object global] says hello - Node.js      == person.say.call(global, "hello");
+                      // [object Window] says hello - HTML browser == person.say.call(window, "hello");
 
 class Person {
   say(thing) {
@@ -310,7 +310,7 @@ class Person {
   }
 }
 var person = new Person();
-person.say("hello");  // [object Object] says hello
+person.say("hello");  // [object Object] says hello  == person.say.call(person, "hello");
 ```
 
 ### Arrays
