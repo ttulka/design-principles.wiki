@@ -10,12 +10,15 @@ The real value of DDD: **collaboration, communication, and context**.
 - Simple problems require simple solutions. Trivial domains or subdomains that do not hold a strategic advantage for businesses will not benefit from all the principles of DDD.
 - Entire experience can be frustrating for the business that saw a great return on investment (ROI) in terms of features and speed of delivery at the beginning but over time, even with additional investment in resources.
 - To avoid accidental technical complexity the model is kept isolated from infrastructure code.
+- Don’t model real life: the relationship may exist in the problem domain, but it may not provide a benefit by existing in
+your code.
+- Satisfy business use cases — not real life.
 
 DDD stresses the importance of **collaboration between the development teams and business experts** to produce useful models to solve problems.
 - Knowledge crunching is an ongoing process.
 - Problems are solved not only in code but through collaboration, communication, and exploration with domain experts. 
 - Developers should not be judged on how quickly they can churn out code; they must be judged on how they solve problems.
-- It’s important to ensure that communication between teams always occurs for knowledge and skill‐sharing benefits.
+- It’s important to ensure that communication between teams always occurs for knowledge and skill-sharing benefits.
 
 You are the enabler. Don’t blindly follow the user’s requirements. Business users may not be able to write effective features or effectively express goals. You must share and understand the underlying vision and be aware of what the business is trying to achieve so you can offer real business value.
 
@@ -29,7 +32,7 @@ The team members must communicate with each other using the UL. The development 
 - Talk only in business terms; don’t get technical.
 
 ### Anticorruption layer
-Wraps the communication with legacy or third‐party code to **protect the integrity** of a bounded context.
+Wraps the communication with legacy or third-party code to **protect the integrity** of a bounded context.
 
 ### Model-Driven Design
 A domain model is not a model of real life; it is a system of **abstractions on reality**, an interpretation that only includes aspects of the problem domain that are prevalent to solving specific **business use cases**.
@@ -40,10 +43,10 @@ A domain model is not a model of real life; it is a system of **abstractions on 
 Models are defined based on team structure, ambiguity in language, business process alignment, or physical deployment.
 - Bounded contexts don’t have to be consistent with each other.
 - Names can have different meanings in different contexts.
-- Ideally there would be a one‐to‐one mapping between models and subdomains, but this is not always the case.
+- Ideally there would be a one-to-one mapping between models and subdomains, but this is not always the case.
 - Subdomain could contain more than a single model and a model could span more than a single subdomain.
 
-Bounded contexts combine at run time to carry out full use cases, so teams need a big‐picture understanding of how their bounded context(s) fit into the wider system.
+Bounded contexts combine at run time to carry out full use cases, so teams need a big-picture understanding of how their bounded context(s) fit into the wider system.
 - Retain some communication between teams.
 
 ## Building Blocks
@@ -75,10 +78,17 @@ Value objects represent the elements or concepts of your domain that are known o
 - testable
 
 ### Aggregate
-Aggregate pattern to ensure consistency and to define **transactional concurrency boundaries** for object graphs.
+Aggregate is an explicit grouping of domain objects designed to support the behaviors and invariants of a domain model while acting as a **consistency and transactional boundary**.
 
-- Any changes to objects in the aggregate need to come through the root.
+Aggregate defines the **boundary of the cluster of domain objects** and separates it in terms of consistency and transactional mechanism from all other domain objects outside it.
+
+Domain objects are not retrieved or persisted individually. The aggregate **as a conceptual whole** is pulled from and committed to the datastore via a repository.
+
+**Aggregate root** is an entity that has been chosen as the gateway into the aggregate.
+- Any changes to objects in the aggregate need to come through its root.
+- All communication with an aggregate should then occur only via its root.
 - The root encapsulates the data of the aggregate and only exposes behaviors to change it.
+- By grouping related domain objects, you can refer to them collectively as a single concept.
 
 **Invariant** is a business rule then must always be consistent.
 
@@ -87,15 +97,45 @@ Aggregate pattern to ensure consistency and to define **transactional concurrenc
 - User interface should concentrate each request to execute a single command on just one aggregate instance.
 - Aggregates are chiefly about consistency boundaries and not driven by a desire to design object graphs.
 - Large cluster aggregate will never perform or scale well.
+- A bidirectional relationship should be converted into a unidirectional relationship.
+- Avoid lazy loading (it can further complicate the model) - if you keep your aggregates small, you are unlikely to need lazy loading.
+- Aggregate roots should keep a reference to the ID of another aggregate root and not a reference to the object itself:
+![DDD Reduced Model](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/DDD-model-reduce.png)
+- Nothing outside an aggregate’s boundary may hold a reference to anything inside (nothing outside an aggregate should hold a reference to its inner members).
+- Inner aggregate's objects can hold a reference to another aggregate (root).
+- An outside aggregate can hold a transient copy of an inner object of another aggregate.
+
+One aggregate per transaction is the default approach. But you should collaborate with the business, assess the technical complexity of each use case, and consciously ignore the guideline if there is a worthwhile advantage, such as a better user experience.
+- Smaller aggregates make a system faster and more reliable.
+
+Each aggregate has a matching repository that abstracts the underlying database and that will only allow aggregates to be persisted and hydrated (tip: ActiveJDBC in Java).
+- Aggregate is never stored in an inconsistent state.
+- Reporting or querying can be performed directly at the database level without the need to hydrate domain objects.
+
+Aggregates should not be influenced by your data model. Associations between domain objects are **not the same as database table relationships**.
+- Aggregate represents a concept in your domain and is not a container for items (eg. Why would you need to load all the items to add another?).
+
+Instead of creating large aggregates to satisfy UIs, it’s common practice to map from multiple aggregates onto a single **view model** that contains all the data a page needs. This will usually be in the form of an application service making multiple repository calls to load aggregates, and then mapping information from the aggregates onto the view model.
+- Aggregates should not be designed around UIs.
 
 ### Repository
 The repository is the mechanism that you should use to **retrieve and persist aggregates**.
 - Because an aggregate is treated as an atomic unit, you should **not** be able to persist changes to an aggregate without persisting the entire aggregate.
+- Transactions and other technical details should be handled in the application service layer.
+
+- Aim for lower cardinality by adding constraints to collections:
+```
+class ContractRepo {
+  public Contract getBy(int id, Date fromDate) { // ...    
+  } }
+```
 
 ### Factory
 If the **creation of an entity or a value object** is sufficiently complex, you should delegate the construction to a factory.
 
 **Static factory method** - for wrapping the complexities of object construction behind a simpler, more expressive interface.
+
+Use factories to reconstitute a **domain object from a persistence model**, or you can use them to create new domain objects, **encapsulating complex creation logic**.
 
 ### Domain Service
 Domain services encapsulate **domain logic** and concepts that are not naturally modeled as value objects or entities.
@@ -137,6 +177,21 @@ You can use events to record **changes to a model** or as a form of **communicat
 - External events need to be versioned to avoid breaking changes.
 
 ![Domain Events](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/DomainEvents-ExternalVsInternal.png)
+
+Before implementing eventual consistency, you should have a business agreement.
+
+### Return Domain Events
+- Decouple the publishing and handling of events, so that side effects are isolated.
+- Implemented by storing a collection of events on the aggregate root and publishing them once the aggregate root has completed its task.
+```
+class OrderForDelivery
+  private List<Event> recordedEvents;  // accessible via a getter
+  
+  public void confirmReceipt(int receiptId) {
+    // ... some business logic
+    recordedEvents.add(new ReceiptConfirmed(receiptId));
+  } }
+```
 
 ## Domain Specific Language (DSL)
 A DSL is a programming language that is specific to the domain.
