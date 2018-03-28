@@ -122,6 +122,10 @@ Instead of creating large aggregates to satisfy UIs, it’s common practice to m
 The repository is the mechanism that you should use to **retrieve and persist aggregates**.
 - Because an aggregate is treated as an atomic unit, you should **not** be able to persist changes to an aggregate without persisting the entire aggregate.
 - Transactions and other technical details should be handled in the application service layer.
+- Repository is not an object. It is a procedural boundary and an explicit contract.
+- You should create your domain objects without thinking about persistence requirements; that is the job of the repository.
+
+The repository is the **contract between the domain model and the persistence store**. It should be written **only in terms of the domain** and without a thought to the underlying persistence framework. Define intent and make it explicit; do not treat the repository contract like object-oriented (OO) code.
 
 - Aim for lower cardinality by adding constraints to collections:
 ```
@@ -149,6 +153,10 @@ public class CustomerRepositoryImpl implements CustomerRepository {
 } 
 ```
 
+- Don’t support ad-hoc queries.
+- Lazy loading is design smell.
+- Don’t use repositories for reporting needs (It is better to use a framework to directly query a read store).
+
 ### Factory
 If the **creation of an entity or a value object** is sufficiently complex, you should delegate the construction to a factory.
 
@@ -162,10 +170,19 @@ Domain services encapsulate **domain logic** and concepts that are not naturally
 - Orchestrate business logic using entities and value objects.
 
 #### Domain services vs. Application services
-Domain services represent concepts that exist within the problem domain, their interface lives in the domain model.
-- In opposite, **application services** do not represent domain concepts, and they don’t contain business rules.
-- *Application services* live in the service layer and deal will pulling together infrastructural concerns, like 
-transactions, to carry out full business use cases.
+**Domain services** represent concepts that exist within the problem domain, their interface lives in the domain model.
+
+**Application services**, in opposite, do not represent domain concepts, and they don’t contain business rules.
+- Application services live in the service layer and deal will pulling together infrastructural concerns, like transactions, to carry out full business use cases.
+- Application services coordinate with the domain to carry out full business use cases.
+- Application services deal with infrastructural concerns: managing transactions, sending e-mails, and similar technical tasks.
+  - Vallidations
+  - Transactions
+  - Error handling
+  - Logging, metrics, monitoring
+  - Security
+  - Communication
+  - Frameworks integration
 ```java 
 // application service
 public class InsurancePremium {
@@ -211,6 +228,17 @@ class OrderForDelivery
     recordedEvents.add(new ReceiptConfirmed(receiptId));
   } }
 ```
+
+## CQRS (Command Query Responsibility Segregation)
+The majority of web applications see a disparity between queries and commands. CQRS splits these two and enables the sides to be optimized without compromise.
+
+- CQRS is not a top-level architecture.
+- CQRS is an implementation of the Single Responsibility Principle (SRP) applied at the domain model layer.
+- CQRS is useful for solving the complexity that arises when a presentational model is not in alignment with a transactional model.
+- CQRS states that the two contexts should be handled separately for better effectiveness.
+- CQRS uses a different data store for querying.
+- CQRS does not require you to be eventually consistent.
+- *Event Sourcing* is an effective method to build both the read and the write models; however, no prerequisite.
 
 ## Domain Specific Language (DSL)
 A DSL is a programming language that is specific to the domain.
