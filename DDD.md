@@ -130,6 +130,25 @@ class ContractRepo {
   } }
 ```
 
+ORMs map to the data model and make using it easier. They have little to do with domain models. The role of the repository is to **keep the two models separate** and not to let them blur into one. An **ORM is not a repository**, but a repository can use it to persist the state of domain objects.
+- With document stores the domain model can be serialized without compromise.
+
+Trying to apply a generalizing strategy to all repositories is a bad idea.
+- Define your repositories based on their individual needs, and be explicit when naming query methods.
+- When it comes to implementation, there is a place for the generic repository:
+```
+package infrastructure.persistence;
+
+public class CustomerRepositoryImpl implements CustomerRepository {
+  
+  private Repository<Customer, Long> repository;  // general repo used here
+  
+  public List<Customer> findAllActive() {
+    return repository.findByActive(true);
+  }
+} 
+```
+
 ### Factory
 If the **creation of an entity or a value object** is sufficiently complex, you should delegate the construction to a factory.
 
