@@ -170,19 +170,25 @@ Domain services encapsulate **domain logic** and concepts that are not naturally
 - Orchestrate business logic using entities and value objects.
 
 #### Domain services vs. Application services
-**Domain services** represent concepts that exist within the problem domain, their interface lives in the domain model.
+Domain services represent concepts that exist within the problem domain, their interface lives in the domain model.
 
-**Application services**, in opposite, do not represent domain concepts, and they don’t contain business rules.
-- Application services live in the service layer and deal will pulling together infrastructural concerns, like transactions, to carry out full business use cases.
-- Application services coordinate with the domain to carry out full business use cases.
-- Application services deal with infrastructural concerns: managing transactions, sending e-mails, and similar technical tasks.
-  - Vallidations
-  - Transactions
-  - Error handling
-  - Logging, metrics, monitoring
-  - Security
-  - Communication
-  - Frameworks integration
+Application services, in opposite, do not represent domain concepts, and they don’t contain business rules.
+
+### Application services
+Application services live in the service layer and deal will pulling together infrastructural concerns, like transactions, to carry out full business use cases.
+
+Application services coordinate with the domain to carry out full business use cases.
+
+Application services deal with infrastructural concerns: managing transactions, sending e-mails, and similar technical tasks.
+
+- Validations
+- Transactions
+- Error handling
+- Logging, metrics, monitoring
+- Security
+- Communication
+- Frameworks integration
+
 ```java 
 // application service
 public class InsurancePremium {
