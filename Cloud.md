@@ -171,6 +171,8 @@ A data lake is a specific architectural approach designed to create a centralize
 - DataLake consists from *packages*, packages contain *datasets* (files) and are tagged (metadata).
 - Storage is decoupled from computing.
 
+![DataLake on AWS](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/datalake-aws.png)
+
 ![datalake catalogue and search architecture](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/datalake-catalogue-search-architecture.png)
 
 ### DataLake vs. Data Warehouse
