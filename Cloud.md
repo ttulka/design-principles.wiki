@@ -161,6 +161,7 @@ Principles for building software-as-a-service.
 - Acceptance or end-to-end tests should be performed without any changes because the primary goal is to simulate end users’ actions through the external interface available to them.
 
 ## DataLake
+A data lake is a specific architectural approach designed to create a centralized repository of all potentially relevant data available from enterprise and public sources, which can then be organized, discovered, analyzed, understood, and leveraged by the business.
 
 - **All** data in one place (as S3)
 - Heterogeneous (schemaless) data in a centralized repository
@@ -201,3 +202,4 @@ Amazon Cognito enables you to save data locally on users' devices, allowing your
 - Tomcy John, Pankaj Misra: Data Lake for Enterprises
 - https://martinfowler.com/bliki/DataLake.html
 - https://docs.aws.amazon.com/cognito/latest/developerguide
+- Nik Rouda: The Compelling Advantages of a Cloud Data Lake 
