@@ -169,6 +169,9 @@ A data lake is a specific architectural approach designed to create a centralize
 
 - Data in the DataLake are immutable.
 - DataLake consists from *packages*, packages contain *datasets* (files) and are tagged (metadata).
+- Storage is decoupled from computing.
+
+![datalake catalogue and search architecture](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/datalake-catalogue-search-architecture.png)
 
 ### DataLake vs. Data Warehouse
 - In a data warehouse data are cleaned by putting them into the warehouse, same schema is then used for all users.
