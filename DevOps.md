@@ -10,6 +10,8 @@ DevOps model encourages the whole team to make decisions and overtake responsibi
 
 - Strategic goals should speak to where the company is going, and **how** it sees itself as best making its customers happy. May not include technology at all. 
 
+A group called the DevOps team sitting between development and operations with the goal of moving faster and automating releases into production is an antipattern.
+
 ## Lean Software Development
 1. Eliminate waste (everything what doesn't add a value to the customer is waste).
 1. Learning in small iterations.
@@ -59,3 +61,4 @@ Helps teams to simulate and rehearse accidents to give them the ability to pract
 
 ## References
 - Gene Kim, John Willis, Patrick Debois, Jez Humble: The DevOPS Handbook
+- Michael T. Nyguard - Release it! (2nd edition)
