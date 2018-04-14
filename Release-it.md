@@ -93,6 +93,8 @@ You are not free to change the behaviour, even if it was something you never int
 
 - Learn many architectural styles, and select the best for the problem at hand.
 
+You learn how to fix the things that often break. You don't learn how to fix the things that rarely break. But that means when they do break, the situation is likely to be more dire.
+
 #### Circuit Breaker
 
 Wrapping dangerous operations with a component that can **curcumvernt calls when the system is not healthy**.
@@ -167,6 +169,8 @@ A process should have the lowest level of privilege needed to accomplish its tas
 ## Testing
 
 Testing - even agile, pragmatic, atuomated testing - is not enough to prove that software is ready for the real world.
+
+We can't simulate all aspects in a nonproduction environment because of the scale problem. We also can't gain confidence by testing components in solation. It turns out that like concurrency, safety is not a composable property. Two services may each be safe on their own, but the composition of them isn't neccessarily safe.
 
 ## References
 - Michael T. Nyguard - Release it! (2nd edition)
