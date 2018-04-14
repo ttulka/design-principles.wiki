@@ -95,9 +95,13 @@
 - Think of the tests as the outermost circle in the architecture. Nothing within the system depends on the tests, and the tests always depend inward on the components of the system.
 
 ### EJB and tightly coupling to the application "container"
+The idea is that any particular concept should originate in exactly one system.
+The hard part is getting all parts of the enterprise to agree on what those concepts actually are.
+
 - Because of this coupling to the heavyweight container, isolated unit testing is difficult. It is necessary to mock out the container, which is hard, or waste a lot of time deploying EJBs and tests to a real server. 
 - Reuse outside of the EJB architecture is effectively impossible, due to the tight coupling.
 - Even object-oriented programming is undermined. One bean cannot inherit from another bean.
+- Across an organization there are several definition of every concept term (eg. Product, Consumer, ...).
 
 ## Big Ball of Mud
 *Big Ball of Mud* is haphazardly structured, sprawling, sloppy, duct-tape and bailing wire, spaghetti code jungle.
@@ -125,3 +129,4 @@
 - http://alistair.cockburn.us/Hexagonal+architecture
 - Sam Newman: Building Microservices
 - http://www.laputan.org/mud
+- Michael T. Nyguard - Release it! (2nd edition)
