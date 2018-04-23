@@ -22,6 +22,12 @@
 
 **Tier** is a runtime organization (e.g. gateway tier, backend tier, storage tier).
 
+## API Design
+- API should take a form of use-cases.
+- When in doubt leave it out - You can always add, but you can never remove.
+- Implementation should not impact API.
+- Don't let implementation details “leak” into API.
+
 ## Clean Architecture
 ![Clean Architecture](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/CleanArchitecture.png)
 
@@ -132,3 +138,4 @@ Instead of creating a single system of record for any given concept, we should t
 - Sam Newman: Building Microservices
 - http://www.laputan.org/mud
 - Michael T. Nyguard - Release it! (2nd edition)
+- Joshua Bloch: How to Design a Good API and Why it Matters
