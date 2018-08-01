@@ -76,6 +76,8 @@ The conclusion that a consumer cannot buy availability should now be obvious fro
 ### Consistency of knowledge
 Consistency of knowledge is a strong concept. An agent does not know the data unless it is either the source of the knowledge, or it has promised to accept and assimilate the knowledge from the source.
 
+Consistency of promises is a matter that can be verified at the level of sources only. Promises made by different agents cannot be inconsistent.
+
 ## Systemic Promises
 Systems can promise things that individuals can’t.
 
@@ -98,4 +100,4 @@ A component cannot be intrinsically reusable, but it can be reusable relative to
 
 ## References
 - Bergstra, Burgess: Promise Theory
-- 
+- Burgess: Thinking in Promises
