@@ -17,7 +17,7 @@ something like “be red” for a light, or “win the race” for a sports pers
 
 **Imposition** - This is an attempt to induce cooperation in another agent (i.e., to implant an intention). It is complementary to the idea of a promise. Degrees of imposition include hints, advice, suggestions, requests, commands, and so on.
 
-**Obligation** - An imposition that implies a cost or penalty for noncompliance. It is more aggressive than a mere imposition.
+**Obligation** - An imposition that implies a cost or penalty for noncompliance. It is more aggressive than a mere imposition. Obligations have a formal status in state laws and regulations. There is no such public body of promises (promises are dynamical phenomenon concurrent with autonomous action, listing promises globally and statically is not plausible). Obligations may cause promises and promises may cause obligations, but promises have a physical reality as events in space and time, whereas obligations do not. Obligations are at a different level of abstraction altogether. Promises are made on a voluntary basis, for obligation is a voluntary concept almost irrational.
 
 **Assessment** - A decision about whether a promise has been kept or not. Every agent makes its own assessment about promises it is aware of. Often, assessment involves the observation of other agents’ behaviors.
 
