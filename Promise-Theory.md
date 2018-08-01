@@ -21,6 +21,11 @@ something like “be red” for a light, or “win the race” for a sports pers
 
 **Assessment** - A decision about whether a promise has been kept or not. Every agent makes its own assessment about promises it is aware of. Often, assessment involves the observation of other agents’ behaviors.
 
+### Reducing Uncertainty
+If an expectation about a piece of technology or about an agent is asserted with absolute certainty or merely with some quantified probability of being valid, the question immediately arises how that knowledge has been obtained, thereby increasing uncertainty rather than reducing it.
+
+Such existential questions do not arise for a piece of technology that has been delivered with promises to its users; they simply react to disappointing performance, perhaps losing trust in the promiser. Future promises from that same source would then be viewed with less credability. Conversely, if a piece of equipment out-performs the promised performance, that fact may lead to increased trust in the original promiser.
+
 ### Cooperation: The Polarity of Give and Take
 - **(+) promise** (to *give*) could be: “I promise you a rose garden,” or “I promise email service on port 25.”
 - **(-) promise** (to *use/receive*) could be: “I accept your offer of marriage,” or “I accept your promise of data, and add you to my access control list.”
@@ -44,6 +49,8 @@ Some promises cannot be made at the same time. For instance, a door cannot promi
 ## Agents
 Promised collaboration must be constructed from the bottom up.
 
+- Agents are autonomous. They can only make promises about their own behavior. No other agent can impose a promise upon them.
+- Making a promise involves passing information to an observer.
 - Promises apply to you (self) - the agent making them. By the definition of autonomy, that self is what every agent is garanteed to have control over.
 - Impositions or commands are something that apply to others  (non-self). That, by definition, is what you don't control.
 - Promises represent ongoing, persistent states, where command cannot.
@@ -53,6 +60,8 @@ Promised collaboration must be constructed from the bottom up.
 - Agents make promises and are responsible for keeping them.
 
 Each autonomous agent has its own independent view, that means agents form expectations independently, too. This is how we use promises in tandem with trust. Every possible observer, with access to part of the information, can individually make an assessment, and given their different circumstances, might arrive at different conclusions.
+
+- In a world without trust, promises would be completely ineffective.
 
 “Don’t tell me what you are doing, tell me what you are trying to achieve!”
 - What you are actually doing might not be at all related to what you are trying to achieve.
