@@ -19,6 +19,8 @@
 - Take responsibility for all breakages That result from your changes.
 - Trigger a new build whenever there is any change to upstream dependencies. This is the right thing to do, but it is not the norm in many teams—rather, they tend to only update their dependencies once their codebase is stable, perhaps at integration time, or when development has reached some other milestone. This behavior emphasizes stability, but at the cost of potential risk of spending a great deal of time integrating.
 
+![Continuous Integration Certification Test](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/ContinuousIntegrationCertification.png)
+
 ## Continuous Delivery
 
 **Deployment pipeline** - automated implementation (manifestation) of the applications's build, deploy, test, and release process for getting software from version control into the hands of your users.
@@ -90,3 +92,4 @@ dependency hell by controlling which versions of each library are available to p
 
 - Jez Humble: Continuous Delivery
 - https://martinfowler.com/bliki/ContinuousIntegrationCertification.html
+- http://www.jamesshore.com/Blog/Continuous-Integration-on-a-Dollar-a-Day.html
