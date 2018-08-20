@@ -89,3 +89,4 @@ dependency hell by controlling which versions of each library are available to p
 ## References
 
 - Jez Humble: Continuous Delivery
+- https://martinfowler.com/bliki/ContinuousIntegrationCertification.html
