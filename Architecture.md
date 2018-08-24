@@ -11,6 +11,7 @@
 - Performance is an architectural concern.
 - There is no such thing as an object relational mapper (ORM). Reason is simple: Object are not data structures. At least, they are not data structures from their users' point of view. The users of an object cannot see the data, sunce it is all private. Those users see only the public methods of that object. So, from the user's point of view, an object is simply a set of operations.
 - The devil is the implementation details, and it's really easy to fall at the last hurdle if you don't give that some thought, too.
+- When faced two or more options which are delivering roughly the same value, choose the one that makes future changes easier.
 
 **Component** is a reasonably large-scale code structure within an application, with a well-defined API, that could potentially be swapped out for another implementation.
 
