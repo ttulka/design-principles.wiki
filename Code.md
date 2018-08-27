@@ -66,6 +66,7 @@ The method should not invoke methods on objects that are returned by any of the 
 - Keep your concurrency-related code separate from other code.
 
 ### Comments
+- Comments should explain *why*, not *what*. They can optionally explain *how* if what’s written is particularly confusing.
 - Don’t comment bad code - rewrite it.
 - It is just plain silly to have a rule that says that every function must have a javadoc, or every variable must have a comment.
 
