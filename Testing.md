@@ -8,6 +8,22 @@
 - Organize tests so that each test’s data is only visible to that test.
 - Readability matters. Duplication is okay, if it improves readability. 
 
+TDD rules imply an order to the tasks of programming:
+1. *Red* — write a little test that doesn’t work, perhaps doesn’t even compile at first
+2. *Green* — make the test work quickly, committing whatever sins necessary in the process
+3. *Refactor* — eliminate all the duplication created in just getting the test to work
+
+The more stress you feel, the less testing you will do. The less testing you do, the more errors you will make. The more errors you make, the more stress you feel. Rinse and repeat.
+
+Refactoring (without automated tools) is likely to result in errors, errors that you won’t catch because you don’t have the tests -- write tests for the whole thing and refactor the whole thing.
+
+## General TDD Cycle:
+1. **Write a test**. Think about how you would like the operation in your mind to appear in your code. You are writing a story. Invent the interface you wish you had. Include all the elements in the story that you imagine will be necessary to
+calculate the right answers.
+2. **Make it run**. Quickly getting that bar green dominates everything else. If a clean, simple solution is obvious, type it in. If the clean, simple solution is obvious but it will take you a minute, make a note of it and get back to the main
+problem, which is getting the bar green in seconds. This shift in aesthetics is hard for some experienced software engineers. They only know how to follow the rules of good engineering. Quick green excuses all sins. But only for a moment.
+3. **Make it right**. Now that the system is behaving, put the sinful ways of the recent past behind you. Step back onto the straight and narrow path of software righteousness. Remove the duplication that you have introduced to get to quick green.
+
 ## Test Pyramid
 
 - If a higher-level test spots an error and there's no lower-level test failing, you need to write a lower-level test.
@@ -132,10 +148,9 @@ Behavior style of testing when a mock object tests whether an expected life cycl
 - **The liar**: A test that does not test what was supposed to test.
 
 ## References
-
+- Kent Beck: Test Driven Development: By Example
 - https://martinfowler.com/articles/microservice-testing
 - https://martinfowler.com/articles/mocksArentStubs.html
 - https://martinfowler.com/articles/practical-test-pyramid.html
-- Kent Beck: Test Driven Development: By Example
 - Jez Humble: Continuous Delivery
 - https://medium.com/javascript-scene/mocking-is-a-code-smell-944a70c90a6a
