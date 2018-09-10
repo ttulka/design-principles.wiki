@@ -62,3 +62,4 @@ Helps teams to simulate and rehearse accidents to give them the ability to pract
 ## References
 - Gene Kim, John Willis, Patrick Debois, Jez Humble: The DevOPS Handbook
 - Michael T. Nyguard - Release it! (2nd edition)
+- https://www.scrumguides.org
