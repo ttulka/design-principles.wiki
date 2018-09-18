@@ -7,7 +7,7 @@
 - Unit tests, component tests, and deployment tests are written and maintained exclusively by developers.
 - Test the code that you change.
 - The ideal test should be atomic. Having atomic tests means that the order in which they execute does not matter, eliminating a major cause of hard-to-track bugs.
-- Unit of isolation is the test - tests mustn't impact each other and be able to run in isolation. Don't mock component  (except very expensive resources) from the rest of the system.
+- Unit of isolation is the test - tests mustn't impact each other and must be able to run in isolation. Don't mock component  (except very expensive resources) from the rest of the system.
 - Organize tests so that each test’s data is only visible to that test.
 - Readability matters. Duplication is okay, if it improves readability. 
 
