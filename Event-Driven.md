@@ -35,3 +35,4 @@ The “database inside out” idea is important because a **replayable** log, co
 ## References
 - Ben Stopford: Designing Event-Driven Systems
 - https://martinfowler.com/eaaDev/EventCollaboration.html
+- https://www.infoq.com/presentations/microservices-events-first-design
