@@ -127,6 +127,8 @@ The repository is the mechanism that you should use to **retrieve and persist ag
 
 The repository is the **contract between the domain model and the persistence store**. It should be written **only in terms of the domain** and without a thought to the underlying persistence framework. Define intent and make it explicit; do not treat the repository contract like object-oriented (OO) code.
 
+In CRUD (create-read-update-delete), a factory represents the "C" and a repository the "RUD".
+
 - Aim for lower cardinality by adding constraints to collections:
 ```
 class ContractRepo {
