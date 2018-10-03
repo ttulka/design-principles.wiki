@@ -97,4 +97,5 @@ Nothing in Scrum is designed for managing projects; rather, it is a product-deve
 ## References
 - Gene Kim, John Willis, Patrick Debois, Jez Humble: The DevOPS Handbook
 - Michael T. Nyguard - Release it! (2nd edition)
+- Evan Leybourn, Shane Hastie: #noprojects - A Culture of Continuous Value
 - https://www.scrumguides.org
