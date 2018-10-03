@@ -46,6 +46,41 @@ A group called the DevOps team sitting between development and operations with t
 #### Game Day
 Helps teams to simulate and rehearse accidents to give them the ability to practice. First, schedule a catastrophic event, such as the simulated destruction of an entire data center. Then give teams time to prepare, to eliminate all the single points of failure and to create the necessary monitoring procedures, failover procedures etc.
 
+## #noprojects
+
+Projects are decoupling delivery from value, because it's much simpler to measure an output than an outcome. 
+
+- Projects provide an illusion of predictability.
+- The requirements will not be completely known until after the users have used the finished product.
+
+Project-management process is fundamentally designed to separate the work done from the business benefits. How many projects have you experienced that have claimed success (on time and on budget) but, after the project was closed and the project manager moved on, still failed to deliver the expected business benefits?
+
+You are not in business to make money. That is not your purpose. If you’re focusing on making money, you’re not focusing on creating value for your customer. Making money is how you show that you are actually solving that need.
+
+### The Agile Manifesto
+
+- Individuals and interactions over processes and tools.
+- Working software over comprehensive documentation.
+- Customer collaboration over contract negotiation.
+- Responding to change over following a plan.
+
+1. *We value individuals and interactions over processes and tools.* That is, while processes and tools can help sustain a consistent level of output, motivated individuals and teams collaborating and working together are more creative and can produce higher quality work.
+1. *We value working software over comprehensive documentation.* This means that while processes that support delivery are important, the team’s focus should be on delivering to the customer’s needs.
+1. *We value customer collaboration over contract negotiation.* Written contracts are still important. However, you should be treating your customer as a partner, not as an opponent. The goal of an agile contract is to facilitate rather than protect, though it can do that as well.
+1. *We value responding to change over following a plan.* Under agile, plans are useful as a guide, but adapting to your customer’s changing requirements brings greater business value to both you and your customer.
+
+Nothing in Scrum is designed for managing projects; rather, it is a product-development framework.
+
+### Seven principles of continuous innovation you must follow to succeed in the 21st century
+
+1. delighting clients,
+1. self-organizing teams,
+1. client-driven iterations,
+1. delivering value to clients every iteration,
+1. radical transparency,
+1. continuous self-improvement, and
+1. interactive communication.
+
 ## Testing
 ### Ideal Testing Pyramid
 1. Manual testing
