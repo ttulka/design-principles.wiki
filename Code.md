@@ -72,6 +72,9 @@ The method should not invoke methods on objects that are returned by any of the 
 - Don’t comment bad code - rewrite it.
 - It is just plain silly to have a rule that says that every function must have a javadoc, or every variable must have a comment.
 
+## Imperative vs. Declarative Style
+Imperative style technically can't be combined with declarative. Once you start using imperative, you're doomed to stay with it, and eventually your entire codebase will become imperative.
+
 ## References 
 - Robert C. Martin: Clean Code
 - Neal Ford: Functional Thinking
