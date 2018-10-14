@@ -1,3 +1,5 @@
+*If I don't understand you, it's your failt* (Yegor Bugayenko)
+
 *1. Make it work, 2. Make it right, 3. Make it fast, 4. Make it cheap.* (Kent Beck)
 
 - Before a solution can be found, the source of the problem has to be identified.
@@ -75,3 +77,4 @@ The method should not invoke methods on objects that are returned by any of the 
 - Neal Ford: Functional Thinking
 - https://pragprog.com/articles/tell-dont-ask
 - Jez Humble: Continuous Delivery
+- Yegor Bugayenko: Elegant Objects
