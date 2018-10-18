@@ -155,5 +155,6 @@ Behavior style of testing when a mock object tests whether an expected life cycl
 - https://martinfowler.com/articles/microservice-testing
 - https://martinfowler.com/articles/mocksArentStubs.html
 - https://martinfowler.com/articles/practical-test-pyramid.html
+- https://blog.cleancoder.com/uncle-bob/2014/05/14/TheLittleMocker.html
 - Jez Humble: Continuous Delivery
 - https://medium.com/javascript-scene/mocking-is-a-code-smell-944a70c90a6a
