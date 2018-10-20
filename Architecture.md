@@ -140,3 +140,4 @@ Instead of creating a single system of record for any given concept, we should t
 - http://www.laputan.org/mud
 - Michael T. Nyguard - Release it! (2nd edition)
 - Joshua Bloch: How to Design a Good API and Why it Matters
+- https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html
