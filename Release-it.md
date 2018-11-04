@@ -179,6 +179,12 @@ Testing - even agile, pragmatic, atuomated testing - is not enough to prove that
 We can't simulate all aspects in a nonproduction environment because of the scale problem. We also can't gain confidence by testing components in solation. It turns out that like concurrency, safety is not a composable property. Two services may each be safe on their own, but the composition of them isn't neccessarily safe.
 
 Any software, no matter how big, small, complex, or simple it is, inevitably contains an unlimited number of bugs. It is only a question of how many of them we can discover, fix, and how many deliver to end-users.
+- We have to design our products so that they help us discover bugs.
+- The cheapest and most effective way to discover bugs is to make software *fragile*. Software that breaks often does a big favor to the entire project, helping us to discover and document defects earlier and more easily.
+- Throw as many exceptions as possible.
+- Defects are there anyway, the question is how the product will behave when the issue occurs.
+
+*Fail save* makes bugs more expensive. We need time and resources to find out exactly where the bugs are, and to determine when and why they appear. 
 
 ## References
 - Michael T. Nyguard - Release it! (2nd edition)
