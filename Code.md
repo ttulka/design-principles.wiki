@@ -2,6 +2,8 @@
 
 *1. Make it work, 2. Make it right, 3. Make it fast, 4. Make it cheap.* (Kent Beck)
 
+Maintainability is the most important quality of any modern software, and it may be measure as "the time required for me to understand your code" before I can make any modifications.
+
 - Before a solution can be found, the source of the problem has to be identified.
 - Always understand one level below your normal abstraction layer.
 - Evolve your program toward the problem, not the other way around.
