@@ -31,6 +31,7 @@ Maintainability is the most important quality of any modern software, and it may
 ### Functions
 - Functions should do one thing. Do it well and do it only.
 - Functions should be small.
+- Any function with more than one statement is a candidate for refactoring. Ideally, all functions must have just a single statement, and that statement must be `return`.
 - Statements within the function must be all at the same level of abstraction.
 - **Stepdown Rule** - descending one level of abstraction at a time as the list of functions reads itself down.
 - Three arguments (triadic) should be avoided where possible. More than three (polyadic) requires very special justification—and then shouldn’t be used anyway.
