@@ -50,6 +50,7 @@ Maintainability is the most important quality of any modern software, and it may
 
 #### Liskov Substitution Principle (LSP)
 - Subtyping also known as substitutability.
+
 While subtyping is a very good thing in object-oriented programming, implementation inheritance just makes code messy and difficult to maintain. We must not reuse code by copying it from other places. We must not treat our objects as though they are made of pieces. They are solid, and we can't modify them by inheritance. We cannot create new objects by taking or replacing pieces of existing ones. Our objects must either be alive and solid, or dead and made of pieces. - Don't kill your objects, don't use implementation inheritance. - Use composition via encapsulation instead.
 
 #### The Law of Demeter
