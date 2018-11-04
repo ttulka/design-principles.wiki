@@ -7,6 +7,12 @@
 
 - Pre-autoscale by upping the configuration before the marketing event goes out.
 
+Scalability has no theoretical limit. We may be restricted by our implementation, but in a perfectly scalable system, we could scale forever.
+
+Scalability is the number of requests we can handle at a time (i.e. the load). The number of requests we can handle at a time (i.e. the load). That's the reason reactive microservices focus on improving Scalability.
+
+Performance and Scalability can be measured by requests/second.
+
 It's unlikely you can build a test farm the same size as your production environment. Scaling cannot be tested out - it must be designed out.
 
 Patterns that work fine in small environments or one-to-one environments might slow down or fall completely when moved to the production sizes.
