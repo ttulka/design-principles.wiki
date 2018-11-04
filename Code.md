@@ -64,7 +64,9 @@ A module should not know about the innards of the objects it manipulates.
 
 The method should not invoke methods on objects that are returned by any of the allowed functions. In other words, talk to friends, not to strangers.
 
-- Data structures with no behavior, then they naturally expose their internal structure, and so *Demeter* does not apply (eg. `String outputDir = ctxt.options.scratchDir.absolutePath;`).
+Getters are not methods that create objects as described in the Law. They do exactly the same thing as direct access to object attributes through the dot operator. They don't create objects, they just return them, and so they are against the Law.
+
+- Data structures with no behavior, then they naturally expose their internal structure, and so *Demeter* does not apply (eg. `String outputDir = ctxt.options.scratchDir.absolutePath;`). - not OOP at all!
 
 #### Boundaries and Cooperation
 - *Events* (sender doesn't expect anything particular to happen) vs *Commands* (sender expects something particular to happen) - naming semantic is different here and it's important to be consistent in the system.
