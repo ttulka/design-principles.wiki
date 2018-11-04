@@ -20,6 +20,11 @@
 - Single-letter names can ONLY be used as local variables inside short methods. The length of a name should correspond to the size of its scope.
 - It is a bad idea to prefix every class.
 - When constructors are overloaded, use static factory methods with names that describe the arguments.
+- When using rather short (like three lines) functions, single-letter variable names are a perfect choice.
+- Using descriptive variable names is a patch, not a cure. They do make code more readable, but they don't solve the root cause of the problem - its high complexity.
+- Instead of hiding the complexity issue, we need to make it more visible - we simply need to prohibit long variable names.
+- Code must be descriptive enough by itself. Each scope of visibility (method, class, script) must only have as many variables as it can have without making the names longer than single or plural nouns. When it becomes necessary to make names longer, the scope has to be broken down into smaller ones.
+- So, don't use any compound names anywhere in the code. If you can't explain your code using just single and plural nouns, refactor the code.
 
 ### Functions
 - Functions should do one thing. Do it well and do it only.
