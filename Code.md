@@ -90,6 +90,8 @@ Getters are not methods that create objects as described in the Law. They do exa
 ## Imperative vs. Declarative Style
 Imperative style technically can't be combined with declarative. Once you start using imperative, you're doomed to stay with it, and eventually your entire codebase will become imperative.
 
+*Good code hides the algorithm behind it, while bad code makes it visible.* (Some guy)
+
 ## References 
 - Robert C. Martin: Clean Code
 - Neal Ford: Functional Thinking
