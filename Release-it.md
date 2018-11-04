@@ -178,8 +178,11 @@ Testing - even agile, pragmatic, atuomated testing - is not enough to prove that
 
 We can't simulate all aspects in a nonproduction environment because of the scale problem. We also can't gain confidence by testing components in solation. It turns out that like concurrency, safety is not a composable property. Two services may each be safe on their own, but the composition of them isn't neccessarily safe.
 
+Any software, no matter how big, small, complex, or simple it is, inevitably contains an unlimited number of bugs. It is only a question of how many of them we can discover, fix, and how many deliver to end-users.
+
 ## References
 - Michael T. Nyguard - Release it! (2nd edition)
+- Yegor Bugayenko: Elegant Objects
 - https://www.reactivemanifesto.org
 - CAP Theorem: https://www.youtube.com/watch?v=MRtOtQXiUUU
 - Sharding Effects: https://www.youtube.com/watch?v=tekgG9CMRj0
