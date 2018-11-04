@@ -181,3 +181,4 @@ We can't simulate all aspects in a nonproduction environment because of the scal
 ## References
 - Michael T. Nyguard - Release it! (2nd edition)
 - https://www.reactivemanifesto.org
+- CAP Theorem: https://www.youtube.com/watch?v=MRtOtQXiUUU
