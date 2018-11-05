@@ -158,3 +158,4 @@ Behavior style of testing when a mock object tests whether an expected life cycl
 - https://blog.cleancoder.com/uncle-bob/2014/05/14/TheLittleMocker.html
 - Jez Humble: Continuous Delivery
 - https://medium.com/javascript-scene/mocking-is-a-code-smell-944a70c90a6a
+- https://medium.com/javascript-scene/rethinking-unit-test-assertions-55f59358253f
