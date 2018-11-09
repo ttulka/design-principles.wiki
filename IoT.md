@@ -5,3 +5,4 @@ Creation of identity, where things by themselves create their own identity on th
 
 ## References 
 - https://www.javacodegeeks.com/2018/11/iot-platforms-overview-build.html
+- https://www.javacodegeeks.com/2018/11/coap-protocol-step-step-guide.html
