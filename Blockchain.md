@@ -6,3 +6,4 @@ There is no way that Bitcoin could possibly scale to being a general utility. At
 - Blockchain Demo: https://anders.com/blockchain
 - Web 3.0 Explained: https://www.youtube.com/watch?v=aPVmd7SyKfQ
 - David Gerard: Attack of the 50 Foot Blockchain
+- https://blog.po.et/in-the-crypto-ecosystem-its-still-1968-but-we-re-moving-fast-8995770a2863
