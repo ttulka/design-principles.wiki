@@ -1,3 +1,5 @@
+"Can Great Satoshi create a block so big that even he can’t propagate it?" 🤔
+
 There is no way that Bitcoin could possibly scale to being a general utility. At 1 MB per block, the blockchain can only do a maximum of 7 transactions per second, worldwide total!
 
 ## References
