@@ -159,3 +159,4 @@ Behavior style of testing when a mock object tests whether an expected life cycl
 - Jez Humble: Continuous Delivery
 - https://medium.com/javascript-scene/mocking-is-a-code-smell-944a70c90a6a
 - https://medium.com/javascript-scene/rethinking-unit-test-assertions-55f59358253f
+- https://medium.com/javascript-scene/the-outrageous-cost-of-skipping-tdd-code-reviews-57887064c412
