@@ -134,6 +134,14 @@ Transactions are added to the new block, prioritized by the highest-fee transact
 
 Each block mined on top of the one containing the transaction counts as an additional confirmation for a transaction. As the blocks pile on top of each other, it becomes exponentially harder to reverse the transaction, thereby making it more and more trusted by the network.
 
+As the reward decreases over time and the number of transactions per block increases, a greater proportion of bitcoin mining earnings will come from fees. Gradually, the mining reward will be dominated by transaction fees, which will form the primary incentive for miners. After 2140, the amount of new bitcoin in each block drops to zero and bitcoin mining will be incentivized only by transaction fees.
+
+*Threshold the target* - the goal is to find a hash that is numerically less than the target. If we decrease the target, the task of finding a hash that is less than the target becomes more and more difficult.
+
+The Proof-of-Work target is a dynamic parameter that is periodically adjusted to meet a 10-minute block interval goal. In simple terms, the target is set so that the current mining power will result in a 10-minute block interval.
+
+If the network is finding blocks faster than every 10 minutes, the difficulty increases (target decreases). If block discovery is slower than expected, the difficulty decreases (target increases).
+
 ### Pay-to-Script-Hash (P2SH)
 
 P2SH means “pay to a script matching this hash, a script that will be presented later when this output is spent”.
@@ -184,6 +192,7 @@ Nodes that implement SPV have weaker privacy than a full node. A full node recei
 Bloom filters are a way to reduce the loss of privacy.
 
 #### Transaction Pools
+
 Almost every node on the bitcoin network maintains a temporary list of unconfirmed transactions called the memory pool, mempool, or transaction pool. Nodes use this pool to keep track of transactions that are known to the network but are not yet included in the blockchain.
 
 ### Bitcoin Blockchain
