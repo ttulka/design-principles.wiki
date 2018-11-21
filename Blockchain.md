@@ -40,7 +40,9 @@ A bitcoin address is not the same as a public key. Bitcoin addresses are derived
 | BIP-38 Encrypted Private Key | 0x0142     | 6P         |
 | BIP-32 Extended Public Key   | 0x0488B21E | xpub       |
 
-#### Multisignature Addresses
+#### Multisignature
+
+Multisignature scripts set a condition where N public keys are recorded in the script and at least M of those must provide signatures to unlock the funds.
 
 The bitcoin multi-signature feature is designed to require M signatures (also known as the “threshold”) from a total of N keys, known as an M-of-N multisig, where M is equal to or less than N.
 
@@ -131,6 +133,93 @@ New transactions are added to a temporary pool of unverified transactions mainta
 Transactions are added to the new block, prioritized by the highest-fee transactions first and a few other criteria. Each miner starts the process of mining a new block of transactions as soon as he receives the previous block from the network, knowing he has lost that previous round of competition. He immediately creates a new block, fills it with transactions and the fingerprint of the previous block, and starts calculating the Proof-of-Work for the new block. Each miner includes a special transaction in his block, one that pays his own bitcoin address the block reward plus the sum of transaction fees from all the transactions included in the block.
 
 Each block mined on top of the one containing the transaction counts as an additional confirmation for a transaction. As the blocks pile on top of each other, it becomes exponentially harder to reverse the transaction, thereby making it more and more trusted by the network.
+
+### Pay-to-Script-Hash (P2SH)
+
+P2SH means “pay to a script matching this hash, a script that will be presented later when this output is spent”.
+
+In P2SH transactions, the locking script that is replaced by a hash is referred to as the redeem script because it is presented to the system at redemption time rather than as a locking script.
+
+P2SH feature is the ability to encode a script hash as an address. For example, hashed and Base58Check-encoded
+as a P2SH address, becomes 39RF6JqABiHdYHkfChV6USGMe6Nsr66Gzw.
+Now, the owner can give this “address” to his customers and they can use almost any bitcoin wallet to make a simple payment, as if it were a bitcoin address. The 3 prefix gives them a hint that this is a special type of address, one corresponding to a script instead of a public key, but otherwise it works in exactly the same way as a payment to a bitcoin address.
+
+P2SH addresses hide all of the complexity, so that the person making a payment does not see the script.
+
+- Complex scripts are replaced by shorter fingerprints in the transaction output, making the transaction smaller.
+- Scripts can be coded as an address.
+- P2SH shifts the burden of constructing the script to the recipient, not the sender.
+- P2SH shifts the burden in data storage for the long script from the output (which is in the UTXO set) to the input (stored on the blockchain).
+
+### Bitcoin Network
+
+Bitcoin is structured as a peer-to-peer network architecture on top of the internet.
+
+All the peers are all equal, that there are no “special” nodes, and that all nodes share the burden of providing network services. The network nodes interconnect in a mesh network with a “flat” topology. There is no server, no centralized service, and no hierarchy within the network. Nodes in a P2P network both provide and consume services at the same time.
+
+#### Network Discovery
+
+A new node must discover at least one existing node on the network and connect to it. The geographic location of other nodes is irrelevant; the bitcoin network topology is not geographically defined.
+
+How does a new node find peers? The first method is to query DNS using a number of “DNS seeds,” which are DNS servers that provide a list of IP addresses of bitcoin nodes. Some of those DNS seeds provide a static list of IP addresses of stable bitcoin listening nodes. Some of the DNS seeds are custom implementations of BIND (Berkeley Internet Name Daemon) that return a random subset from a list of bitcoin node addresses collected by a crawler or a long-running bitcoin node.
+
+Alternatively, a bootstrapping node that knows nothing of the network must be given the IP address of at least one bitcoin node, after which it can establish connections through further introductions.
+
+If there is no traffic on a connection, nodes will periodically send a message to maintain the connection. If a node has not communicated on a connection for more than 90 minutes, it is assumed to be disconnected.
+
+*Full nodes* are nodes that maintain a full blockchain with all transactions.
+
+A full blockchain node verifies a transaction by checking the entire chain of thousands of blocks below it in order to guarantee that the UTXO is not spent, whereas an SPV node checks how deep the block is buried by a handful of blocks above it.
+
+#### Simplified Payment Verification (SPV)
+
+Simplified payment verification (SPV) method is used to allow them to operate without storing the full blockchain. These types of clients are called SPV clients or lightweight clients.
+
+SPV nodes download only the block headers and do not download the transactions included in each block.
+
+SPV verifies transactions by reference to their depth in the blockchain instead of their height. Whereas a full blockchain node will construct a fully verified chain of thousands of blocks and transactions reaching down the blockchain (back in time) all the way to the genesis block, an SPV node will verify the chain of all blocks (but not all transactions) and link that chain to the transaction of interest.
+
+Nodes that implement SPV have weaker privacy than a full node. A full node receives all transactions and therefore reveals no information about whether it is using some address in its wallet.
+
+Bloom filters are a way to reduce the loss of privacy.
+
+#### Transaction Pools
+Almost every node on the bitcoin network maintains a temporary list of unconfirmed transactions called the memory pool, mempool, or transaction pool. Nodes use this pool to keep track of transactions that are known to the network but are not yet included in the blockchain.
+
+### Bitcoin Blockchain
+
+The blockchain data structure is an ordered, back-linked list of blocks of transactions. The blockchain can be stored as a flat file, or in a simple database. The Bitcoin Core client stores the blockchain metadata using Google’s LevelDB database. Blocks are linked “back,” each referring to the previous block in the chain.
+
+The sequence of hashes linking each block to its parent creates a chain going back all the way to the first block ever created, known as the *genesis block*.
+
+Although a block has just one parent, it can temporarily have multiple children. Each of the children refers to the same block as its parent and contains the same (parent) hash in the “previous block hash” field. Multiple children arise during a blockchain “fork,” a temporary situation that occurs when different blocks are discovered almost simultaneously by different miners.
+
+#### Block Header
+
+The block header consists of three sets of block metadata. First, there is a reference to a previous block hash, which connects this block to the previous block in the blockchain. The second set of metadata, namely the difficulty, timestamp, and nonce, relate to the mining competition.
+
+The third piece of metadata is the merkle tree root, a data structure used to efficiently summarize all the transactions in the block.
+
+The primary identifier of a block is its cryptographic hash, a digital fingerprint, made by hashing the block header twice through the SHA256 algorithm.
+
+A second way to identify a block is by its position in the blockchain, called the block height. The first block ever created is at block height 0 (zero).
+
+A block’s block hash always identifies a single block uniquely. A block also always has a specific block height. However, it is not always the case that a specific block height can identify a single block. Rather, two or more blocks might compete for a single position in the blockchain.
+
+#### Merkle Trees
+
+Each block in the bitcoin blockchain contains a summary of all the transactions in the block using a merkle tree.
+
+A merkle tree, also known as a binary hash tree, is a data structure used for efficiently summarizing and verifying the integrity of large sets of data. Merkle trees are binary trees containing cryptographic hashes.
+
+Merkle trees are used in bitcoin to summarize all the transactions in a block, producing an overall digital fingerprint of the entire set of transactions, providing a very efficient process to verify whether a transaction is included in a block.
+
+It can be checked if any one data element is included in the tree with at most 2*log (N) calculations.
+
+Duplicating one data element achieves an even number of data elements: 
+![Duplicating one data element achieves an even number of data elements](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/bitcoin-merkle-tree.png)
+
+Merkle trees are used extensively by SPV nodes. SPV nodes don’t have all transactions and do not download full blocks, just block headers. In order to verify that a transaction is included in a block, without having to download all the transactions in the block, they use an authentication path, or merkle path.
 
 ## References
 - Andreas M. Antonopoulos: Mastering Bitcoin
