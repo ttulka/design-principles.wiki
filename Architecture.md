@@ -142,3 +142,4 @@ Instead of creating a single system of record for any given concept, we should t
 - Joshua Bloch: How to Design a Good API and Why it Matters
 - https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html
 - Simon Brown - Modular Monoliths https://m.youtube.com/watch?v=5OjqD-ow8GE
+- Moduliths: https://github.com/odrotbohm/moduliths
