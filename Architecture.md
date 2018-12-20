@@ -29,7 +29,50 @@
 - Implementation should not impact API.
 - Don't let implementation details “leak” into API.
 
+## Common Architectural Approaches
+
+### Package by layer
+Organize code based upon what the code does from a **technical perspective**. Horizontal view.
+
+![Package by layer](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Package-by-layer.png)
+
+- Changes to a layred architecture usually results in changes across all layers.
+
+### Package by feature
+Organize code based upon what the code does from a **functional perspective**. Vertical view.
+
+![Package by feature](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Package-by-feature.png)
+
+- Higher cohesion, lower coupling, easier to find related code
+- Promlematic when a feature needs functionality of another (Customer needs Order etc.)
+
+### Ports and adapters (variations are _Hexagonal_, _Clean_ or _Onion_ architectures)
+Keep domain related code separate from technical details.
+
+![Ports and adapters](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters.png)
+
+- The "inside" is technology agnostic, and is often described in terms of a ubiquitous language
+- The "outside" is technology specific (database, frameworks, third-parties, ...)
+
+![Ports and adapters - in-outside](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters_in-outside.png)
+
+- May end up creating a lot of adapting and abstracting code, which is not really necessary.
+
+### Package by component
+Organize code based by bundling together everything related to a **component**.
+
+- Hybrid approach to package by layer and package by feature.
+- System > Container > Component > Code element
+- Separates visual things (UI, web, ...) from the non-visible functionality.
+
+![Package by component](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Package-by-component.png)
+
+- Separate interface from implementation
+- Don't use `public` when not necessary to avoid creating of the big ball of mud
+
 ## Clean Architecture
+The code structure should reflect the architectural intent.
+
 ![Clean Architecture](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/CleanArchitecture.png)
 
 - A service must get what it needs; example: by image processing must get the image as file or inputstream, not only an id to get the file via a service in a higher layer -> violate clean architecture layers.
@@ -85,7 +128,7 @@
 
 ![Cohesion principles: tension diagram](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/CohesionPrinciplesTensionDiagram.jpg)
 
-## Hexagonal Architecture (Ports and Adapters)
+## Hexagonal Architecture
 - Every piece of functionality the application offers is available through an API.
 - The application can be deployed in *headless* mode, so only the API is available, and other programs can make use of its functionality.
 - The application communicates over *ports* to external agencies.
