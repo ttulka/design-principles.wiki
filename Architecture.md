@@ -55,8 +55,8 @@ Keep **domain** related code separate from **technical details**.
 
 ![Ports and adapters](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters.png)
 
-- The "inside" is technology agnostic, and is often described in terms of a ubiquitous language
-- The "outside" is technology specific (database, frameworks, third-parties, ...)
+- The "inside" is technology agnostic, and is often described in terms of a ubiquitous language.
+- The "outside" is technology specific (database, frameworks, third-parties, ...).
 - The "outside" depends on the "inside" - never the other way around.
 
 ![Ports and adapters - in-outside](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters_in-outside.png)
@@ -65,16 +65,16 @@ Keep **domain** related code separate from **technical details**.
 - It's still possible, but mostly undesirable, to bypass the business logic layer to skip around adjacent neigbors (like calling the repository direct from the controller) - _relaxed layered architecture_.
 
 ### Package by component
-Organize code based by bundling together everything related to a **component**.
+Organize code based by bundling **together everything related** to a component.
 
 - Hybrid approach to package by layer and package by feature.
-- Component here is a grouping of related functionality behind an interface, which resides inside an execution environment like an application. System > Container (eg. webapp) > Component (eg. service) > Code element (eg. class)
+- Component here is a grouping of related functionality behind an interface, which resides inside an execution environment like an application. System > Container (eg. webapp) > Component (eg. service) > Code element (eg. class).
 - Separates visual things (UI, web, ...) from the non-visible functionality.
 
 ![Package by component](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Package-by-component.png)
 
-- Separate interface from implementation
-- Don't use `public` when not necessary to avoid creating of the big ball of mud
+- Separate interface from implementation.
+- Don't use `public` when not necessary to avoid creating of the big ball of mud.
 
 ## Clean Architecture
 The code structure should reflect the architectural intent.
