@@ -51,7 +51,7 @@ Organize code based upon what the code does from a **functional perspective**. V
 - Promlematic when a feature needs functionality of another (Customer needs Order etc.).
 
 ### Ports and adapters (variations are _Hexagonal_, _Clean_ or _Onion_ architectures)
-Keep domain related code separate from technical details.
+Keep **domain** related code separate from **technical details**.
 
 ![Ports and adapters](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters.png)
 
