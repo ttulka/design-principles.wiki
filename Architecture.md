@@ -30,6 +30,7 @@
 - Don't let implementation details “leak” into API.
 
 ## Common Architectural Approaches
+All the following approaches are syntactically identical - Java packages become irrelevant if all of the types are marked as public. So it's important not to use the `public` keyword as default and make public only those classes which are a part of the API - the devil is the implementation details.
 
 ### Package by layer
 Organize code based upon what the code does from a **technical perspective**. Horizontal view.
@@ -37,14 +38,17 @@ Organize code based upon what the code does from a **technical perspective**. Ho
 ![Package by layer](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Package-by-layer.png)
 
 - Changes to a layred architecture usually results in changes across all layers.
+- Does't screams anything about the business domain.
+- With the software grow in scale and complexity three large buckets of code isn't sufficient.
 
 ### Package by feature
 Organize code based upon what the code does from a **functional perspective**. Vertical view.
 
 ![Package by feature](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Package-by-feature.png)
 
-- Higher cohesion, lower coupling, easier to find related code
-- Promlematic when a feature needs functionality of another (Customer needs Order etc.)
+- Top-level organization screams something about the business domain.
+- Higher cohesion, lower coupling, easier to find related code (all sitting in a single package rather then being spread out).
+- Promlematic when a feature needs functionality of another (Customer needs Order etc.).
 
 ### Ports and adapters (variations are _Hexagonal_, _Clean_ or _Onion_ architectures)
 Keep domain related code separate from technical details.
@@ -53,16 +57,18 @@ Keep domain related code separate from technical details.
 
 - The "inside" is technology agnostic, and is often described in terms of a ubiquitous language
 - The "outside" is technology specific (database, frameworks, third-parties, ...)
+- The "outside" depends on the "inside" - never the other way around.
 
 ![Ports and adapters - in-outside](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters_in-outside.png)
 
 - May end up creating a lot of adapting and abstracting code, which is not really necessary.
+- It's still possible, but mostly undesirable, to bypass the business logic layer to skip around adjacent neigbors (like calling the repository direct from the controller) - _relaxed layered architecture_.
 
 ### Package by component
 Organize code based by bundling together everything related to a **component**.
 
 - Hybrid approach to package by layer and package by feature.
-- System > Container > Component > Code element
+- Component here is a grouping of related functionality behind an interface, which resides inside an execution environment like an application. System > Container (eg. webapp) > Component (eg. service) > Code element (eg. class)
 - Separates visual things (UI, web, ...) from the non-visible functionality.
 
 ![Package by component](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Package-by-component.png)
