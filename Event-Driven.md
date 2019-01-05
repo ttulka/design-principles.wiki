@@ -40,3 +40,4 @@ The “database inside out” idea is important because a **replayable** log, co
 - Testing Your Message-Driven Application:  https://www.infoq.com/presentations/testing-events-integration-messages (https://github.com/spring-cloud-samples/messaging-application)
 - Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
 - Two Generals Problem: https://www.youtube.com/watch?v=YH2o88BK5ww
+- Delivery Guarantees: https://www.youtube.com/watch?v=SPACIKPTWcU
