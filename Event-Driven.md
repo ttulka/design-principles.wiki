@@ -38,3 +38,4 @@ The “database inside out” idea is important because a **replayable** log, co
 - https://www.infoq.com/presentations/microservices-events-first-design
 - Event Sourcing You are doing it wrong https://www.youtube.com/watch?v=GzrZworHpIk
 - Testing Your Message-Driven Application:  https://www.infoq.com/presentations/testing-events-integration-messages (https://github.com/spring-cloud-samples/messaging-application)
+- Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
