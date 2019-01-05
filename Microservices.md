@@ -78,3 +78,4 @@
 ## References 
 - Sam Newman: Building Microservices
 - Susan J. Fowler: Production‑Ready Microservices
+- Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
