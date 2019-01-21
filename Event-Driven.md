@@ -31,6 +31,8 @@ Problems with today approaches:
 
 The “database inside out” idea is important because a **replayable** log, combined with a set of **views**, is a far more malleable entity than a single shared database. The different views can be tuned to **different people’s needs**, but are all derived from the **same source of truth**: the log.
 
+### Event Sourcing 
+Event sourcing is an implementation strategy for the persistence of state, e.g. of aggregates. This strategy should not be exposed beyond the boundaries of aggregates.
 
 ## References
 - Ben Stopford: Designing Event-Driven Systems
@@ -41,3 +43,4 @@ The “database inside out” idea is important because a **replayable** log, co
 - Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
 - Two Generals Problem: https://www.youtube.com/watch?v=YH2o88BK5ww
 - Delivery Guarantees: https://www.youtube.com/watch?v=SPACIKPTWcU
+- Domain Events vs. Event Sourcing: https://www.innoq.com/en/blog/domain-events-versus-event-sourcing/
