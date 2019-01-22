@@ -98,3 +98,4 @@ Imperative style technically can't be combined with declarative. Once you start 
 - https://pragprog.com/articles/tell-dont-ask
 - Jez Humble: Continuous Delivery
 - Yegor Bugayenko: Elegant Objects
+- Decomposition of responsibility: https://www.yegor256.com/2016/08/30/decomposition-of-responsibility.html
