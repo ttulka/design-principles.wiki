@@ -99,3 +99,4 @@ Imperative style technically can't be combined with declarative. Once you start 
 - Jez Humble: Continuous Delivery
 - Yegor Bugayenko: Elegant Objects
 - Decomposition of responsibility: https://www.yegor256.com/2016/08/30/decomposition-of-responsibility.html
+- Design Patterns and Anti-Patterns: https://www.yegor256.com/2016/02/03/design-patterns-and-anti-patterns.html
