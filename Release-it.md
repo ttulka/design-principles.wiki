@@ -1,3 +1,4 @@
+Software is released, not when it is known to be correct, but when the rate of discovering errors slow down to one that management considers acceptable.
 
 ## Stability 
 
