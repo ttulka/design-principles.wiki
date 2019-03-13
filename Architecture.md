@@ -192,3 +192,4 @@ Instead of creating a single system of record for any given concept, we should t
 - https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html
 - Simon Brown - Modular Monoliths https://m.youtube.com/watch?v=5OjqD-ow8GE
 - Modulithic applications with Spring: https://www.youtube.com/watch?v=0Sw4EthrT9E (https://github.com/odrotbohm/moduliths)
+- Clean Architecture with Java 11: https://medium.com/slalom-engineering/clean-architecture-with-java-11-f78bba431041
