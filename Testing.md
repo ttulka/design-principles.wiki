@@ -177,6 +177,7 @@ Behavior style of testing when a mock object tests whether an expected life cycl
 - https://martinfowler.com/articles/practical-test-pyramid.html
 - https://blog.cleancoder.com/uncle-bob/2014/05/14/TheLittleMocker.html
 - Jez Humble: Continuous Delivery
+- Lisa Crispin, Janet Gregory: Agile Testing
 - https://medium.com/javascript-scene/mocking-is-a-code-smell-944a70c90a6a
 - https://medium.com/javascript-scene/rethinking-unit-test-assertions-55f59358253f
 - https://medium.com/javascript-scene/the-outrageous-cost-of-skipping-tdd-code-reviews-57887064c412
