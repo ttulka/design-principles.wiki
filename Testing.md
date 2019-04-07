@@ -20,12 +20,32 @@ The more stress you feel, the less testing you will do. The less testing you do,
 
 Refactoring (without automated tools) is likely to result in errors, errors that you won’t catch because you don’t have the tests -- write tests for the whole thing and refactor the whole thing.
 
-## General TDD Cycle:
+## General TDD Cycle
 1. **Write a test**. Think about how you would like the operation in your mind to appear in your code. You are writing a story. Invent the interface you wish you had. Include all the elements in the story that you imagine will be necessary to
 calculate the right answers.
 2. **Make it run**. Quickly getting that bar green dominates everything else. If a clean, simple solution is obvious, type it in. If the clean, simple solution is obvious but it will take you a minute, make a note of it and get back to the main
 problem, which is getting the bar green in seconds. This shift in aesthetics is hard for some experienced software engineers. They only know how to follow the rules of good engineering. Quick green excuses all sins. But only for a moment.
 3. **Make it right**. Now that the system is behaving, put the sinful ways of the recent past behind you. Step back onto the straight and narrow path of software righteousness. Remove the duplication that you have introduced to get to quick green.
+
+## Agile Testing Principles
+
+- Provide Continuous Feedback
+- Deliver Value to the Customer
+- Enable Face-to-Face Communication
+- Have Courage
+- Keep It Simple
+- Practice Continuous Improvement
+- Respond to Change
+- Self-Organize
+- Focus on People
+- Enjoy
+
+### Whole-Team Approach
+One of the biggest differences in agile development versus traditional development is the agile “whole-team” approach. With agile, **it’s not only the testers or a quality assurance team who feel responsible for quality**. We don’t think of “departments,” we just think of the skills and resources we need to deliver the best possible product. The focus of agile development is producing high-quality software in a time frame that maximizes its value to the business. This is the job of the whole team, not just testers or designated quality assurance professionals.
+
+- the whole team thinks constantly about designing code for testability
+
+The whole-team approach involves constant collaboration. Testers collaborate with programmers, the customer team, and other team specialists—and not just for testing tasks, but other tasks related to testing, such as building infrastructure and designing for testability.
 
 ## Test Pyramid
 
