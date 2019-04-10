@@ -268,3 +268,4 @@ The problem domain and the solution domain need to share a common vocabulary for
 - https://blog.jayway.com/2013/03/08/aggregates-event-sourcing-distilled
 - https://blog.jayway.com/2013/06/20/dont-publish-domain-events-return-them
 - http://debasishg.blogspot.de/2014/04/functional-patterns-in-domain-modeling.html
+- Spring repositories made OOP: https://www.vzurauskas.com/2019/04/07/two-layer-repositories-in-spring/
