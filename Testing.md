@@ -47,6 +47,32 @@ One of the biggest differences in agile development versus traditional developme
 
 The whole-team approach involves constant collaboration. Testers collaborate with programmers, the customer team, and other team specialists—and not just for testing tasks, but other tasks related to testing, such as building infrastructure and designing for testability.
 
+## The Art of Software Testing
+
+- Testing is the process of executing a program with the intent of finding errors.
+- Don't test a program to show that it works; rather, start with the assumption that the program contains errors and test the program to find as many errors as possible.
+- Testing is a destructive, even sadistic, process, which explains why most people find it difficult.
+- The concept of a program without errors is basically unrealistic.
+- It is impractical, often impossible, to find all the errors in a program.
+- A test case that finds a new error can hardly be considered unsuccessful; rather, it has proven to be a valuable investment.
+- An error is clearly present if a program does not do what it is supposed to do; but errors are also present if a program does what it is not supposed to do.
+
+### Black-Box Testing
+Since a program is a black box, the criterion is exhaustive input testing, making use of every possible input condition as a test case.
+
+- Exhaustive testing is impossible.
+
+### White-Box Testing
+The ultimate white-box test is the execution of every path in the program, but complete path testing is not a realistic goal for a program with loops.
+
+- First, an exhaustive path test in no way guarantees that a program matches its specification.
+- Second, a program could be incorrect because of missing paths.
+- Third, an exhaustive path might not uncover data-sensitivity errors.
+
+In conclusion, although exhaustive input testing is superior to exhaustive path testing, neither proves to useful because both are infeasible. Perhaps, then, there are ways of combining elements of black-box and white-box testing to derive a reasonable, but not airtight, testing strategy.
+
+You can develop a reasonably rigorous test by using certain black-box oriented test-case design methodologies and then supplementing there test cases by examining the logic of the program, using white-box methods.  
+
 ## Test Pyramid
 
 - If a higher-level test spots an error and there's no lower-level test failing, you need to write a lower-level test.
