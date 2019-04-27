@@ -69,6 +69,8 @@ You are not in business to make money. That is not your purpose. If you’re foc
 1. *We value customer collaboration over contract negotiation.* Written contracts are still important. However, you should be treating your customer as a partner, not as an opponent. The goal of an agile contract is to facilitate rather than protect, though it can do that as well.
 1. *We value responding to change over following a plan.* Under agile, plans are useful as a guide, but adapting to your customer’s changing requirements brings greater business value to both you and your customer.
 
+The main reason for the Agile movement is to **bring business and development together**.
+
 Nothing in Scrum is designed for managing projects; rather, it is a product-development framework.
 
 ### Seven principles of continuous innovation you must follow to succeed in the 21st century
