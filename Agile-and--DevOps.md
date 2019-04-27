@@ -83,7 +83,36 @@ Nothing in Scrum is designed for managing projects; rather, it is a product-deve
 1. continuous self-improvement, and
 1. interactive communication.
 
+## Extreme Programming (XP)
+
+- Stay aware. Adapt. Change.
+
+Everything in software changes. The requirements change. The design changes. The business changes. The technology changes. The team changes. The problem isn't change, because change is going to happen; the problem, rather, is our inability to cope with change.
+
+- The difference between what I think is valuable and what is really valuable creates waste.
+
+What matters is not how any given person behaves as much as how the individuals behave as part of a team and as part of an organization.
+
+Having a separate quality department sends the message that quality is exactly as important to engineering as marketing or sales. No one in engineering is responsible for quality. Someone else is. Putting QA as a separate department within the engineering organization also sends the message that engineering and quality are separate, parallel activities. Separating quality from engineering organizationally makes the job of the quality department punitive instead of constructive.
+
+XP embraces five values to guide development: communication, simplicity, feedback, courage, and respect.
+
+### Simplicity
+
+"What is the simplest thing that could possibly work?"
+
+Simplicity only makes sense in context. If I'm writing a parser with a team that understands parser generator, then using a parser generator is simple. 
+
+The values are intended to balance and support each other. Improving communication helps achieve simplicity by eliminating unneeded or deferrable requirement from today's concerns.Achieving simplicity gives you that much less to communicate about.  
+
+### Reflection
+
+Good teams don't just do their work, they think about *how* they are working and *why* they are working. They analyze why they succeeded or failed. They don't try to hide their mistakes, but expose them and learn from them.
+
 ## Testing
+
+If it's hard to write a test, it's a signal that you have a design problem, not a testing problem. Loosely coupled, highly cohesive code is easy to test.
+
 ### Ideal Testing Pyramid
 1. Manual testing
 2. Automated GUI tests
@@ -100,4 +129,5 @@ Nothing in Scrum is designed for managing projects; rather, it is a product-deve
 - Gene Kim, John Willis, Patrick Debois, Jez Humble: The DevOPS Handbook
 - Michael T. Nyguard - Release it! (2nd edition)
 - Evan Leybourn, Shane Hastie: #noprojects - A Culture of Continuous Value
+- Kent Beck: Extreme Programming Explained
 - https://www.scrumguides.org
