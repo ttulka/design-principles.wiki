@@ -1,7 +1,10 @@
+- *Cloud* is about _where_ we're computing. *Cloud-native* is about _how_.
 - Cloud is a kind of deployment, must be decoupled.
 
 ## Cloud Native 
 *Cloud Native* => designed to thrive in a cloud-based production environment.
+- One can implement cloud-natove solution on premise.
+- Not all softwae should be cloud-native.
 - Store config in environment, not in properties files (they're code); use properties (yaml) only to create a hierarchical abstraction.
 - Use a configuration server (as Spring Cloud Config Server).
 
