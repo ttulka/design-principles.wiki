@@ -1,5 +1,9 @@
 *Request driven software speaks when spoken to, event driven software speaks when it has something to say.* (Jon Udell)
 
+*Eventual Consistency*
+- You need to let go of the notion of ever being done.
+- Eventually consistent system never expects to be done. Instead, is perpetually working to achieve equilibrium.
+
 ## Types of Events
 It's important to distinguish between types of event. Even there are same from the technical perspective, there are different from the design perspective (how people reason about them).
 
