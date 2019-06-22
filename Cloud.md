@@ -22,6 +22,7 @@ Principles for building software-as-a-service.
 3. **Config**
 - Store config in the environment 
 - Anything which differs in the dev/prod environment
+- Property files define variables that can be used throughout the code, and the values are bound to those variables from the most appropriate source at the right times.
 
 4. **Backing Services**
 - Treat backing services as attached resources
@@ -60,6 +61,7 @@ Principles for building software-as-a-service.
 
 12. **Admin Processes**
 - Run admin/management tasks as one-off processes
+- _Sidecar_ is a process that runs alongside a main service
 - Not very Java relevant
 
 13. **Audit**
@@ -140,7 +142,7 @@ Principles for building software-as-a-service.
 ## Serverless (FaaS)
 
 **FaaS** is about running backend code without managing your own server systems or your own server applications.
-
+- The app is stateless, the state lives in data services.
 - Modularize code into separate functions outside of the handler.
 - Orchestrate the application with state machines (AWS Step Functions), not within the functions (Lambdas) - chaining function executions within the code results in a monolithic and tightly coupled application.
 -  State machines should be used to minimize the amount of custom try/catch, back-off, and retries within your serverless applications.
