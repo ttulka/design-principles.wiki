@@ -37,7 +37,10 @@ The “database inside out” idea is important because a **replayable** log, co
 
 ### Event Sourcing 
 Event sourcing is an implementation strategy for the persistence of state, e.g. of aggregates. This strategy should not be exposed beyond the boundaries of aggregates.
+
+- The source of truth for all data is the event log.
 - An event that's published to an event log should be described _in its entirety_.
+- There is no canonical event model for the event log. Producers have control over the data format of the events they deliver, and consumers will adapt to that.
 
 ## References
 - Ben Stopford: Designing Event-Driven Systems
