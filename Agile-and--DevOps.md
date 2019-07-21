@@ -132,3 +132,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Kent Beck: Extreme Programming Explained
 - https://www.scrumguides.org
 - Frankenbuilds; if Agile is so good, why are our Products so bad? https://m.youtube.com/watch?v=2JNXx8VdbAE
+- Dark Scrum: https://ronjeffries.com/articles/016-09ff/defense/
