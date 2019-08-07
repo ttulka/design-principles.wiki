@@ -270,3 +270,4 @@ The problem domain and the solution domain need to share a common vocabulary for
 - http://debasishg.blogspot.de/2014/04/functional-patterns-in-domain-modeling.html
 - Spring repositories made OOP: https://www.vzurauskas.com/2019/04/07/two-layer-repositories-in-spring/
 - Domain services vs Application services: https://enterprisecraftsmanship.com/2016/09/08/domain-services-vs-application-services/
+- Enterprise DDD with JPA: http://scabl.blogspot.com/p/advancing-enterprise-ddd.html
