@@ -194,3 +194,4 @@ Instead of creating a single system of record for any given concept, we should t
 - Modulithic applications with Spring: https://www.youtube.com/watch?v=0Sw4EthrT9E (https://github.com/odrotbohm/moduliths)
 - Clean Architecture with Java 11: https://medium.com/slalom-engineering/clean-architecture-with-java-11-f78bba431041
 - Reevaluating of Layered Architecture: https://javadevguy.wordpress.com/2019/01/06/reevaluating-the-layered-architecture/
+- Simple made easy: https://www.infoq.com/presentations/Simple-Made-Easy-QCon-London-2012/
