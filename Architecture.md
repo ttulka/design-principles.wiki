@@ -195,3 +195,4 @@ Instead of creating a single system of record for any given concept, we should t
 - Clean Architecture with Java 11: https://medium.com/slalom-engineering/clean-architecture-with-java-11-f78bba431041
 - Reevaluating of Layered Architecture: https://javadevguy.wordpress.com/2019/01/06/reevaluating-the-layered-architecture/
 - Simple made easy: https://www.infoq.com/presentations/Simple-Made-Easy-QCon-London-2012/
+- Explicit Architecture: https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/
