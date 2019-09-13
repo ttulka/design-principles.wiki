@@ -271,3 +271,5 @@ The problem domain and the solution domain need to share a common vocabulary for
 - Spring repositories made OOP: https://www.vzurauskas.com/2019/04/07/two-layer-repositories-in-spring/
 - Domain services vs Application services: https://enterprisecraftsmanship.com/2016/09/08/domain-services-vs-application-services/
 - Enterprise DDD with JPA: http://scabl.blogspot.com/p/advancing-enterprise-ddd.html
+- The Entity Service Antipattern: https://www.michaelnygard.com/blog/2017/12/the-entity-service-antipattern/
+- Evolving Away From Entities: https://www.michaelnygard.com/blog/2018/04/evolving-away-from-entities/
