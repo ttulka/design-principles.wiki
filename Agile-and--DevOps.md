@@ -73,6 +73,10 @@ The main reason for the Agile movement is to **bring business and development to
 
 Nothing in Scrum is designed for managing projects; rather, it is a product-development framework.
 
+Scrum is no control tool.
+
+Scrum doesn't tell people what to do, scrum teaches otherwise: explain what needs to be done, then stand back and let the people self-organize to do it.
+
 ### Seven principles of continuous innovation you must follow to succeed in the 21st century
 
 1. delighting clients,
