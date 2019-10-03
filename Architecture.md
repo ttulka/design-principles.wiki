@@ -197,3 +197,4 @@ Instead of creating a single system of record for any given concept, we should t
 - Simple made easy: https://www.infoq.com/presentations/Simple-Made-Easy-QCon-London-2012/
 - Explicit Architecture: https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/
 - Beyond the 12-factor app: https://www.cdta.org/sites/default/files/awards/beyond_the_12-factor_app_pivotal.pdf
+- C4 Model: https://c4model.com/
