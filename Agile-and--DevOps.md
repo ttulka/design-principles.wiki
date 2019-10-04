@@ -71,11 +71,17 @@ You are not in business to make money. That is not your purpose. If you’re foc
 
 The main reason for the Agile movement is to **bring business and development together**.
 
+## Scrum
+
+Scrum can be and often is used in software development. However, Scrum itself has no software-focused elements. No software principles or practices. Scrum is defined that way. Scrum is trying to be a general way to develop products, not simply a software method.
+
 Nothing in Scrum is designed for managing projects; rather, it is a product-development framework.
 
 Scrum is no control tool.
 
 Scrum doesn't tell people what to do, scrum teaches otherwise: explain what needs to be done, then stand back and let the people self-organize to do it.
+
+The problem isn’t that Scrum isn’t a software development framework, though it isn’t. The problem might be that you’re not using Agile Software Development values and principles, or agile software development techniques to build software inside Scrum.
 
 ### Seven principles of continuous innovation you must follow to succeed in the 21st century
 
