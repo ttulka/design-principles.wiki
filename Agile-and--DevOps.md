@@ -71,6 +71,8 @@ You are not in business to make money. That is not your purpose. If you’re foc
 
 The main reason for the Agile movement is to **bring business and development together**.
 
+Agile is to solve how to effectively organize a relatively _small_ group of programmers to be effective.
+
 ## Scrum
 
 Scrum can be and often is used in software development. However, Scrum itself has no software-focused elements. No software principles or practices. Scrum is defined that way. Scrum is trying to be a general way to develop products, not simply a software method.
@@ -82,6 +84,18 @@ Scrum is no control tool.
 Scrum doesn't tell people what to do, scrum teaches otherwise: explain what needs to be done, then stand back and let the people self-organize to do it.
 
 The problem isn’t that Scrum isn’t a software development framework, though it isn’t. The problem might be that you’re not using Agile Software Development values and principles, or agile software development techniques to build software inside Scrum.
+
+**User Story** is an abbreviated description of a feature, told from the point of view of a user.
+- Refactoring, architecture, code cleanup are never a story.
+- A story is always something that the business values.
+
+**Story Points** are estimated _effort_, not estimated time.
+
+**Velocity** means how many story points the programmers think they can complete.
+
+**Definition of done**: acceptance tests pass.
+
+_Software project is a marathon, not a sprint, nor a sequence of sprints_ (Uncle Bob)
 
 ### Seven principles of continuous innovation you must follow to succeed in the 21st century
 
@@ -140,6 +154,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Michael T. Nyguard - Release it! (2nd edition)
 - Evan Leybourn, Shane Hastie: #noprojects - A Culture of Continuous Value
 - Kent Beck: Extreme Programming Explained
+- Rober C. Martin: Clean Agile - Back to Basics
 - https://www.scrumguides.org
 - Frankenbuilds; if Agile is so good, why are our Products so bad? https://m.youtube.com/watch?v=2JNXx8VdbAE
 - Dark Scrum: https://ronjeffries.com/articles/016-09ff/defense/
