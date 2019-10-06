@@ -26,6 +26,7 @@ You are the enabler. Don’t blindly follow the user’s requirements. Business 
 Expression language of the **shared understanding**.
 - UL must be made explicit and be used when describing the domain model and problem domain. 
 - UL should be used in the code implementation of the model, with the same terms and concepts used as class names, properties, and method names.
+- Each Bounded Context should have its own UL.
 - Invest in your problem by giving yourself time to think.
 
 The team members must communicate with each other using the UL. The development team must use it in code, and the domain experts must use it when talking to the team.
