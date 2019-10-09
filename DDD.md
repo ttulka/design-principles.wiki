@@ -213,9 +213,9 @@ public class InsurancePremium {
   // domain service
   private PremiumCalculator calculator;
 
-  public InsurancePremium(PolicyRepository policyRepository, PremiumCalculator calculator) { 
+  public InsurancePremium(PolicyRepository policyRepo, PremiumCalculator calculator) { 
     this.calculator = calculator;
-    this.policyRepository = policyRepository; }
+    this.policyRepository = policyRepo; }
   
   public Quote getQuote(int policyId) {
     Policy policy = policyRepository.get(policyId);
