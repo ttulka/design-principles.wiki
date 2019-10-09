@@ -80,6 +80,7 @@ Value objects represent the elements or concepts of your domain that are known o
 
 ### Aggregate
 Aggregate is an explicit grouping of domain objects designed to support the behaviors and invariants of a domain model while acting as a **consistency and transactional boundary**.
+- Domain entities should always be valid entities. 
 
 Aggregate defines the **boundary of the cluster of domain objects** and separates it in terms of consistency and transactional mechanism from all other domain objects outside it.
 
