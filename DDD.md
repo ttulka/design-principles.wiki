@@ -223,6 +223,8 @@ public class InsurancePremium {
 }
 ```
 
+![DDD Blocks Relationships](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/ddd-blocks-relationships.png)
+
 ### Domain Events
 Domain events signify something that **has happened** in the problem domain that the business cares about.
 
