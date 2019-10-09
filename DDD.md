@@ -132,6 +132,12 @@ The repository is the **contract between the domain model and the persistence st
 In CRUD (create-read-update-delete), a factory represents the "C" and a repository the "RUD".
 Because Factories and Repositories are related, they are often combined containing all the create, read, update and delete functionality for a specific object.
 
+**DAO** is the contract between relational database and the application. It encapsulates the details of database CRUD operations from the web application. On the other hand, a Repository is a separate abstraction that interacts with the DAOs and provides _business interfaces_ to the domain model.
+
+Repositories speak the Ubiquitous Language of the domain, work with all necessary DAOs and provide data access services to the domain model in a language the domain understands.
+
+DAO methods are fine-grained and closer to the database while the Repository methods are more coarse-grained and closer to the domain. Also one Repository class may have multiple DAO's injected.
+
 - Aim for lower cardinality by adding constraints to collections:
 ```
 class ContractRepo {
@@ -139,7 +145,7 @@ class ContractRepo {
   } }
 ```
 
-ORMs map to the data model and make using it easier. They have little to do with domain models. The role of the repository is to **keep the two models separate** and not to let them blur into one. An **ORM is not a repository**, but a repository can use it to persist the state of domain objects.
+**ORMs** map to the data model and make using it easier. They have little to do with domain models. The role of the repository is to **keep the two models separate** and not to let them blur into one. An **ORM is not a repository**, but a repository can use it to persist the state of domain objects.
 - With document stores the domain model can be serialized without compromise.
 
 Trying to apply a generalizing strategy to all repositories is a bad idea.
@@ -268,6 +274,7 @@ The problem domain and the solution domain need to share a common vocabulary for
 - Scott Millett, Nick Tune: Patterns, Principles, and Practices of Domain-Driven Design
 - Vaughn Vernon: Effective Aggregate Design
 - Debasish Ghosh: DSLs in Action
+- https://www.infoq.com/articles/ddd-in-practice/
 - https://lostechies.com/jimmybogard/2014/05/13/a-better-domain-events-pattern
 - https://blog.jayway.com/2013/03/08/aggregates-event-sourcing-distilled
 - https://blog.jayway.com/2013/06/20/dont-publish-domain-events-return-them
