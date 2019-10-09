@@ -181,6 +181,8 @@ Application services, in opposite, do not represent domain concepts, and they do
 - Rather than cluttering domain logic with these technical details, you can perform this type of validation in application services.
 - An application service’s job is to handle errors and translate them into suitable representations for external parties.
 
+**Business validation** is going to happen in the domain model, after the anticorruption layer validates the inputs.
+
 ### Application services
 Application services live in the service layer and deal will pulling together infrastructural concerns, like transactions, to carry out full business use cases.
 
