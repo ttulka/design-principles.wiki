@@ -209,3 +209,4 @@ Behavior style of testing when a mock object tests whether an expected life cycl
 - https://medium.com/javascript-scene/the-outrageous-cost-of-skipping-tdd-code-reviews-57887064c412
 - Testing Trophy: https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c
 - Modern Testing Best Practices: https://phauer.com/2019/modern-best-practices-testing-java/
+- Properties of a valuable test: https://medium.com/@kentbeck_7670/test-desiderata-94150638a4b3
