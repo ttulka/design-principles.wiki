@@ -79,6 +79,8 @@ Since a program is a black box, the criterion is exhaustive input testing, makin
 
 - Exhaustive testing is impossible.
 
+Even though black-box is preferable when *writing* tests, you can still use white-box method when *analyzing* the tests.
+
 ### White-Box Testing
 The ultimate white-box test is the execution of every path in the program, but complete path testing is not a realistic goal for a program with loops.
 
@@ -97,15 +99,29 @@ You can develop a reasonably rigorous test by using certain black-box oriented t
 - Delete high-level tests that are already covered on a lower level (given they don't provide extra value). 
 - Replace higher-level tests with lower-level tests if possible.
 
+If all your application does are basic CRUD operations with very few business rules or any other complexity, your test "pyramid" will most likely look like a rectangle with an equal number of unit and integration tests and no end-to-end tests.
+
 ### Unit Testing
 A unit test exercises the smallest piece of testable software in the application to determine whether it behaves as expected.
 
+A test should tell a story about the problem your code helps to solve, and this story should be cohesive and meaningful to a non-programmer.
+
+- Unit tests shouldn't verify *unit of code*. Rather, they should verify **units of behavior**: something meaningful for the problem domain.
+- Number of classes to implement such a unit of behavior is irrelevant. It could span across multiple classes, only one class, or even take up just a tiny method.
+- Aiming at better code granularity isn't helpful. As long as the test checks a single unit of behavior, it's a good test. Targeting something less that that can in fact damage your unit tests, as it becomes harder to understand exactly what there tests verify. 
+
 ![Unit Testing](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/testing_unit.gif)
-- Unit testing alone doesn't provide guarantees about the behaviour of the system.
+- Unit testing alone doesn't provide guarantees about the behavior of the system.
 - Avoid asynchrony in unit tests - Asynchronous behaviors within the scope of a single test case make systems difficult to test.
 - Unit tests shouldn't be tied to your implementation too closely.
 - Private methods should generally be considered an implementation detail. That's why you shouldn't even have the urge to test them.
+- Unit tests are less useful in a setting without business complexity - they quickly descend into trivial tests. At the same, integration tests retain their value - it's still important to verify how code works in integration with other subsystems.
 - Don't test trivial code.
+
+There are three types of unit testing:
+1. Output-based
+2. State-based
+3. Communication-based
 
 ### Integration Testing
 An integration test verifies the communication paths and interactions between components to detect interface defects.
@@ -119,6 +135,9 @@ An integration test verifies the communication paths and interactions between co
 - Have a configuration setting in your application that makes it talk to a simulated version of the external system.
 - If there's no way to run a third-party service locally you should opt for running a dedicated test instance and point at this test instance when running your integration tests. 
 - Avoid integrating with the real production system in your automated tests.
+- Cover the longest happy path and any edge cases that can't be exercised by unit tests. The longest happy path is the one going thru all out-of-process dependencies.
+
+Communication with managed dependencies is an implementation detail; use such dependencies as is in integration tests. Communication with unmanaged dependencies are part of your system's observable behavior; mock such dependencies out.
 
 ### Component Testing
 A component test limits the scope of the exercised software to a portion of the system under test, manipulating the system through internal code interfaces and using test doubles to isolate the code under test from other components.
@@ -227,3 +246,4 @@ Behavior style of testing when a mock object tests whether an expected life cycl
 - Testing Trophy: https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c
 - Modern Testing Best Practices: https://phauer.com/2019/modern-best-practices-testing-java/
 - Properties of a valuable test: https://medium.com/@kentbeck_7670/test-desiderata-94150638a4b3
+- Vladimir Khorikov: Unit Testing
