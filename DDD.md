@@ -225,6 +225,17 @@ public class InsurancePremium {
 
 ![DDD Blocks Relationships](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/ddd-blocks-relationships.png)
 
+#### Logging
+*Suport logging* is intended for support staff and system administrators; it's part of the application's observable behavior. *Diagnostic logging* helps developers understand what's going on inside the application: it's an implementation detail.
+- Don't test diagnostic logging. Unlike support logging, you can do diagnostic logging directly in the domain model.
+- Use diagnostic logging sporadically. Excessive diagnostic logging clutters the code and damages the logs' signal-to-noise ratio. Ideally, you should only use diagnostic logging for unhandled exceptions.
+
+Support logging is a business requirement and should be reflected explicitly in the code base.
+- Introduce a special `DomainLogger` class for all support logging needed for the business.
+- Treat support logging as any other functionality that works with an out-of-process dependency.
+- Use domain events to track changes in the domain model; convert those domain events into calls to `DomainLogger` in controllers.
+
+
 ### Domain Events
 Domain events signify something that **has happened** in the problem domain that the business cares about.
 
