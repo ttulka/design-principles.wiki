@@ -183,6 +183,17 @@ Instead of creating a single system of record for any given concept, we should t
 **Sweeping it under the rug** - Overgrown, tangled, haphazard spaghetti code is hard to comprehend, repair, or extend, and tends to grow even worse if it is not somehow brought under control.
 - If you can’t easily make a mess go away, at least cordon it off. 
 
+## Functional Architecture
+Separates business logic from side effects by pushing those side effects to the edges of a business operation.
+
+Maximizes the amount of code written on a purely functional (immutable) way, while minimizing code that deals with side effects. Immutable means unchangeable: once an  object is created, its state can't be modified. This is on contrast to a mutable object, which can be modified after been created.
+
+The separation between business logic and side effects is done by segregating two types of code:
+1. Code that makes a decision
+2. Code that acts upon that decision
+
+*OOP makes code understandable by encapsulating moving parts, FP makes code understandable by minimizing moving parts.* (Michael Feathers)
+
 ## References 
 - Robert C. Martin: Clean Architecture
 - Robert C. Martin: Clean Code
