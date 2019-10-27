@@ -29,6 +29,8 @@
 - Implementation should not impact API.
 - Don't let implementation details “leak” into API.
 
+There's a rule of thumb to determine whether a class leaks its implementation details: If the number of operation the client has to invoke to achieve a single goal is greater than one. *Ideally, any individual goal should be achieved with a single operation.*
+
 ## Common Architectural Approaches
 All the following approaches are syntactically identical - Java packages become irrelevant if all of the types are marked as public. So it's important not to use the `public` keyword as default and make public only those classes which are a part of the API - the devil is the implementation details.
 
