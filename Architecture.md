@@ -31,6 +31,20 @@
 
 There's a rule of thumb to determine whether a class leaks its implementation details: If the number of operation the client has to invoke to achieve a single goal is greater than one. *Ideally, any individual goal should be achieved with a single operation.*
 
+## Abstraction 
+*All problems in computer science can be solved by another level of indirection, except for the problem of too many layers of indirection.* (David Wheeler)
+
+An excessive number of layers of indirection negatively affects the ability to reason about the code. Having as few layers of indirection as possible is necessary. In most backend systems only three are enough: 
+1. Domain model
+2. Application service layer (controllers)
+3. Infrastructure
+
+Interfaces with a single implementation are not abstraction and don't provide loose coupling any more than concrete classes. Trying to anticipate future implementations violates the YAGNI principle.
+- Use such interfaces only for unmanaged dependencies,
+- use concrete classes for managed dependencies.
+
+With an interface you can remove a circular dependency at compile time, but at runtime. The cognitive load required to understand the code doesn't become any smaller.
+
 ## Common Architectural Approaches
 All the following approaches are syntactically identical - Java packages become irrelevant if all of the types are marked as public. So it's important not to use the `public` keyword as default and make public only those classes which are a part of the API - the devil is the implementation details.
 
