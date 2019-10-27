@@ -181,6 +181,8 @@ characteristics of the state of the system when testing begins], **when** [the u
 - **Stubs** provide canned answers to the calls made during the test, usually not responding at all to anything outside what’s programmed in for the test.
 - **Spies** are stubs that also record some information based on how they were called. One form of this might be an email service that records how many messages it was sent.
 
+Only mock types that you own. Write your own adapters on top of third-party libraries that provide access to unmanaged dependencies. Mock those adapters instead of the underlying types.
+
 ### State Testing
 Classic style of running the code with fake objects and test the expected results.
 - `assertThat("should be one", result, is(1));`
