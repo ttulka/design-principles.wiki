@@ -216,3 +216,4 @@ Amazon Cognito enables you to save data locally on users' devices, allowing your
 - Nik Rouda: The Compelling Advantages of a Cloud Data Lake 
 - Haskell AWS Lambda: https://medium.com/the-theam-journey/getting-started-with-the-haskell-aws-lambda-runtime-951b2322c7a3
 - Multi-Tenant Solutions on AWS: https://www.youtube.com/watch?v=mwQ5lipGTBI
+- Advanced Design Patterns for DynamoDB: https://m.youtube.com/watch?v=HaEPXoXVf2k
