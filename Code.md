@@ -1,13 +1,27 @@
-*If I don't understand you, it's your failt* (Yegor Bugayenko)
+**Complexity** is more apparent to readers than writers. If you write a piece of code and it seems simple to you, but other people think it is complex, then it is complex.
+- System should be designed for ease of reading, not ease of writing.
+- *If I don't understand you, it's your fault* (Yegor Bugayenko)
+- Complexity is incremental. It's not a particular thing that makes a system complicated, but the accumulation of dozen or hundreds of small things.
 
-*1. Make it work, 2. Make it right, 3. Make it fast, 4. Make it cheap.* (Kent Beck)
+Symptoms of complexity:
+1. *Change amplification*: Simple change requires code modifications in many different places.
+2. *Cognitive load*: How much a developer needs to know in order to complete a task.
+3. *Unknown unknowns*: It is not obvious which pieces of code must be modified to complete a task.
+
+Complexity is caused by *dependencies* and *obscurity*.
+- Dependencies are a fundamental part of software and can't be completely eliminated. In fact, we intentionally introduce dependencies as part of the software design process.
+- Reduce the number of dependencies and make the dependencies that remain as simple and obvious as possible.
 
 Maintainability is the most important quality of any modern software, and it may be measure as "the time required for me to understand your code" before I can make any modifications.
 
+*1. Make it work, 2. Make it right, 3. Make it fast, 4. Make it cheap.* (Kent Beck)
+
+- System must be obvious.
 - Before a solution can be found, the source of the problem has to be identified.
 - Always understand one level below your normal abstraction layer.
 - Evolve your program toward the problem, not the other way around.
 - **You Ain’t ’Gonna Need It** (YAGNI) - any behavior we add defensively is potentially wasted effort.
+- Using design patterns doesn't automatically improve a system; it only does so if the design patterns fit. As with many ideas in software design, the notion that design patterns are good doesn't necessarily mean that more design patterns are better.
 
 ## Clean Code
 - To write clean code, you must first write dirty code and then clean it (*LeBlanc’s law*: later equals never).
@@ -15,6 +29,22 @@ Maintainability is the most important quality of any modern software, and it may
 - You will not make the deadline by making the mess. Indeed, the mess will slow you down instantly, and will force you to miss the deadline. The only way to make the deadline—the only way to go fast—is to keep the code as clean as possible at all times.
 - Code, without tests, is not clean.
 - Don't use the same code (a method) if it doesn't belong to the same use case (it's better to violate DRY here).
+- Ideally, when you have finished with each change, the system will have the structure it would have had if you had designed it from the start with that change in mind.
+
+### Tactical vs. strategic programming
+**Tactical programming** focuses on getting something working, such a new feature or a bug fix. At first glance this seems totally reasonable, but it's short-sighted.
+- Each tactical programming task contributes a few of small incremental complexities.
+
+*Tactical tornado* is a profilic programmer who pumps out code far faster than others but works in a totally tactical fasion. Often treated as a hero by management, however, leaves behind a wake of desctruction.
+
+The problem with test-driven development is that it focuses attention on getting specific feature working, rather than finding the best design. This is tactical programming pure and simple, with all of its disadvantages.
+
+**Strategic programming** does not accept unnecessary complexities in order to finish the current task faster.
+- Working code isn't enough.
+- Primary goal is to produce a great design, which also happens to work.
+- Continous small improvements to the system design.
+    - There will inevitable be mistakes in an up-front design (waterfall).
+    - Ideal design tends to emerge in bits and pieces, as you get experience with the system.
 
 ### Naming
 - The name of a variable, function, or class, should tell you why it exists, what it does, and how it is used.
@@ -23,13 +53,17 @@ Maintainability is the most important quality of any modern software, and it may
 - It is a bad idea to prefix every class.
 - When constructors are overloaded, use static factory methods with names that describe the arguments.
 - When using rather short (like three lines) functions, single-letter variable names are a perfect choice.
+    - The greater the distance between a name's declaration and its uses, the longer the name should be.
 - Using descriptive variable names is a patch, not a cure. They do make code more readable, but they don't solve the root cause of the problem - its high complexity.
 - Instead of hiding the complexity issue, we need to make it more visible - we simply need to prohibit long variable names.
 - Code must be descriptive enough by itself. Each scope of visibility (method, class, script) must only have as many variables as it can have without making the names longer than single or plural nouns. When it becomes necessary to make names longer, the scope has to be broken down into smaller ones.
 - So, don't use any compound names anywhere in the code. If you can't explain your code using just single and plural nouns, refactor the code.
 
+If it's hard to find a simple name for a variable or method that creates a clear image of the underlaying object, that's a hint that the underlaying object may not have a clean design.
+
 ### Functions
-- Functions should do one thing. Do it well and do it only.
+- Functions should do one thing. Do it well and do it only an completely.
+- Functions should have a clean and simple interface.
 - Functions should be small.
 - Any function with more than one statement is a candidate for refactoring. Ideally, all functions must have just a single statement, and that statement must be `return`.
 - Statements within the function must be all at the same level of abstraction.
@@ -41,12 +75,19 @@ Maintainability is the most important quality of any modern software, and it may
 - **Command Query Separation** - functions should either do something or answer something, but not both.
 - Returning error codes from command functions is a subtle violation of command query separation - it is better to extract the bodies of the `try` and `catch` blocks out into functions of their own. Functions should do one thing. Error handing is one thing.
 - Keeping functions small, then the occasional multiple `return`, `break`, or `continue` statement does no harm and can sometimes even be more expressive than the *single-entry, single-exit rule*.
+- Configuration parametes result in an incomplete solution, which adds to system complexity
+    - Compute reasonable defaults automatically, so uses will only need to provide values under exceptional conditions.
+    - Ideally, each module should solve a problem completely.
 
 ### Objects, Classes and Data Structures
+- It's more important for a module to have a simple interface than a simple implementation.
 - Procedural code makes it hard to add new data structures because all the functions must change. OO code makes it hard to add new functions because all the classes must change.
 - **Single Responsibility Principle (SRP)** - class or module should have one, and only one, reason to change.
 - **Open-Closed Principle (OCP)** - class should be open for extension but closed for modification.
 - Incorporate new features by extending the system, not by making modifications to existing code.
+- Don't use generic container (such as `Pair<T>`) - generic containers result in nonobvious code because the grouped elements have generic names that obscure their meaning.
+   - Generic containers are expedient for the person writing the code, but they create confusion for all the readers.
+   - Define a new class or structure that is specialized for the particular use.
 
 #### Liskov Substitution Principle (LSP)
 - Subtyping also known as substitutability.
@@ -73,6 +114,19 @@ Getters are not methods that create objects as described in the Law. They do exa
 - **Tell, Don't Ask** - as the caller, you should not be making decisions based on the state of the called object that result in you then changing the state of the object. The logic you are implementing is probably the called object’s responsibility, not yours. For you to make decisions outside the object violates its encapsulation.
 
 ### Error Handling
+It's tempting to use exceptions to avoid dealing with difficult situations: rather than figuring out a clean way to handle it, just throw an exception and punt the problem to the caller. 
+- This just passes the problem to someone else and adds to the system's complexity.
+
+Exceptions thrown by a class are part of its interface; classes with lots of exceptions have complex interfaces, and they are shallower than classes with fewer exceptions.
+- Reduce the number of places where exceptions have to be handled.
+- *Example*: Rather than throwing an exception when `unset` is asked to delete an unknown variable, it should have simply returned without doing anything.
+
+The error-ful approach may catch some bugs, but it also increases complexity, which results in other bugs.
+- Define errors out of existence. This simplifies APIs and reduces the amount of code that must be written.
+- Overall, the best way to reduce bugs is to make software simpler.
+
+With exceptions, as with many other areas in software design, you must determine what is important and what is not important. Things that are not important should be hidden, and the more of them the better. But when something is important, it must be exposed.
+
 - Use `RuntimeException` only. 
 - Checked exceptions violate the *Open/Closed Principle* (encapsulation is broken because all functions in the path of a throw must know about details of that low-level exception).
 - Create domain-specific exceptions to give a hint to a user of the service.
@@ -84,6 +138,7 @@ Getters are not methods that create objects as described in the Law. They do exa
 
 ### Comments
 - Comments should explain *why*, not *what*. They can optionally explain *how* if what’s written is particularly confusing.
+- Comments should describe things that aren't obvious from the code, such as low-level details, why code is needed, or why it was implemented in a particular way.
 - Don’t comment bad code - rewrite it.
 - It is just plain silly to have a rule that says that every function must have a javadoc, or every variable must have a comment.
 
@@ -102,3 +157,4 @@ Imperative style technically can't be combined with declarative. Once you start 
 - Design Patterns and Anti-Patterns: https://www.yegor256.com/2016/02/03/design-patterns-and-anti-patterns.html
 - Dependency Injection is Loose Coupling: https://blog.ploeh.dk/2010/04/07/DependencyInjectionisLooseCoupling/
 - Wrong Abstraction: https://www.sandimetz.com/blog/2016/1/20/the-wrong-abstraction
+- John Ousterhout: A Philosophy of Software Design
