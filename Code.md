@@ -3,6 +3,11 @@
 - *If I don't understand you, it's your fault* (Yegor Bugayenko)
 - Complexity is incremental. It's not a particular thing that makes a system complicated, but the accumulation of dozen or hundreds of small things.
 
+*Essential complexity* is the kind that is inevitable and inherent in the nature of a project domain. Can never be resolved or avoided just by using a particularly good design. The essential complexity of the problem has thus become the essential complexity of the solution.
+- Ideally, a solution will only be as complex as the problem.
+
+*Accidental complexity* can arise from misunderstandings during analysis of the domain as well as during implementation by the development team.
+
 Symptoms of complexity:
 1. *Change amplification*: Simple change requires code modifications in many different places.
 2. *Cognitive load*: How much a developer needs to know in order to complete a task.
