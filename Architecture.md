@@ -1,5 +1,6 @@
 *The only way to go fast, is to go well.* (Robert Martin)
 
+- You can only achieve a long-lasting architecture if you constantly keep an eye on technical debt.
 - Design APIs so, that they can stay untouched forever.
 - Prefer to introduce a new endpoint over changing (and breaking) an existing one.
 - Be conservative in what you do, be liberal in what you accept from others. (Postel's Law)
@@ -45,8 +46,16 @@ Interfaces with a single implementation are not abstraction and don't provide lo
 
 With an interface you can remove a circular dependency at compile time, but at runtime. The cognitive load required to understand the code doesn't become any smaller.
 
+Introducing an interface doesn't solve cyclically coupled classes, it only camouflages the problem. The compilation static dependencies are now move to the runtime.
+
+Solving cycles is only possible on the basis of criteria that grow out of the system's architecture and its domain. If a system has cycles, it is because the task of the classes involved are not clearly defined.
+
 ## Common Architectural Approaches
 All the following approaches are syntactically identical - Java packages become irrelevant if all of the types are marked as public. So it's important not to use the `public` keyword as default and make public only those classes which are a part of the API - the devil is the implementation details.
+
+- Choose the domain-oriented division of a system as the most important criterion for the packet or artifact structure within the system.
+- Disassemble domain-oriented units that belongs together.
+- One public interface and one implementation project cover everything.
 
 ### Package by layer
 Organize code based upon what the code does from a **technical perspective**. Horizontal view.
