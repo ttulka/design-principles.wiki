@@ -225,6 +225,7 @@ The separation between business logic and side effects is done by segregating tw
 - http://www.laputan.org/mud
 - Michael T. Nyguard - Release it! (2nd edition)
 - Joshua Bloch: How to Design a Good API and Why it Matters
+- Carola Lilienthal: Sustainable Software Architecture
 - https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html
 - Simon Brown - Modular Monoliths https://m.youtube.com/watch?v=5OjqD-ow8GE
 - Modulithic applications with Spring: https://www.youtube.com/watch?v=0Sw4EthrT9E (https://github.com/odrotbohm/moduliths)
