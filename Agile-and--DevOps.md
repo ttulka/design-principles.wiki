@@ -12,6 +12,8 @@ DevOps model encourages the whole team to make decisions and overtake responsibi
 
 A group called the DevOps team sitting between development and operations with the goal of moving faster and automating releases into production is an antipattern.
 
+Heroic efforts are a sign of dysfunction. If you need them, something's seriously wrong.
+
 ## Lean Software Development
 1. Eliminate waste (everything what doesn't add a value to the customer is waste).
 1. Learning in small iterations.
