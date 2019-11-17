@@ -235,3 +235,4 @@ The separation between business logic and side effects is done by segregating tw
 - Explicit Architecture: https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/
 - Beyond the 12-factor app: https://www.cdta.org/sites/default/files/awards/beyond_the_12-factor_app_pivotal.pdf
 - C4 Model: https://c4model.com/
+- System of systems: https://youtu.be/MEySjYD86PQ
