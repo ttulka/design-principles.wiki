@@ -236,3 +236,4 @@ The separation between business logic and side effects is done by segregating tw
 - Beyond the 12-factor app: https://www.cdta.org/sites/default/files/awards/beyond_the_12-factor_app_pivotal.pdf
 - C4 Model: https://c4model.com/
 - System of systems: https://youtu.be/MEySjYD86PQ
+- Beyond the Rest: https://youtu.be/Z9E7sDhCn5U
