@@ -249,3 +249,4 @@ Behavior style of testing when a mock object tests whether an expected life cycl
 - Modern Testing Best Practices: https://phauer.com/2019/modern-best-practices-testing-java/
 - Properties of a valuable test: https://medium.com/@kentbeck_7670/test-desiderata-94150638a4b3
 - Vladimir Khorikov: Unit Testing
+- Testing as a skill (Tweet): https://twitter.com/allenholub/status/1184702772425326593
