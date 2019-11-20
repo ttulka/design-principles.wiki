@@ -237,3 +237,5 @@ The separation between business logic and side effects is done by segregating tw
 - C4 Model: https://c4model.com/
 - System of systems: https://youtu.be/MEySjYD86PQ
 - Beyond the Rest: https://youtu.be/Z9E7sDhCn5U
+- Monolith vs Microservices (Tweet): https://twitter.com/unclebobmartin/status/1197112671058849793
+- Working vs good (Tweet): https://twitter.com/unclebobmartin/status/1192392951294500864
