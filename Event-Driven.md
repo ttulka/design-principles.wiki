@@ -53,3 +53,4 @@ Event sourcing is an implementation strategy for the persistence of state, e.g. 
 - Delivery Guarantees: https://www.youtube.com/watch?v=SPACIKPTWcU
 - Domain Events vs. Event Sourcing: https://www.innoq.com/en/blog/domain-events-versus-event-sourcing/
 - Complex Event Flows in Distributed Systems: https://www.infoq.com/presentations/event-flow-systems
+- Events in Microservices World: https://m.youtube.com/watch?v=kyNL7yCvQQc 
