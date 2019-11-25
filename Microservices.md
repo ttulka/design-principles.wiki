@@ -80,3 +80,4 @@
 - Susan J. Fowler: Production‑Ready Microservices
 - Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
 - Complex Event Flows in Distributed Systems: https://www.infoq.com/presentations/event-flow-systems
+- Service Mesh: https://servicemesh.io
