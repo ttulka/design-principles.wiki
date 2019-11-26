@@ -93,3 +93,4 @@ dependency hell by controlling which versions of each library are available to p
 - Jez Humble: Continuous Delivery
 - https://martinfowler.com/bliki/ContinuousIntegrationCertification.html
 - http://www.jamesshore.com/Blog/Continuous-Integration-on-a-Dollar-a-Day.html
+- Modern Continuous Delivery: https://www.youtube.com/watch?v=w008iz_UwDk
