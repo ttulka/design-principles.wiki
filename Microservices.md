@@ -81,3 +81,4 @@
 - Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
 - Complex Event Flows in Distributed Systems: https://www.infoq.com/presentations/event-flow-systems
 - Service Mesh: https://servicemesh.io
+- Michael Nygard - Grinding the Monolith: https://youtu.be/xxW_c_8AHiE
