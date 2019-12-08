@@ -165,3 +165,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - PO is not a manager (Tweet): https://twitter.com/allenholub/status/1184977561685618694
 - Daily Scrum (Tweet): https://twitter.com/allenholub/status/1182365961849958401
 - Agile hopes (Tweet): https://twitter.com/unclebobmartin/status/1178280059783786496
+- Fulltime Scrum Master (Tweet): https://twitter.com/allenholub/status/1203463120213217281 
