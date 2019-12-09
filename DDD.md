@@ -42,6 +42,7 @@ A domain model is not a model of real life; it is a system of **abstractions on 
 
 ### Bounded Context
 Models are defined based on team structure, ambiguity in language, business process alignment, or physical deployment.
+- Provides conceptual consistency.
 - Bounded contexts don’t have to be consistent with each other.
 - Names can have different meanings in different contexts.
 - Ideally there would be a one-to-one mapping between models and subdomains, but this is not always the case.
