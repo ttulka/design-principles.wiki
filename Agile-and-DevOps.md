@@ -160,6 +160,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - https://www.scrumguides.org
 - Frankenbuilds; if Agile is so good, why are our Products so bad? https://m.youtube.com/watch?v=2JNXx8VdbAE
 - Dark Scrum: https://ronjeffries.com/articles/016-09ff/defense/
+- Building Trust: https://www.estherderby.com/six-ways-to-build-trust/
 - Heroic Effort (Tweet): https://twitter.com/allenholub/status/1193244861094338560
 - Trust People (Tweet): https://twitter.com/allenholub/status/1187444433957949440
 - PO is not a manager (Tweet): https://twitter.com/allenholub/status/1184977561685618694
