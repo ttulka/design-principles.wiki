@@ -164,3 +164,4 @@ Imperative style technically can't be combined with declarative. Once you start 
 - Wrong Abstraction: https://www.sandimetz.com/blog/2016/1/20/the-wrong-abstraction
 - John Ousterhout: A Philosophy of Software Design
 - DRY is about knowledge: http://verraes.net/2014/08/dry-is-about-knowledge/
+- Impl classes are evil: https://octoperf.com/blog/2016/10/27/impl-classes-are-evil/
