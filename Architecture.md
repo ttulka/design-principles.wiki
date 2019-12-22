@@ -131,6 +131,8 @@ The code structure should reflect the architectural intent.
 - Architectures are not (or should not be) about frameworks.
 - In the *Main component* the dependencies should be injected by a dependency injection framework. Then, Main should distribute those dependencies normally, without using the framework.
 - You can use a framework - just don't couple to it.
+- To keep the rest of the application clean, we need an outside component that takes care of the wiring.
+    - This component has to know all the moving parts to assemble them to a working application (eg. Spring's `@Configuration`).
 
 ![Clean Architecture: Web App](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/clean_architecture_web.jpg)
 
