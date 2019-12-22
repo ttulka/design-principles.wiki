@@ -190,6 +190,10 @@ Application services, in opposite, do not represent domain concepts, and they do
 - An application service’s job is to handle errors and translate them into suitable representations for external parties.
 
 **Business validation** is going to happen in the domain model, after the anticorruption layer validates the inputs.
+- A use-case should care about the domain logic and we shouldn't pollute it with input validation.
+
+**Input validation** is a _syntantical_ validation, while a business rule is a _semantical_ validation in the context of a use-case.
+- We can transform the input model of the web adapter into the input model of the use-cases. Anything that prevents us from doing this transformation is a validation error.
 
 ### Application services
 Application services live in the service layer and deal will pulling together infrastructural concerns, like transactions, to carry out full business use cases.
