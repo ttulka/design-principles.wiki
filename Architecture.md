@@ -65,6 +65,10 @@ Organize code based upon what the code does from a **technical perspective**. Ho
 - Changes to a layred architecture usually results in changes across all layers.
 - Does't screams anything about the business domain.
 - With the software grow in scale and complexity three large buckets of code isn't sufficient.
+- In a layered architecture it easily happends that domain logic is scattered throught the layers.
+    - Often leads to very broad services that serve multiple use-cases.
+- Better to have a highly-specialized narrow domain services that each serve a single use-case.
+    - Eg. instead of searching for the user registration use-case in the `UserService`, we'd just open up the `RegisterUserService` etc.
 
 ### Package by feature
 Organize code based upon what the code does from a **functional perspective**. Vertical view.
@@ -88,6 +92,11 @@ Keep **domain** related code separate from **technical details**.
 
 - May end up creating a lot of adapting and abstracting code, which is not really necessary.
 - It's still possible, but mostly undesirable, to bypass the business logic layer to skip around adjacent neigbors (like calling the repository direct from the controller) - _relaxed layered architecture_.
+
+Clean Architecture comes at a cost. Since the domain layer is completely decoupled from the outer layers like persistence and UI, we have to maintain a model of our application's entities in each of the layers.
+- We have to translate between both representations when the domain layer sends and receives data to and from the other outer layer (eg. persistence). 
+
+Renaming eg. `AccountService` to `SendMoneyService` to narrow its responsibilities means we can now see the use-case "Send Money" just by looking at the class names -> **Screaming Architecture** screams its intention.
 
 ### Package by component
 Organize code based by bundling **together everything related** to a component.
