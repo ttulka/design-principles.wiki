@@ -59,6 +59,8 @@ Project-management process is fundamentally designed to separate the work done f
 
 You are not in business to make money. That is not your purpose. If you’re focusing on making money, you’re not focusing on creating value for your customer. Making money is how you show that you are actually solving that need.
 
+![Output vs Outcome](https://raw.githubusercontent.com/ttulka/blog-assets/master/output-outcome.png)
+
 ## The Agile Manifesto
 
 - Individuals and interactions over processes and tools.
