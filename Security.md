@@ -41,3 +41,5 @@ Components use direct (**back channel**) and indirect (**front channel**) HTTP t
 - Justin Richer, Antonio Sanso: OAuth 2 in Action
 - Security Cheatsheets: https://cheatsheetseries.owasp.org
 - https://www.wikitechy.com/tutorials/oauth/twitter-oauth
+- https://snyk.io/blog/10-java-security-best-practices/
+- https://developer.okta.com/blog/2018/07/30/10-ways-to-secure-spring-boot
