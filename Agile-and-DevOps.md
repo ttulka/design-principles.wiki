@@ -169,3 +169,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Daily Scrum (Tweet): https://twitter.com/allenholub/status/1182365961849958401
 - Agile hopes (Tweet): https://twitter.com/unclebobmartin/status/1178280059783786496
 - Fulltime Scrum Master (Tweet): https://twitter.com/allenholub/status/1203463120213217281 
+- No Refinement in Scrum (Tweet): https://twitter.com/allenholub/status/1211374562820014080
