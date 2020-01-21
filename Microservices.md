@@ -1,5 +1,7 @@
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
 
+A **service** is the technical authority for a specific business capability. Any piece of data or rule must be owned by only one service.
+
 ## Architecture of Microservices
 
 - Think of microservices as a specific approach for SOA.
