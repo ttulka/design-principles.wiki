@@ -1,5 +1,3 @@
-*Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
-
 A **service** is the technical authority for a specific _business capability_ (what). 
 - Business processes (how), company organization (who) or technologies are not service boundaries.
 - Entities (like Customer, Order, and Product) are almost always the wrong place to start for identifying services.
