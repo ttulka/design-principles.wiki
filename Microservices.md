@@ -1,6 +1,8 @@
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
 
-A **service** is the technical authority for a specific business capability. Any piece of data or rule must be owned by only one service.
+A **service** is the technical authority for a specific _business capability_. 
+- Any piece of data or rule must be owned by only one service.
+- Entities (like Customer, Order, and Product) are almost always the wrong place to start for identifying services.
 
 ## Architecture of Microservices
 
@@ -87,3 +89,4 @@ A **service** is the technical authority for a specific business capability. Any
 - Why microservices fail: https://medium.com/hackernoon/why-microservices-fail-6cdc006f9540
 - How to define service boundaries: https://medium.com/hackernoon/how-to-define-service-boundaries-251c4fc0f205 [link2](https://hackernoon.com/how-to-define-service-boundaries-251c4fc0f205)
 - Business-Capability mapping: https://docs.microsoft.com/en-us/previous-versions/bb402954(v=msdn.10)
+- The Known Unknowns of SOA: http://udidahan.com/2010/11/15/the-known-unknowns-of-soa/
