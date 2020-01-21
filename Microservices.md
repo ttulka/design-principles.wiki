@@ -82,3 +82,4 @@
 - Complex Event Flows in Distributed Systems: https://www.infoq.com/presentations/event-flow-systems
 - Service Mesh: https://servicemesh.io
 - Michael Nygard - Grinding the Monolith: https://youtu.be/xxW_c_8AHiE
+- Why microservices fail: https://medium.com/hackernoon/why-microservices-fail-6cdc006f9540
