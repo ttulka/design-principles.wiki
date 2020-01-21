@@ -1,3 +1,5 @@
+*Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
+
 *DevOps*: a working culture where all *product owner*, development, QA, IT operations and infosec work together.
 DevOps model encourages the whole team to make decisions and overtake responsibility as whole (no levels as architects, seniors, juniors etc.).
 
