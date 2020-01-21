@@ -85,3 +85,4 @@ A **service** is the technical authority for a specific business capability. Any
 - Service Mesh: https://servicemesh.io
 - Michael Nygard - Grinding the Monolith: https://youtu.be/xxW_c_8AHiE
 - Why microservices fail: https://medium.com/hackernoon/why-microservices-fail-6cdc006f9540
+- How to define service boundaries: https://medium.com/hackernoon/how-to-define-service-boundaries-251c4fc0f205
