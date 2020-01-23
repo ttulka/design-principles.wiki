@@ -66,6 +66,11 @@ The problem with test-driven development is that it focuses attention on getting
 
 If it's hard to find a simple name for a variable or method that creates a clear image of the underlaying object, that's a hint that the underlaying object may not have a clean design.
 
+- Resist mirroring implementation details in a function name
+- Resist describing current implementation details in a function name
+- Name functions one level of abstraction higher than their implementation
+- Choose names from your application lexicon
+
 ### Functions
 - Functions should do one thing. Do it well and do it only an completely.
 - Functions should have a clean and simple interface.
