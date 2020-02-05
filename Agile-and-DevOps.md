@@ -79,6 +79,20 @@ The main reason for the Agile movement is to **bring business and development to
 
 Agile is to solve how to effectively organize a relatively _small_ group of programmers to be effective.
 
+Even the first column points are more important than the second column points, it doesn't mean we should eliminate the latter whatsoever. For example, we still need *processes and tools* (2), but *individuals and interactions* (1) are more important.
+
+### Modern agile methods
+
+- Make People Awesome
+- Make Safety a Prerequisite
+- Experiment & Learn Rapidly
+- Deliver Value Continuously
+
+1. *Make People Awesome* - This includes the people who use, make, buy, sell or fund our products or services. We learn their context and pain points, what holds them back and what they aspire to achieve. 
+1. *Make Safety a Prerequisite* - Safety is both a basic human need and a key to unlocking high performance. We actively make safety a prerequisite by establishing safety before engaging in any hazardous work. We protect people’s time, information, reputation, money, health and relationships.
+1. *Experiment & Learn Rapidly* - We learn rapidly by experimenting frequently. We make our experiments “safe to fail” so we are not afraid to conduct more experiments.
+1. *Deliver Value Continuously* - Delivering value continuously requires us to divide larger amounts of value into smaller pieces that may be delivered safely now rather than later.
+
 ## Scrum
 
 Scrum can be and often is used in software development. However, Scrum itself has no software-focused elements. No software principles or practices. Scrum is defined that way. Scrum is trying to be a general way to develop products, not simply a software method.
