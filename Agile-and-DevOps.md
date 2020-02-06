@@ -185,6 +185,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - https://www.scrumguides.org
 - https://agilemanifesto.org
 - http://modernagile.org
+- The five keys to a successful Google team: https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/
 - Frankenbuilds; if Agile is so good, why are our Products so bad? https://m.youtube.com/watch?v=2JNXx8VdbAE
 - Dark Scrum: https://ronjeffries.com/articles/016-09ff/defense/
 - Building Trust: https://www.estherderby.com/six-ways-to-build-trust/
@@ -195,5 +196,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Agile hopes (Tweet): https://twitter.com/unclebobmartin/status/1178280059783786496
 - Fulltime Scrum Master (Tweet): https://twitter.com/allenholub/status/1203463120213217281 
 - No Refinement in Scrum (Tweet): https://twitter.com/allenholub/status/1211374562820014080
-- 
-On Jira: https://twitter.com/allenholub/status/1220804107331624963?s=19
+- On Jira: https://twitter.com/allenholub/status/1220804107331624963?s=19
