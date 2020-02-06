@@ -205,4 +205,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Agile hopes (Tweet): https://twitter.com/unclebobmartin/status/1178280059783786496
 - Fulltime Scrum Master (Tweet): https://twitter.com/allenholub/status/1203463120213217281 
 - No Refinement in Scrum (Tweet): https://twitter.com/allenholub/status/1211374562820014080
-- On Jira: https://twitter.com/allenholub/status/1220804107331624963?s=19
+- On Jira (Tweet): https://twitter.com/allenholub/status/1220804107331624963?s=19
