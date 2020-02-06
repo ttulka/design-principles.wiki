@@ -93,12 +93,20 @@ Even the first column points are more important than the second column points, i
 1. *Experiment & Learn Rapidly* - We learn rapidly by experimenting frequently. We make our experiments “safe to fail” so we are not afraid to conduct more experiments.
 1. *Deliver Value Continuously* - Delivering value continuously requires us to divide larger amounts of value into smaller pieces that may be delivered safely now rather than later.
 
-### What makes a good team (by Google)
+Modern Agile tries to explain the agile principles to a non-technical members like customers.
+
+#### What makes a good team (by Google)
 - *Psychological safety*: Can we take risks on this team without feeling insecure or embarrassed?
 - *Dependability*: Can we count on each other to do high quality work on time?
 - *Structure & clarity*: Are goals, roles, and execution plans on our team clear?
 - *Meaning of work*: Are we working on something that is personally important for each of us?
 - *Impact of work*: Do we fundamentally believe that the work we’re doing matters?
+
+### Heart of Agile
+- *Collaborate* - closely with others to generate and develop better starting ideas. Communicate often to smooth transitions.
+- *Deliver* - small probes initially to learn how the world really works. Expand deliveries as you learn to predict and influence outcomes.
+- *Reflect* - periodically, along the way. Think about what you've learned in your collaboration and from your deliveries.
+- *Improve* - the direction of your ideas, their technical implementation, and your internal processes.
 
 ## Scrum
 
@@ -185,6 +193,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - https://www.scrumguides.org
 - https://agilemanifesto.org
 - http://modernagile.org
+- https://heartofagile.com
 - The five keys to a successful Google team: https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/
 - Frankenbuilds; if Agile is so good, why are our Products so bad? https://m.youtube.com/watch?v=2JNXx8VdbAE
 - Dark Scrum: https://ronjeffries.com/articles/016-09ff/defense/
