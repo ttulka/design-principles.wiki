@@ -93,6 +93,13 @@ Even the first column points are more important than the second column points, i
 1. *Experiment & Learn Rapidly* - We learn rapidly by experimenting frequently. We make our experiments “safe to fail” so we are not afraid to conduct more experiments.
 1. *Deliver Value Continuously* - Delivering value continuously requires us to divide larger amounts of value into smaller pieces that may be delivered safely now rather than later.
 
+### What makes a good team (by Google)
+- *Psychological safety*: Can we take risks on this team without feeling insecure or embarrassed?
+- *Dependability*: Can we count on each other to do high quality work on time?
+- *Structure & clarity*: Are goals, roles, and execution plans on our team clear?
+- *Meaning of work*: Are we working on something that is personally important for each of us?
+- *Impact of work*: Do we fundamentally believe that the work we’re doing matters?
+
 ## Scrum
 
 Scrum can be and often is used in software development. However, Scrum itself has no software-focused elements. No software principles or practices. Scrum is defined that way. Scrum is trying to be a general way to develop products, not simply a software method.
