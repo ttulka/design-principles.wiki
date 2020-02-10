@@ -245,6 +245,7 @@ The separation between business logic and side effects is done by segregating tw
 - Modulithic applications with Spring: https://www.youtube.com/watch?v=0Sw4EthrT9E (https://github.com/odrotbohm/moduliths)
 - Clean Architecture with Java 11: https://medium.com/slalom-engineering/clean-architecture-with-java-11-f78bba431041
 - Reevaluating of Layered Architecture: https://javadevguy.wordpress.com/2019/01/06/reevaluating-the-layered-architecture/
+- Vertical Slice Architecture: https://jimmybogard.com/vertical-slice-architecture/
 - Simple made easy: https://www.infoq.com/presentations/Simple-Made-Easy-QCon-London-2012/
 - Simon Brown on Architecture: http://www.codingthearchitecture.com/2016/04/25/layers_hexagons_features_and_components.html
 - Explicit Architecture: https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/
