@@ -26,6 +26,20 @@
 
 **Tier** is a runtime organization (e.g. gateway tier, backend tier, storage tier).
 
+## Architectural Drivers
+- Each of our decisions are made in a given context.
+    - The same decision made in one context can bring great results, while in another it can cause devastating failure.
+
+Architectural drivers are formally defined as the set of requirements that have significant influence over your architecture.
+
+- **Fuctional Requirements** – what and how problems does the system solve
+- **Quality Attributes** – a set of attributes that determine the quality of architecture like maintainability or scalability.
+- **Technical Constraints** – technology standards, tools limitations, team experience
+- **Business Constraints** – budget, hard deadline
+
+All Architectural Drivers are connected to each other and often focus on one causes loss of another.
+- Software architecture is a continuous choice between one driver and another.
+
 ## API Design
 - API should take a form of use-cases.
 - When in doubt leave it out - You can always add, but you can never remove.
