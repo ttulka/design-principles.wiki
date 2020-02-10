@@ -1,3 +1,5 @@
+*Any fool can write code that a computer can understand. Good programmers write code that humans can understand. ~ Martin Fowler*
+
 **Complexity** is more apparent to readers than writers. If you write a piece of code and it seems simple to you, but other people think it is complex, then it is complex.
 - System should be designed for ease of reading, not ease of writing.
 - *If I don't understand you, it's your fault* (Yegor Bugayenko)
