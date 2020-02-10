@@ -19,7 +19,7 @@ Complexity is caused by *dependencies* and *obscurity*.
 - Dependencies are a fundamental part of software and can't be completely eliminated. In fact, we intentionally introduce dependencies as part of the software design process.
 - Reduce the number of dependencies and make the dependencies that remain as simple and obvious as possible.
 
-Maintainability is the most important quality of any modern software, and it may be measure as "the time required for me to understand your code" before I can make any modifications.
+**Maintainability** is the most important quality of any modern software, and it may be measure as "the time required for me to understand your code" before I can make any modifications.
 
 *1. Make it work, 2. Make it right, 3. Make it fast, 4. Make it cheap.* (Kent Beck)
 
