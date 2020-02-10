@@ -53,6 +53,15 @@ Bounded contexts combine at run time to carry out full use cases, so teams need 
 
 ## Building Blocks
 
+### Domain primitives
+Domain primitives are similar to value objects in Domain-Driven Design. Key differences are that we require invariants to exist and they must be enforced at the point of creation. 
+- Prohibit the use of simple language primitives, or generic types (including null), as representations of concepts in the domain model.
+- Reduce the risk of bugs caused by lack of detailed domain knowledge of the concepts involved in the operation.
+- Nothing in a domain model should be represented by a language primitive or a generic type. 
+- Each concept should be modeled as a domain primitive to carry meaning when passed around, and to uphold its invariants.
+
+Let’s say you have the concept of quantity in your domain model. The quantity is the amount a customer wants to buy of a certain item in the webshop you’re building. The quantity is a number, but instead of representing it as an integer you create a domain primitive called *Quantity*.
+
 ### Entity
 An entity represents a concept in your domain that is defined by its **identity** rather than its attributes.
 - Identity remains fixed throughout its lifecycle, its attributes may change.
@@ -302,3 +311,4 @@ The problem domain and the solution domain need to share a common vocabulary for
 - Enterprise DDD with JPA: http://scabl.blogspot.com/p/advancing-enterprise-ddd.html
 - The Entity Service Antipattern: https://www.michaelnygard.com/blog/2017/12/the-entity-service-antipattern/
 - Evolving Away From Entities: https://www.michaelnygard.com/blog/2018/04/evolving-away-from-entities/
+- Domain Primitives: https://freecontent.manning.com/domain-primitives-what-they-are-and-how-you-can-use-them-to-make-more-secure-software/
