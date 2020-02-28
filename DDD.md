@@ -312,3 +312,4 @@ The problem domain and the solution domain need to share a common vocabulary for
 - The Entity Service Antipattern: https://www.michaelnygard.com/blog/2017/12/the-entity-service-antipattern/
 - Evolving Away From Entities: https://www.michaelnygard.com/blog/2018/04/evolving-away-from-entities/
 - Domain Primitives: https://freecontent.manning.com/domain-primitives-what-they-are-and-how-you-can-use-them-to-make-more-secure-software/
+- Value chain analysis: http://bill-poole.blogspot.com/2008/07/value-chain-analysis.html
