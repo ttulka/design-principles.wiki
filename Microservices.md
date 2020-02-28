@@ -90,3 +90,5 @@ A **service** is the technical authority for a specific _business capability_ (w
 - How to define service boundaries: https://medium.com/hackernoon/how-to-define-service-boundaries-251c4fc0f205 [link2](https://hackernoon.com/how-to-define-service-boundaries-251c4fc0f205)
 - Business-Capability mapping: https://docs.microsoft.com/en-us/previous-versions/bb402954(v=msdn.10)
 - The Known Unknowns of SOA: http://udidahan.com/2010/11/15/the-known-unknowns-of-soa/
+- Layered service models are bad: http://bill-poole.blogspot.com/2008/05/layered-service-models-are-bad.html
+- Fallacy of service reuse: http://bill-poole.blogspot.com/2008/04/soa-and-reuse.html
