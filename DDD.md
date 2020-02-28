@@ -314,3 +314,4 @@ The problem domain and the solution domain need to share a common vocabulary for
 - Domain Primitives: https://freecontent.manning.com/domain-primitives-what-they-are-and-how-you-can-use-them-to-make-more-secure-software/
 - Value chain analysis: http://bill-poole.blogspot.com/2008/07/value-chain-analysis.html
 - Layered service models are bad: http://bill-poole.blogspot.com/2008/05/layered-service-models-are-bad.html
+- From CRUD to domain-driven fluency: http://udidahan.com/2008/02/15/from-crud-to-domain-driven-fluency/
