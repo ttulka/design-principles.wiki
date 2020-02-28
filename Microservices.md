@@ -92,3 +92,4 @@ A **service** is the technical authority for a specific _business capability_ (w
 - The Known Unknowns of SOA: http://udidahan.com/2010/11/15/the-known-unknowns-of-soa/
 - Layered service models are bad: http://bill-poole.blogspot.com/2008/05/layered-service-models-are-bad.html
 - Fallacy of service reuse: http://bill-poole.blogspot.com/2008/04/soa-and-reuse.html
+- Anatomy of service: [Part I](http://bill-poole.blogspot.com/2008/10/anatomy-of-service-part-i.html) [Part II](http://bill-poole.blogspot.com/2008/10/anatomy-of-service-part-ii.html)
