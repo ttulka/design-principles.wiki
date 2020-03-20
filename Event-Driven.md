@@ -56,3 +56,4 @@ Event sourcing is an implementation strategy for the persistence of state, e.g. 
 - Event-driven benefits and pitfalls: https://www.infoq.com/presentations/event-driven-benefits-pitfalls/
 - Events in Microservices World: https://m.youtube.com/watch?v=kyNL7yCvQQc 
 - Event thinking microservices: https://www.infoq.com/news/2019/10/event-thinking-microservices/
+- Temporal Modeling: https://youtu.be/KNqOWT0lOYY
