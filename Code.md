@@ -154,6 +154,10 @@ With exceptions, as with many other areas in software design, you must determine
 - Don’t comment bad code - rewrite it.
 - It is just plain silly to have a rule that says that every function must have a javadoc, or every variable must have a comment.
 
+### When to use inheritance
+
+When a child object is a parent object (#1). Parent object methods are either properly overridden or left alone (#2). There is more than one child object that extends parent object and parent object interface is used (#3). The problem is that all these conditions are not met all that often. And that is the reason that you should **favor composition over inheritance**. 
+
 ## Imperative vs. Declarative Style
 Imperative style technically can't be combined with declarative. Once you start using imperative, you're doomed to stay with it, and eventually your entire codebase will become imperative.
 
@@ -174,3 +178,4 @@ Imperative style technically can't be combined with declarative. Once you start 
 - Impl classes are evil: https://octoperf.com/blog/2016/10/27/impl-classes-are-evil/
 - What's an interface: https://simpleprogrammer.com/back-to-basics-what-is-an-interface/
 - Fallacy of Reuse: http://udidahan.com/2009/06/07/the-fallacy-of-reuse/
+- Where to use Inheritance: https://medium.com/12-developer-labors/when-to-use-inheritance-83b656c502ab
