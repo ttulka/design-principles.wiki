@@ -164,6 +164,7 @@ The code structure should reflect the architectural intent.
 
 ### Liskov Substitution Principle (LSP)
 - Objects in a program should be replaceable with instances of their sub-types without altering the correctness of that program.
+- Services of a derived class should require no more and promise no less than the corresponding services of a base class.
 
 ### Interface Segregation Principle (ISP)
 - No client should be forced to depend on methods it does not use.
