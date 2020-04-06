@@ -30,6 +30,18 @@ Complexity is caused by *dependencies* and *obscurity*.
 - **You Ain’t ’Gonna Need It** (YAGNI) - any behavior we add defensively is potentially wasted effort.
 - Using design patterns doesn't automatically improve a system; it only does so if the design patterns fit. As with many ideas in software design, the notion that design patterns are good doesn't necessarily mean that more design patterns are better.
 
+```
++------------------+-------+---------+--------+----------+
+| Complexity Class | Known | Unknown | Knowns | Unknowns |
++------------------+-------+---------+--------+----------+
+| Simple           | ✓     | x       | ✓      | x        |
+| Complicated      | ✓     | x       | ✓      | ✓        |
+| Complex          | x     | ✓       | ✓      | x        |
+| Chaotic          | x     | ✓       | x      | ✓        |
++------------------+-------+---------+--------+----------+
+```
+There are known knowns; there are things we know we know. We also know there are known unknowns; that is to say we know there are some things we do not know. But there are also unknown unknowns — there are things we do not know we don’t know.
+
 ## Clean Code
 - To write clean code, you must first write dirty code and then clean it (*LeBlanc’s law*: later equals never).
 - Most managers want the truth, even when they don’t act like it. Most managers want good code, even when they are obsessing about the schedule. So too it is unprofessional for programmers to bend to the will of managers who don’t understand the risks of making messes.
@@ -179,3 +191,4 @@ Imperative style technically can't be combined with declarative. Once you start 
 - What's an interface: https://simpleprogrammer.com/back-to-basics-what-is-an-interface/
 - Fallacy of Reuse: http://udidahan.com/2009/06/07/the-fallacy-of-reuse/
 - Where to use Inheritance: https://medium.com/12-developer-labors/when-to-use-inheritance-83b656c502ab
+-  [Simple vs. Complicated vs. Complex vs. Chaotic](https://medium.com/better-programming/simple-vs-complicated-vs-complex-vs-chaos-737b5964849d)
