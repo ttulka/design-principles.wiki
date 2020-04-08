@@ -48,6 +48,8 @@ A **service** is the technical authority for a specific _business capability_ (w
 - The microservices
 - All microservice-specific configurations
 
+![Teams responsibility for Infrastructure](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/team-responsibility-for-infrastructure.png)
+
 ## Implementing Microservices
 - Shared code can create very coupling.
 - Shared libraries are okay for common tasks that are not specific to the business domain.
