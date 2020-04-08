@@ -48,6 +48,10 @@ A **service** is the technical authority for a specific _business capability_ (w
 - The microservices
 - All microservice-specific configurations
 
+### Infrastructure Ownership
+
+Avoid introducing pure infrastructure teams. Distributing responsibility for shared services to the product teams can be a good alternative model.
+
 ![Teams responsibility for Infrastructure](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/team-responsibility-for-infrastructure.png)
 
 ## Implementing Microservices
@@ -98,3 +102,4 @@ A **service** is the technical authority for a specific _business capability_ (w
 - Fallacy of service reuse: http://bill-poole.blogspot.com/2008/04/soa-and-reuse.html
 - Anatomy of service: [Part I](http://bill-poole.blogspot.com/2008/10/anatomy-of-service-part-i.html) [Part II](http://bill-poole.blogspot.com/2008/10/anatomy-of-service-part-ii.html)
 - [Microservice Architecture at Medium.com](https://medium.engineering/microservice-architecture-at-medium-9c33805eb74f)
+- [Micro Frontends in Action](https://www.manning.com/books/micro-frontends-in-action)
