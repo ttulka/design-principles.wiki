@@ -17,6 +17,8 @@ A **service** is the technical authority for a specific _business capability_ (w
 - A microservice for an aggregate (DDD) is a perfect match.
 - Small teams working on small codebasis tend to be more productive (two-pizza teams).
 
+![Principles of Modeling Microservices](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/principles-modeling-microservices.png)
+
 ### Layers
 
 #### Hardware Layer
