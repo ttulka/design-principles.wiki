@@ -88,6 +88,7 @@ Avoid introducing pure infrastructure teams. Distributing responsibility for sha
 - Chaos testing is best provided as a service, and not implemented in various ad hoc manners across development teams.
 
 ## References 
+- [Microservices by Martin Fowler](https://martinfowler.com/articles/microservices.html)
 - Sam Newman: Building Microservices
 - Susan J. Fowler: Production‑Ready Microservices
 - Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
