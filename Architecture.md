@@ -8,13 +8,22 @@ Architecture consists of
   - Testability 
   - Scalability 
   - Security 
+  - Maintainability 
   - Agility
+  - Extensibility 
+  - Configurability
   - Fault tolerance 
   - Elasticity 
   - Recoverability
   - Performance 
   - Deployability
+  - Portability 
   - Learnability
+  - Localization 
+  - Usability 
+  - Accessibility 
+  - Archivability
+  - Privacy
 - **Decisions** - rules for how the system should be constructed. 
 - **Design principles** - guidelines for constructing the system rather than rules.
 
