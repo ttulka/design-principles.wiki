@@ -18,12 +18,14 @@ Architecture consists of
   - Performance 
   - Deployability
   - Portability 
+  - Compatibility 
   - Learnability
   - Localization 
   - Usability 
   - Accessibility 
   - Archivability
   - Privacy
+  - Functional suitability, completeness, correctness and appropriateness
 - **Decisions** - rules for how the system should be constructed. 
 - **Design principles** - guidelines for constructing the system rather than rules.
 
