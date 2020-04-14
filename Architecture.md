@@ -1,5 +1,25 @@
 *The only way to go fast, is to go well.* (Robert Martin)
 
+Architecture consists of
+- **Structure** - styles used
+- **Characteristics** -ilities the system must support:
+  - Availability 
+  - Reliability 
+  - Testability 
+  - Scalability 
+  - Security 
+  - Agility
+  - Fault tolerance 
+  - Elasticity 
+  - Recoverability
+  - Performance 
+  - Deployability
+  - Learnability
+- **Decisions** - rules for how the system should be constructed. 
+- **Design principles** - guidelines for constructing the system rather than rules.
+
+## Software Architecture 
+
 - You can only achieve a long-lasting architecture if you constantly keep an eye on technical debt.
 - Design APIs so, that they can stay untouched forever.
 - Prefer to introduce a new endpoint over changing (and breaking) an existing one.
