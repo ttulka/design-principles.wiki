@@ -183,6 +183,10 @@ characteristics of the state of the system when testing begins], **when** [the u
 
 Only mock types that you own. Write your own adapters on top of third-party libraries that provide access to unmanaged dependencies. Mock those adapters instead of the underlying types.
 
+**Mocks** help to emulate and examine **outcoming** interactions. These interactions are calls the system under test makes to its dependencies to change their state.
+
+**Stubs** help to emulate **incoming** interactions. These interactions are calls the system under test makes to its dependencies to get input data.
+
 ### State Testing
 Classic style of running the code with fake objects and test the expected results.
 - `assertThat("should be one", result, is(1));`
@@ -190,6 +194,8 @@ Classic style of running the code with fake objects and test the expected result
 ### Mock Testing
 Behavior style of testing when a mock object tests whether an expected life cycle process was run.
 - `verify(mockedList).add(1);`
+
+Only unmanaged ou-of-process mutable dependencies should be mocked (message bus, SMTP server, etc.).
 
 ## JUnit 5
 - `@Test` methods don't have to `public` anymore.
@@ -251,3 +257,4 @@ Behavior style of testing when a mock object tests whether an expected life cycl
 - Vladimir Khorikov: Unit Testing
 - Testing as a skill (Tweet): https://twitter.com/allenholub/status/1184702772425326593
 - [Unit Testing Dependencies](https://enterprisecraftsmanship.com/posts/unit-testing-dependencies/)
+- [When to Mock](https://enterprisecraftsmanship.com/posts/when-to-mock)
