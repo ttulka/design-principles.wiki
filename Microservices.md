@@ -4,6 +4,8 @@ A **service** is the technical authority for a specific _business capability_ (w
 - Any piece of data or rule must be owned by only one service.
 - The concerns of a single cohesive business capability should be supported by a single service. Not by many process, task and entity services.
 
+Building a **distributed** solution is not always more complex than building a **monolithic** one. The primary difference is that in distributed systems we tend to model the necessary complexity in the domain and make it explicit through the process to minimize the accidental complexity. In a monolithic system, because there is usually no explicit modeling of necessary complexity it is more difficult to know when we cross the boundary from necessary to accidental complexity - that makes it harder to understand (because the complexity is internal and not modeled).
+
 ## Architecture of Microservices
 
 - Think of microservices as a specific approach for SOA.
@@ -104,4 +106,4 @@ Avoid introducing pure infrastructure teams. Distributing responsibility for sha
 - Anatomy of service: [Part I](http://bill-poole.blogspot.com/2008/10/anatomy-of-service-part-i.html) [Part II](http://bill-poole.blogspot.com/2008/10/anatomy-of-service-part-ii.html)
 - [Microservice Architecture at Medium.com](https://medium.engineering/microservice-architecture-at-medium-9c33805eb74f)
 - [Micro Frontends in Action](https://www.manning.com/books/micro-frontends-in-action)
- - [Untangling microservices](https://vladikk.com/2020/04/09/untangling-microservices/)
+- [Untangling microservices](https://vladikk.com/2020/04/09/untangling-microservices/)
