@@ -1,5 +1,6 @@
 A **service** is the technical authority for a specific _business capability_ (what). 
 - Business processes (how), company organization (who) or technologies are not service boundaries.
+  - Business processes tend to contain multiple business capabilities.
 - Any piece of data or rule must be owned by only one service.
 - The concerns of a single cohesive business capability should be supported by a single service. Not by many process, task and entity services.
 - Entities (like Customer, Order, and Product) are almost always the wrong place to start for identifying services.
