@@ -7,8 +7,6 @@ A **service** is the technical authority for a specific _business capability_ (w
 - A service that has only functionality is a function not a service (like calculation, validation).
 - A service that has only data is a database not a service (like CRUD entity).
 
-Building a **distributed** solution is not always more complex than building a **monolithic** one. The primary difference is that in distributed systems we tend to model the necessary complexity in the domain and make it explicit through the process to minimize the accidental complexity. In a monolithic system, because there is usually no explicit modeling of necessary complexity it is more difficult to know when we cross the boundary from necessary to accidental complexity - that makes it harder to understand (because the complexity is internal and not modeled).
-
 **Business components** are alternatives to regular business services for specific use cases.
 - regular customers vs. strategic customers
 - regular shipping vs shipping of frozen goods / meat
@@ -16,6 +14,16 @@ Building a **distributed** solution is not always more complex than building a *
 - max two: strict boundaries which don't change
   - a customer is either regular or strategic - will stay for lifetime
   - no gold, silver, customers - this can change
+
+**Autonomous components** are deployment units of business components (JARs, DLLs, etc.)
+- AC for API, AC for backend, AC for frontend etc.
+
+**ACs, BCs and Services**
+- Service is the logical view, one code repository,
+- BCs are siblings, different manifestations of the same service, no interactions with each other, 
+- ACs are the packaging assembling view, how to put everything into system
+
+Building a **distributed** solution is not always more complex than building a **monolithic** one. The primary difference is that in distributed systems we tend to model the necessary complexity in the domain and make it explicit through the process to minimize the accidental complexity. In a monolithic system, because there is usually no explicit modeling of necessary complexity it is more difficult to know when we cross the boundary from necessary to accidental complexity - that makes it harder to understand (because the complexity is internal and not modeled).
 
 ## Architecture of Microservices
 
