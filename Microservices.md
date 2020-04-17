@@ -15,7 +15,7 @@ A **service** is the technical authority for a specific _business capability_ (w
   - a customer is either regular or strategic - will stay for lifetime
   - no gold, silver, customers - this can change
 
-**Autonomous components** are deployment units of business components (JARs, DLLs, etc.)
+**Autonomous components** are deployment units of business components (Maven artifacts etc.)
 - AC for API, AC for backend, AC for frontend etc.
 - not necessarily physically autonomous
 
