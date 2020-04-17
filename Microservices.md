@@ -13,7 +13,9 @@ Building a **distributed** solution is not always more complex than building a *
 - regular customers vs. strategic customers
 - regular shipping vs shipping of frozen goods / meat
 - basically forks of services
-- max two: strict boundaries which don't change (no gold, silver, customers - this can change)
+- max two: strict boundaries which don't change
+  - a customer is either regular or strategic - will stay for lifetime
+  - no gold, silver, customers - this can change
 
 ## Architecture of Microservices
 
