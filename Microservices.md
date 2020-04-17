@@ -1,8 +1,10 @@
 A **service** is the technical authority for a specific _business capability_ (what). 
 - Business processes (how), company organization (who) or technologies are not service boundaries.
-- Entities (like Customer, Order, and Product) are almost always the wrong place to start for identifying services.
 - Any piece of data or rule must be owned by only one service.
 - The concerns of a single cohesive business capability should be supported by a single service. Not by many process, task and entity services.
+- Entities (like Customer, Order, and Product) are almost always the wrong place to start for identifying services.
+- A service that has only functionality is a function not a service (like calculation, validation).
+- A service that has only data is a database not a service (like CRUD entity).
 
 Building a **distributed** solution is not always more complex than building a **monolithic** one. The primary difference is that in distributed systems we tend to model the necessary complexity in the domain and make it explicit through the process to minimize the accidental complexity. In a monolithic system, because there is usually no explicit modeling of necessary complexity it is more difficult to know when we cross the boundary from necessary to accidental complexity - that makes it harder to understand (because the complexity is internal and not modeled).
 
