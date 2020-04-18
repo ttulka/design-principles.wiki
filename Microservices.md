@@ -34,6 +34,8 @@ Service |------------------|
 
 Building a **distributed** solution is not always more complex than building a **monolithic** one. The primary difference is that in distributed systems we tend to model the necessary complexity in the domain and make it explicit through the process to minimize the accidental complexity. In a monolithic system, because there is usually no explicit modeling of necessary complexity it is more difficult to know when we cross the boundary from necessary to accidental complexity - that makes it harder to understand (because the complexity is internal and not modeled).
 
+**Don't distribute your objects** - states that no remote calls outside the service should be made in order to get all data needed to fulfill the particular use case.
+
 ## Architecture of Microservices
 
 - Think of microservices as a specific approach for SOA.
