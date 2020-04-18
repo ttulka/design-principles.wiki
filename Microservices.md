@@ -8,6 +8,7 @@ A **service** is the technical authority for a specific _business capability_ (w
 - A service that has only data is a database not a service (like CRUD entity).
 - A service is autonomous, its ability to function is not controlled or inhibited by other services.
   - self-governing, self-controlling, independent, self-contained, and free from external control and constraint.
+- A service interacts with other services using asynchronous communication patterns.
 - SOA models stable business abstractions. That's why it doesn't fit when business is not well known - like in startups or generic extensible "platforms".
 
 **Business components** are alternatives to regular business services for specific use cases.
