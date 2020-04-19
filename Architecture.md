@@ -286,21 +286,21 @@ The separation between business logic and side effects is done by segregating tw
 - Joshua Bloch: How to Design a Good API and Why it Matters
 - Carola Lilienthal: Sustainable Software Architecture
 - https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html
-- Simon Brown - Modular Monoliths https://m.youtube.com/watch?v=5OjqD-ow8GE
-- Modular Monolith: https://www.kamilgrzybek.com/design/modular-monolith-primer/
-- Modulithic applications with Spring: https://www.youtube.com/watch?v=0Sw4EthrT9E (https://github.com/odrotbohm/moduliths)
-- Clean Architecture with Java 11: https://medium.com/slalom-engineering/clean-architecture-with-java-11-f78bba431041
-- Reevaluating of Layered Architecture: https://javadevguy.wordpress.com/2019/01/06/reevaluating-the-layered-architecture/
-- Vertical Slice Architecture: https://jimmybogard.com/vertical-slice-architecture/
-- The Trinity Architecture: https://medium.com/oregor/the-trinity-architecture-c89ed5743c1e
-- Simple made easy: https://www.infoq.com/presentations/Simple-Made-Easy-QCon-London-2012/
-- Simon Brown on Architecture: http://www.codingthearchitecture.com/2016/04/25/layers_hexagons_features_and_components.html
-- Explicit Architecture: https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/
-- Beyond the 12-factor app: https://www.cdta.org/sites/default/files/awards/beyond_the_12-factor_app_pivotal.pdf
-- C4 Model: https://c4model.com/
-- System of systems: https://youtu.be/MEySjYD86PQ
-- Beyond the Rest: https://youtu.be/Z9E7sDhCn5U
-- Architecture Decisions: http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions
-- Monolith vs Microservices (Tweet): https://twitter.com/unclebobmartin/status/1197112671058849793
-- Working vs good (Tweet): https://twitter.com/unclebobmartin/status/1192392951294500864
-- Cost of Architecture (Tweet): https://twitter.com/allenholub/status/1203031336421928960
+- [Simon Brown - Modular Monoliths](https://m.youtube.com/watch?v=5OjqD-ow8GE)
+- [Modular Monolith](https://www.kamilgrzybek.com/design/modular-monolith-primer/)
+- [Modulithic applications with Spring: https://www.youtube.com/watch?v=0Sw4EthrT9E (https://github.com/odrotbohm/moduliths)
+- [Clean Architecture with Java 11](https://medium.com/slalom-engineering/clean-architecture-with-java-11-f78bba431041)
+- [Reevaluating of Layered Architecture](https://javadevguy.wordpress.com/2019/01/06/reevaluating-the-layered-architecture/)
+- [Vertical Slice Architecture](https://jimmybogard.com/vertical-slice-architecture/)
+- [The Trinity Architecture](https://medium.com/oregor/the-trinity-architecture-c89ed5743c1e)
+- [Simple made easy](https://www.infoq.com/presentations/Simple-Made-Easy-QCon-London-2012/)
+- [Simon Brown on Architecture](http://www.codingthearchitecture.com/2016/04/25/layers_hexagons_features_and_components.html)
+- [Explicit Architecture](https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/)
+- [Beyond the 12-factor app](https://www.cdta.org/sites/default/files/awards/beyond_the_12-factor_app_pivotal.pdf)
+- [C4 Model](https://c4model.com/)
+- [System of systems](https://youtu.be/MEySjYD86PQ)
+- [Beyond the Rest](https://youtu.be/Z9E7sDhCn5U)
+- [Architecture Decisions](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions)
+- [Monolith vs Microservices (Tweet)](https://twitter.com/unclebobmartin/status/1197112671058849793)
+- [Working vs good (Tweet)](https://twitter.com/unclebobmartin/status/1192392951294500864)
+- [Cost of Architecture (Tweet)](https://twitter.com/allenholub/status/1203031336421928960)
