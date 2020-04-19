@@ -306,12 +306,13 @@ The problem domain and the solution domain need to share a common vocabulary for
 - https://blog.jayway.com/2013/03/08/aggregates-event-sourcing-distilled
 - https://blog.jayway.com/2013/06/20/dont-publish-domain-events-return-them
 - http://debasishg.blogspot.de/2014/04/functional-patterns-in-domain-modeling.html
-- Spring repositories made OOP: https://www.vzurauskas.com/2019/04/07/two-layer-repositories-in-spring/
-- Domain services vs Application services: https://enterprisecraftsmanship.com/2016/09/08/domain-services-vs-application-services/
-- Enterprise DDD with JPA: http://scabl.blogspot.com/p/advancing-enterprise-ddd.html
-- The Entity Service Antipattern: https://www.michaelnygard.com/blog/2017/12/the-entity-service-antipattern/
-- Evolving Away From Entities: https://www.michaelnygard.com/blog/2018/04/evolving-away-from-entities/
-- Domain Primitives: https://freecontent.manning.com/domain-primitives-what-they-are-and-how-you-can-use-them-to-make-more-secure-software/
-- Value chain analysis: http://bill-poole.blogspot.com/2008/07/value-chain-analysis.html
-- Layered service models are bad: http://bill-poole.blogspot.com/2008/05/layered-service-models-are-bad.html
-- From CRUD to domain-driven fluency: http://udidahan.com/2008/02/15/from-crud-to-domain-driven-fluency/
+- [Spring repositories made OOP](https://www.vzurauskas.com/2019/04/07/two-layer-repositories-in-spring/)
+- [Domain services vs Application services](https://enterprisecraftsmanship.com/2016/09/08/domain-services-vs-application-services/)
+- [Enterprise DDD with JPA](http://scabl.blogspot.com/p/advancing-enterprise-ddd.html)
+- [The Entity Service Antipattern](https://www.michaelnygard.com/blog/2017/12/the-entity-service-antipattern/)
+- [Evolving Away From Entities](https://www.michaelnygard.com/blog/2018/04/evolving-away-from-entities/)
+- [Domain Primitives](https://freecontent.manning.com/domain-primitives-what-they-are-and-how-you-can-use-them-to-make-more-secure-software/)
+- [Value chain analysis](http://bill-poole.blogspot.com/2008/07/value-chain-analysis.html)
+- [Layered service models are bad](http://bill-poole.blogspot.com/2008/05/layered-service-models-are-bad.html)
+- [From CRUD to domain-driven fluency](http://udidahan.com/2008/02/15/from-crud-to-domain-driven-fluency/)
+- [What are Aggregates in DDD](https://www.jamesmichaelhickey.com/domain-driven-design-aggregates/)
