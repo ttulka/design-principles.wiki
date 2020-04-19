@@ -181,14 +181,14 @@ Imperative style technically can't be combined with declarative. Once you start 
 - https://pragprog.com/articles/tell-dont-ask
 - Jez Humble: Continuous Delivery
 - Yegor Bugayenko: Elegant Objects
-- Decomposition of responsibility: https://www.yegor256.com/2016/08/30/decomposition-of-responsibility.html
-- Design Patterns and Anti-Patterns: https://www.yegor256.com/2016/02/03/design-patterns-and-anti-patterns.html
-- Dependency Injection is Loose Coupling: https://blog.ploeh.dk/2010/04/07/DependencyInjectionisLooseCoupling/
-- Wrong Abstraction: https://www.sandimetz.com/blog/2016/1/20/the-wrong-abstraction
 - John Ousterhout: A Philosophy of Software Design
-- DRY is about knowledge: http://verraes.net/2014/08/dry-is-about-knowledge/
-- Impl classes are evil: https://octoperf.com/blog/2016/10/27/impl-classes-are-evil/
-- What's an interface: https://simpleprogrammer.com/back-to-basics-what-is-an-interface/
-- Fallacy of Reuse: http://udidahan.com/2009/06/07/the-fallacy-of-reuse/
-- Where to use Inheritance: https://medium.com/12-developer-labors/when-to-use-inheritance-83b656c502ab
--  [Simple vs. Complicated vs. Complex vs. Chaotic](https://medium.com/better-programming/simple-vs-complicated-vs-complex-vs-chaos-737b5964849d)
+- [Decomposition of responsibility](https://www.yegor256.com/2016/08/30/decomposition-of-responsibility.html)
+- [Design Patterns and Anti-Patterns](https://www.yegor256.com/2016/02/03/design-patterns-and-anti-patterns.html)
+- [Dependency Injection is Loose Coupling](https://blog.ploeh.dk/2010/04/07/DependencyInjectionisLooseCoupling/)
+- [Wrong Abstraction](https://www.sandimetz.com/blog/2016/1/20/the-wrong-abstraction)
+- [DRY is about knowledge](http://verraes.net/2014/08/dry-is-about-knowledge/)
+- [Impl classes are evil](https://octoperf.com/blog/2016/10/27/impl-classes-are-evil/)
+- [What's an interface](https://simpleprogrammer.com/back-to-basics-what-is-an-interface/)
+- [Fallacy of Reuse](http://udidahan.com/2009/06/07/the-fallacy-of-reuse/)
+- [Where to use Inheritance](https://medium.com/12-developer-labors/when-to-use-inheritance-83b656c502ab)
+- [Simple vs. Complicated vs. Complex vs. Chaotic](https://medium.com/better-programming/simple-vs-complicated-vs-complex-vs-chaos-737b5964849d)
