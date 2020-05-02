@@ -41,6 +41,8 @@ A *physically monolithic deployment* is okay for most cases, a *logically monoli
 
 **Don't distribute your objects** - states that no remote calls outside the service should be made in order to get all data needed to fulfill the particular use case.
 
+The problem with modeling an entity a whole in a single place is that different services understand it differently and typically need only a part of it. Therefore, it's better to model only fragments of what and where is needed.
+
 ## Architecture of Microservices
 
 - Think of microservices as a specific approach for SOA.
@@ -52,7 +54,7 @@ A *physically monolithic deployment* is okay for most cases, a *logically monoli
 - Hide internal implementation details.
 - Decentralize all the things.
 - A microservice for an aggregate (DDD) is a perfect match.
-- Small teams working on small codebasis tend to be more productive (two-pizza teams).
+- Small teams working on small codebases tend to be more productive (two-pizza teams).
 
 ![Principles of Modeling Microservices](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/principles-modeling-microservices.png)
 
