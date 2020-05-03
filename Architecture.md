@@ -17,7 +17,7 @@
   * [Stable Abstractions Principle (SAP)](#stable-abstractions-principle--sap-)
 - [Hexagonal Architecture](#hexagonal-architecture)
 - [Deployment](#deployment)
-  * [EJB and tightly coupling to the application "container"](#ejb-and-tightly-coupling-to-the-application--container-)
+  * [EJB and tightly coupling to the application "container"](#ejb-and-tightly-coupling-to-the-application-container)
 - [Big Ball of Mud](#big-ball-of-mud)
   * [Antipatterns (and their solutions)](#antipatterns--and-their-solutions-)
 - [Functional Architecture](#functional-architecture)
