@@ -1,3 +1,14 @@
+- [Architecture of Microservices](#architecture-of-microservices)
+  * [Layers](#layers)
+    + [Hardware Layer](#hardware-layer)
+    + [Communication Layer](#communication-layer)
+    + [Application Platform Layer](#application-platform-layer)
+    + [Microservice Layer](#microservice-layer)
+  * [Infrastructure Ownership](#infrastructure-ownership)
+- [Implementing Microservices](#implementing-microservices)
+- [Deploying Microservices](#deploying-microservices)
+- [References](#references)
+
 A **service** is the technical authority for a specific _business capability_ (what). 
 - Business processes (how), company organization (who) or technologies are not service boundaries.
   - Business processes tend to contain multiple business capabilities.
