@@ -200,9 +200,11 @@ Application services, in opposite, do not represent domain concepts, and they do
 
 **Business validation** is going to happen in the domain model, after the anticorruption layer validates the inputs.
 - A use-case should care about the domain logic and we shouldn't pollute it with input validation.
+- Not a pure function, needs additional data.
 
 **Input validation** is a _syntantical_ validation, while a business rule is a _semantical_ validation in the context of a use-case.
 - We can transform the input model of the web adapter into the input model of the use-cases. Anything that prevents us from doing this transformation is a validation error.
+- A pure function.
 
 ### Application services
 Application services live in the service layer and deal will pulling together infrastructural concerns, like transactions, to carry out full business use cases.
@@ -280,6 +282,16 @@ class OrderForDelivery
 
 ## CQRS (Command Query Responsibility Segregation)
 The majority of web applications see a disparity between queries and commands. CQRS splits these two and enables the sides to be optimized without compromise.
+
+### CQRS as an Analysis Pattern
+
+- Not meant for the whole system, just for a service.
+- It's about collaborative domains (lots of writers).
+- The problem is hight contention on a single record.
+- Almost behind every "if" statement on an entity property one can find some kind of collaboration.
+- CQRS comes hand in hand with business changes (like negative inventory).
+
+### CQRS as an Implementation Pattern
 
 - CQRS is not a top-level architecture.
 - CQRS is an implementation of the Single Responsibility Principle (SRP) applied at the domain model layer.
