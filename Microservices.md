@@ -6,6 +6,7 @@
     + [Microservice Layer](#microservice-layer)
   * [Infrastructure Ownership](#infrastructure-ownership)
 - [Implementing Microservices](#implementing-microservices)
+  * [Sagas](#sagas)
 - [Deploying Microservices](#deploying-microservices)
 - [References](#references)
 
