@@ -5,7 +5,7 @@
 - [Common Architectural Approaches](#common-architectural-approaches)
   * [Package by layer](#package-by-layer)
   * [Package by feature](#package-by-feature)
-  * [Ports and adapters (variations are _Hexagonal_, _Clean_ or _Onion_ architectures)](#ports-and-adapters--variations-are--hexagonal----clean--or--onion--architectures-)
+  * [Ports and adapters (variations are _Hexagonal_, _Clean_ or _Onion_ architectures)](#ports-and-adapters)
   * [Package by component](#package-by-component)
 - [Clean Architecture](#clean-architecture)
   * [Single Responsibility Principle (SRP)](#single-responsibility-principle--srp-)
@@ -151,7 +151,9 @@ Organize code based upon what the code does from a **functional perspective**. V
 - Higher cohesion, lower coupling, easier to find related code (all sitting in a single package rather then being spread out).
 - Promlematic when a feature needs functionality of another (Customer needs Order etc.).
 
-### Ports and adapters (variations are _Hexagonal_, _Clean_ or _Onion_ architectures)
+### Ports and adapters 
+Variations are _Hexagonal_, _Clean_ or _Onion_ architectures.
+
 Keep **domain** related code separate from **technical details**.
 
 ![Ports and adapters](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters.png)
