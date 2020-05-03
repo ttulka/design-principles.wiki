@@ -119,6 +119,17 @@ Avoid introducing pure infrastructure teams. Distributing responsibility for sha
 - Implementation of the pattern *backends for frontends* should stay in the services themselves.
 - Prefer choreography over orchestration.
 
+### Sagas
+Saga is a long-running (long life-cycle) process with a state.
+- Triggered by messages.
+
+Saga has its own state, data. 
+- Doesn't modify or query master data, only its private state (self-contained).
+
+Saga handles typically multiple types of messages (a message-handler only one).
+- Send messages to communicate with services.
+- Should be unit-tested (in opposite to message-handlers).
+
 ## Deploying Microservices
 - A microservice can be **deployed independently** of the rest of the system.
 - Prefer self-contained deployable microservices as artifacts.
