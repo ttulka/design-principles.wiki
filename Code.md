@@ -1,5 +1,8 @@
 *Any fool can write code that a computer can understand. Good programmers write code that humans can understand. ~ Martin Fowler*
 
+The essence of development is composition.
+The essence of software design is problem decomposition.
+
 **Complexity** is more apparent to readers than writers. If you write a piece of code and it seems simple to you, but other people think it is complex, then it is complex.
 - System should be designed for ease of reading, not ease of writing.
 - *If I don't understand you, it's your fault* (Yegor Bugayenko)
@@ -192,3 +195,4 @@ Imperative style technically can't be combined with declarative. Once you start 
 - [Fallacy of Reuse](http://udidahan.com/2009/06/07/the-fallacy-of-reuse/)
 - [Where to use Inheritance](https://medium.com/12-developer-labors/when-to-use-inheritance-83b656c502ab)
 - [Simple vs. Complicated vs. Complex vs. Chaotic](https://medium.com/better-programming/simple-vs-complicated-vs-complex-vs-chaos-737b5964849d)
+- [Composition and decomposition (Tweet)](https://twitter.com/_ericelliott/status/1259561354203140096)
