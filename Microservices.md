@@ -168,3 +168,4 @@ Saga handles typically multiple types of messages (a message-handler only one).
 - [Micro Frontends in Action](https://www.manning.com/books/micro-frontends-in-action)
 - [Untangling microservices](https://vladikk.com/2020/04/09/untangling-microservices/)
 - [What are Aggregates in DDD](https://www.jamesmichaelhickey.com/domain-driven-design-aggregates/)
+- [Bounded Contexts are NOT Microservices](https://vladikk.com/2018/01/21/bounded-contexts-vs-microservices/)
