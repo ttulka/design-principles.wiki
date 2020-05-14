@@ -45,6 +45,7 @@ Models are defined based on team structure, ambiguity in language, business proc
 - Provides conceptual consistency.
 - Bounded contexts don’t have to be consistent with each other.
 - Names can have different meanings in different contexts.
+- Based on their responsibilities and behavior.
 - Ideally there would be a one-to-one mapping between models and subdomains, but this is not always the case.
 - Subdomain could contain more than a single model and a model could span more than a single subdomain.
 
@@ -328,3 +329,4 @@ The problem domain and the solution domain need to share a common vocabulary for
 - [Layered service models are bad](http://bill-poole.blogspot.com/2008/05/layered-service-models-are-bad.html)
 - [From CRUD to domain-driven fluency](http://udidahan.com/2008/02/15/from-crud-to-domain-driven-fluency/)
 - [What are Aggregates in DDD](https://www.jamesmichaelhickey.com/domain-driven-design-aggregates/)
+- [How To Define Bounded Contexts](https://codeburst.io/ddd-strategic-patterns-how-to-define-bounded-contexts-2dc70927976e)
