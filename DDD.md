@@ -330,3 +330,4 @@ The problem domain and the solution domain need to share a common vocabulary for
 - [From CRUD to domain-driven fluency](http://udidahan.com/2008/02/15/from-crud-to-domain-driven-fluency/)
 - [What are Aggregates in DDD](https://www.jamesmichaelhickey.com/domain-driven-design-aggregates/)
 - [How To Define Bounded Contexts](https://codeburst.io/ddd-strategic-patterns-how-to-define-bounded-contexts-2dc70927976e)
+- [Bounded Contexts are NOT Microservices](https://vladikk.com/2018/01/21/bounded-contexts-vs-microservices/)
