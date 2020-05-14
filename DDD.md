@@ -52,6 +52,14 @@ Models are defined based on team structure, ambiguity in language, business proc
 Bounded contexts combine at run time to carry out full use cases, so teams need a big-picture understanding of how their bounded context(s) fit into the wider system.
 - Retain some communication between teams.
 
+#### Bounded Context vs Service Boundary
+
+- A Bounded Context defines the boundaries of the biggest services possible. 
+- A Bounded Context can be decomposed into multiple service boundaries.
+- A service boundaries are based on service responsibilities and behavior. 
+    - A Product in service A must have the same meaning as a Product in service B when both services are in the same BC (same sub-domain).
+- A service is defined by its logical boundaries, not a physical deployment unit.
+
 ## Building Blocks
 
 ### Domain primitives
