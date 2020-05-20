@@ -258,3 +258,4 @@ Only unmanaged ou-of-process mutable dependencies should be mocked (message bus,
 - Testing as a skill (Tweet): https://twitter.com/allenholub/status/1184702772425326593
 - [Unit Testing Dependencies](https://enterprisecraftsmanship.com/posts/unit-testing-dependencies/)
 - [When to Mock](https://enterprisecraftsmanship.com/posts/when-to-mock)
+- [Unit tests are tests of modularity](https://blogs.itemis.com/en/unit-tests-are-tests-of-modularity)
