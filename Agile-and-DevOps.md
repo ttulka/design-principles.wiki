@@ -208,4 +208,5 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - No Refinement in Scrum (Tweet): https://twitter.com/allenholub/status/1211374562820014080
 - On Jira (Tweet): https://twitter.com/allenholub/status/1220804107331624963
 - On Standups (Tweet): https://twitter.com/allenholub/status/1245492483938635777
+- [Security is part of Story (Tweet)](https://twitter.com/allenholub/status/1264681987010203650)
 - [Git Vizualized](https://dev.to/lydiahallie/cs-visualized-useful-git-commands-37p1)
