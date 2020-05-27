@@ -1,3 +1,4 @@
+- [Services](#services)
 - [Architecture of Microservices](#architecture-of-microservices)
   * [Layers](#layers)
     + [Hardware Layer](#hardware-layer)
@@ -9,6 +10,8 @@
   * [Sagas](#sagas)
 - [Deploying Microservices](#deploying-microservices)
 - [References](#references)
+
+## Services
 
 A **service** is the technical authority for a specific _business capability_ (what). 
 - Business processes (how), company organization (who) or technologies are not service boundaries.
