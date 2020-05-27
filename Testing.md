@@ -2,6 +2,28 @@
 
 *Tests should be coupled to the behavior of code and decoupled from the structure of code.* (Kent Beck)
 
+- [Properties of a valuable test](#properties-of-a-valuable-test)
+- [General TDD Cycle](#general-tdd-cycle)
+- [Agile Testing Principles](#agile-testing-principles)
+  - [Whole-Team Approach](#whole-team-approach)
+- [The Art of Software Testing](#the-art-of-software-testing)
+  - [Black-Box Testing](#black-box-testing)
+  - [White-Box Testing](#white-box-testing)
+- [Test Pyramid](#test-pyramid)
+  - [Unit Testing](#unit-testing)
+  - [Integration Testing](#integration-testing)
+  - [Component Testing](#component-testing)
+  - [Contract Testing](#contract-testing)
+  - [End-to-End Testing (GUI Tests)](#end-to-end-testing-gui-tests)
+  - [Acceptance Testing (given-when-then)](#acceptance-testing-given-when-then)
+- [Testing microservices](#testing-microservices)
+- [Test Doubles](#test-doubles)
+  - [State Testing](#state-testing)
+  - [Mock Testing](#mock-testing)
+- [JUnit 5](#junit-5)
+- [Test anti-patterns](#test-anti-patterns)
+- [References](#references)
+
 ## Properties of a valuable test 
 
 - **Isolated** — tests should return the same results regardless of the order in which they are run.
