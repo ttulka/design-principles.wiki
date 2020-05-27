@@ -3,6 +3,21 @@
 The essence of development is composition.
 The essence of software design is problem decomposition.
 
+- [Complexity](#complexity)
+- [Clean Code](#clean-code)
+  - [Tactical vs. strategic programming](#tactical-vs-strategic-programming)
+  - [Naming](#naming)
+  - [Functions](#functions)
+  - [Objects, Classes and Data Structures](#objects-classes-and-data-structures)
+  - [Error Handling](#error-handling)
+  - [Concurrency](#concurrency)
+  - [Comments](#comments)
+  - [When to use inheritance](#when-to-use-inheritance)
+- [Imperative vs. Declarative Style](#imperative-vs-declarative-style)
+- [References](#references)
+
+## Complexity 
+
 **Complexity** is more apparent to readers than writers. If you write a piece of code and it seems simple to you, but other people think it is complex, then it is complex.
 - System should be designed for ease of reading, not ease of writing.
 - *If I don't understand you, it's your fault* (Yegor Bugayenko)
