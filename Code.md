@@ -211,3 +211,4 @@ Imperative style technically can't be combined with declarative. Once you start 
 - [Where to use Inheritance](https://medium.com/12-developer-labors/when-to-use-inheritance-83b656c502ab)
 - [Simple vs. Complicated vs. Complex vs. Chaotic](https://medium.com/better-programming/simple-vs-complicated-vs-complex-vs-chaos-737b5964849d)
 - [Composition and decomposition (Tweet)](https://twitter.com/_ericelliott/status/1259561354203140096)
+- https://quickref.dev
