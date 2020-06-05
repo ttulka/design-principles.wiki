@@ -1,4 +1,26 @@
+- [DevOps](#devops)
+- [Lean Software Development](#lean-software-development)
+- [Learning Culture](#learning-culture)
+  - [Reserve 20 % for non-functional requirements and reducing technical debt](#reserve-20--for-non-functional-requirements-and-reducing-technical-debt)
+- [#noprojects](#noprojects)
+- [The Agile Manifesto](#the-agile-manifesto)
+  - [Modern agile methods](#modern-agile-methods)
+  - [Heart of Agile](#heart-of-agile)
+- [Scrum](#scrum)
+  - [Seven principles of continuous innovation you must follow to succeed in the 21st century](#seven-principles-of-continuous-innovation-you-must-follow-to-succeed-in-the-21st-century)
+- [Extreme Programming (XP)](#extreme-programming-xp)
+  - [Simplicity](#simplicity)
+  - [Reflection](#reflection)
+- [Testing](#testing)
+  - [Ideal Testing Pyramid](#ideal-testing-pyramid)
+- [Documentation](#documentation)
+- [References](#references)
+
+## DevOps
+
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
+
+**Agility** is the ability to respond to changing product demands.
 
 *DevOps*: a working culture where all *product owner*, development, QA, IT operations and infosec work together.
 DevOps model encourages the whole team to make decisions and overtake responsibility as whole (no levels as architects, seniors, juniors etc.).
@@ -112,17 +134,33 @@ Modern Agile tries to explain the agile principles to a non-technical members li
 
 Scrum can be and often is used in software development. However, Scrum itself has no software-focused elements. No software principles or practices. Scrum is defined that way. Scrum is trying to be a general way to develop products, not simply a software method.
 
+**Product** is "discovered" throughout the development process. At the beginning, there is a vision, but not the specific details of the final system. These emerge iteratively and incrementally.
+- Product increment should always deliver a Spring Goal. Correspondingly, there are no user stories on the Product Backlog! Each of these Product Backlog slices represents some aspect of a deliverable.
+
 Nothing in Scrum is designed for managing projects; rather, it is a product-development framework.
 
-Scrum is no control tool.
+- Scrum is a framework, not a methodology.
+- Scrum is no control tool.
+- Scrum is not faster.
+- Focus on what customers really need rather than building features nobody needs.
 
 Scrum doesn't tell people what to do, scrum teaches otherwise: explain what needs to be done, then stand back and let the people self-organize to do it.
+
+Teams and organizations often focus on the mechanics of Scrum and forget about their real purpose, which is usually to generate and increase value for their customers, stakeholders, and themselves.
+- If the *why* behind Scrum is not understood and lived, no real improvements will occur.
+- Team practices are not prescribed or fixed but are adopted and adapted a context changes. 
+- Scrum implies team-owned processes rather than tool-owned processes.
+
+Organizations should first define their challenges and where the current strategy to solve them isn't helpful or needs to be improved. They can then think about ways to overcome those limitations and explore how Scrum might help.
+
+Agile teams don't have long backlog, but instead looks three or four Sprints ahead. Anything else is guessing. If a product can look six months ahead with certainty, waterfall probably suits better than Scrum. 
 
 The problem isn’t that Scrum isn’t a software development framework, though it isn’t. The problem might be that you’re not using Agile Software Development values and principles, or agile software development techniques to build software inside Scrum.
 
 **User Story** is an abbreviated description of a feature, told from the point of view of a user.
 - Refactoring, architecture, code cleanup are never a story.
 - A story is always something that the business values.
+- A beginning of the story. The job of design is to solve the riddle and to deliver an implementation commensurate with the answer.
 
 **Story Points** are estimated _effort_, not estimated time.
 
@@ -130,7 +168,35 @@ The problem isn’t that Scrum isn’t a software development framework, though 
 
 **Definition of done**: acceptance tests pass.
 
+**Product Owner** takes business requirements and shapes a business solution that follows his vision and communicate it to the developers, who craft an implementation using tools and technologies of their choice.
+- PO doesn't maintain a requirements backlog, but rather a **Product Backlog**.
+- A single solution might support several user stories, but the opposite isn't true.
+- **Product Backlog Items (PBIs)** can be annotated with requirements, but only Product Owner responsibilities are to *own* the product, not only requirements.
+- Product Backlog is ordered by delivery - not priority. Mismanaged dependencies are the bane of complex development. By designing the delivery plan around delivery order, the team can easily plan to reduce dependency surprises up front.
+- PBIs may be tagged with user stories, but a proper PBI is not a story, it's a business solution.
+
+**Daily Scrum** is an event where developers re-plan their work daily.
+- It's no reporting meeting, anything that needs to be communicated with SM or PO should be done without having to have a meeting.
+- It is a way for the team to mark daily progress and to inspect and adapt their way to delivering value by achieving the Spring Goal.
+
 _Software project is a marathon, not a sprint, nor a sequence of sprints_ (Uncle Bob)
+
+### Tao of Scrum
+- *People*
+  - Product Owner decides the WHAT of the Way.
+  - Team decides the HOW and HOW MUCH of the Way.
+  - Scrum Master servers the Way and tells others when the Way has been lost.
+- *Events*
+  - Planing defines what users of the Way will find of value and by when.
+  - Sprints are the Way of the Team and do not vary in length.
+  - Daily Standup helps the Team adapt to the Way for today.
+  - Review helps the Users of the Way inspect what has been done (gather feedback).
+  - Retrospective help the Team decide the Way forward by inspecting the Way that is past.
+- *Things*
+  - Product Backlog is the Way in order.
+  - Sprint Backlog is the HOW of the Way for time.
+  - Spring Goal is the Way of the Sprint Backlog and the Team.
+  - Definition of Done must be agreed upon by all who follow the Way.
 
 ### Seven principles of continuous innovation you must follow to succeed in the 21st century
 
@@ -190,6 +256,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Evan Leybourn, Shane Hastie: #noprojects - A Culture of Continuous Value
 - Kent Beck: Extreme Programming Explained
 - Rober C. Martin: Clean Agile - Back to Basics
+- 97 Things Every Scrum Practitioner Should Know
 - https://www.scrumguides.org
 - https://agilemanifesto.org
 - http://modernagile.org
