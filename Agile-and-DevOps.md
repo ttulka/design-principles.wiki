@@ -7,6 +7,7 @@
   - [Modern agile methods](#modern-agile-methods)
   - [Heart of Agile](#heart-of-agile)
 - [Scrum](#scrum)
+  - [Tao of Scrum](#tao-of-scrum)
   - [Seven principles of continuous innovation you must follow to succeed in the 21st century](#seven-principles-of-continuous-innovation-you-must-follow-to-succeed-in-the-21st-century)
 - [Extreme Programming (XP)](#extreme-programming-xp)
   - [Simplicity](#simplicity)
