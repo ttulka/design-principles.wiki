@@ -46,6 +46,7 @@ Event sourcing is an implementation strategy for the persistence of state, e.g. 
 - Ben Stopford: Designing Event-Driven Systems
 - https://martinfowler.com/eaaDev/EventCollaboration.html
 - https://www.infoq.com/presentations/microservices-events-first-design
+- [Avoid command messages](http://bill-poole.blogspot.com/2008/04/avoid-command-messages.html)
 - Event Sourcing You are doing it wrong https://www.youtube.com/watch?v=GzrZworHpIk
 - Testing Your Message-Driven Application:  https://www.infoq.com/presentations/testing-events-integration-messages (https://github.com/spring-cloud-samples/messaging-application)
 - Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
