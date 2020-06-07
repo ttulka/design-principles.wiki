@@ -133,6 +133,7 @@ Avoid introducing pure infrastructure teams. Distributing responsibility for sha
 - Keep the middleware (as a message queue) dumb, and keep the smarts in the endpoints.
 - Shared database is a bad idea: allows external parties to view and bind to internal implementation details, and ties consumers to a specific technology choice - we lose both strong cohesion and loose coupling.
 - Event-based collaboration is highly decoupled.
+-  With SOA the unit of reuse should be the event, not the function.
 - Asynchronous programming style is more decoupled and scalable, but increases in complexity.
 - Try to avoid overusing the API Gateway (anti)pattern. Don't put too much logic in it.
 - Implementation of the pattern *backends for frontends* should stay in the services themselves.
