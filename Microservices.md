@@ -26,6 +26,10 @@ A **service** is the technical authority for a specific _business capability_ (w
 - A service interacts with other services using asynchronous communication patterns.
 - SOA models stable business abstractions. That's why it doesn't fit when business is not well known - like in startups or generic extensible "platforms".
 
+The nature of interactions between services should be such that no service should rely on the immediate availability of another service in order to handle a message. That is, we want to eliminate *temporal coupling* between services by limiting ourselves to *asynchronous communication* between services.
+
+The more *autonomous* our services are, the more *loosely coupled* they are. And loose coupling is what gives us business agility, which is the key business driver for SOA.
+
 **Business components** are alternatives to regular business services for specific use cases.
 - regular customers vs. strategic customers
 - regular shipping vs shipping of frozen goods / meat
@@ -171,6 +175,10 @@ Saga handles typically multiple types of messages (a message-handler only one).
 - [Fallacy of service reuse](http://bill-poole.blogspot.com/2008/04/soa-and-reuse.html)
 - Anatomy of service: [Part I](http://bill-poole.blogspot.com/2008/10/anatomy-of-service-part-i.html) [Part II](http://bill-poole.blogspot.com/2008/10/anatomy-of-service-part-ii.html)
 - [Domain Modeling in SOA](http://bill-poole.blogspot.com/2008/04/domain-modelling.html)
+- [Why should be services autonomous](http://bill-poole.blogspot.com/2008/03/services-are-autonomous-but-why.html)
+- [Service granularity](http://bill-poole.blogspot.com/2008/04/service-granularity.html)
+- [CRUD services are bad](http://bill-poole.blogspot.com/2008/02/crud-is-bad.html)
+- [Avoid command messages](http://bill-poole.blogspot.com/2008/04/avoid-command-messages.html)
 - [Microservice Architecture at Medium.com](https://medium.engineering/microservice-architecture-at-medium-9c33805eb74f)
 - [Micro Frontends in Action](https://www.manning.com/books/micro-frontends-in-action)
 - [Untangling microservices](https://vladikk.com/2020/04/09/untangling-microservices/)
