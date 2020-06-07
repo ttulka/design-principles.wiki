@@ -154,18 +154,19 @@ Saga handles typically multiple types of messages (a message-handler only one).
 
 ## References 
 - [Microservices by Martin Fowler](https://martinfowler.com/articles/microservices.html)
+- [Don't distribute your objects](https://www.drdobbs.com/errant-architectures/184414966)
 - Sam Newman: Building Microservices
 - Susan J. Fowler: Production‑Ready Microservices
 - Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
-- Complex Event Flows in Distributed Systems: https://www.infoq.com/presentations/event-flow-systems
+- [Complex Event Flows in Distributed Systems](https://www.infoq.com/presentations/event-flow-systems)
 - Service Mesh: https://servicemesh.io
-- Michael Nygard - Grinding the Monolith: https://youtu.be/xxW_c_8AHiE
-- Why microservices fail: https://medium.com/hackernoon/why-microservices-fail-6cdc006f9540
-- How to define service boundaries: https://medium.com/hackernoon/how-to-define-service-boundaries-251c4fc0f205 [link2](https://hackernoon.com/how-to-define-service-boundaries-251c4fc0f205)
-- Business-Capability mapping: https://docs.microsoft.com/en-us/previous-versions/bb402954(v=msdn.10)
-- The Known Unknowns of SOA: http://udidahan.com/2010/11/15/the-known-unknowns-of-soa/
-- Layered service models are bad: http://bill-poole.blogspot.com/2008/05/layered-service-models-are-bad.html
-- Fallacy of service reuse: http://bill-poole.blogspot.com/2008/04/soa-and-reuse.html
+- [Michael Nygard: Grinding the Monolith](https://youtu.be/xxW_c_8AHiE)
+- [Why microservices fail](https://medium.com/hackernoon/why-microservices-fail-6cdc006f9540)
+- [How to define service boundaries](https://medium.com/hackernoon/how-to-define-service-boundaries-251c4fc0f205) [link2](https://hackernoon.com/how-to-define-service-boundaries-251c4fc0f205)
+- [Business-Capability mapping](https://docs.microsoft.com/en-us/previous-versions/bb402954(v=msdn.10))
+- [The Known Unknowns of SOA](http://udidahan.com/2010/11/15/the-known-unknowns-of-soa/)
+- [Layered service models are bad](http://bill-poole.blogspot.com/2008/05/layered-service-models-are-bad.html)
+- [Fallacy of service reuse](http://bill-poole.blogspot.com/2008/04/soa-and-reuse.html)
 - Anatomy of service: [Part I](http://bill-poole.blogspot.com/2008/10/anatomy-of-service-part-i.html) [Part II](http://bill-poole.blogspot.com/2008/10/anatomy-of-service-part-ii.html)
 - [Microservice Architecture at Medium.com](https://medium.engineering/microservice-architecture-at-medium-9c33805eb74f)
 - [Micro Frontends in Action](https://www.manning.com/books/micro-frontends-in-action)
