@@ -19,16 +19,25 @@ A **service** is the technical authority for a specific _business capability_ (w
 - Any piece of data or rule must be owned by only one service.
 - The concerns of a single cohesive business capability should be supported by a single service. Not by many process-, task- and entity-services.
 - Entities (like Customer, Order, and Product) are almost always the wrong place to start for identifying services.
+
+Services are coarse grained units of logic.
 - A service that has only functionality is a function not a service (like calculation, validation).
 - A service that has only data is a database not a service (like CRUD entity).
 - A service is autonomous, its ability to function is not controlled or inhibited by other services.
   - self-governing, self-controlling, independent, self-contained, and free from external control and constraint.
+
+Services interact by way of exchanging explicitly defined messages via their endpoints. The messages and endpoints are described by service contracts.
 - A service interacts with other services using asynchronous communication patterns.
 - SOA models stable business abstractions. That's why it doesn't fit when business is not well known - like in startups or generic extensible "platforms".
 
 The nature of interactions between services should be such that no service should rely on the immediate availability of another service in order to handle a message. That is, we want to eliminate *temporal coupling* between services by limiting ourselves to *asynchronous communication* between services.
 
 The more *autonomous* our services are, the more *loosely coupled* they are. And loose coupling is what gives us business agility, which is the key business driver for SOA.
+
+**Application** is a piece of software leveraged by a user (via a user interface) to perform a task of value to the user.
+- A service never directly aligns with an application.
+- A service may contain zero or more applications - zero if the service is fully automated.
+- An application may span many services (in the case of a composite application).
 
 **Business components** are alternatives to regular business services for specific use cases.
 - regular customers vs. strategic customers
