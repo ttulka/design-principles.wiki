@@ -107,6 +107,21 @@ There's a rule of thumb to determine whether a class leaks its implementation de
 ## Abstraction 
 *All problems in computer science can be solved by another level of indirection, except for the problem of too many layers of indirection.* (David Wheeler)
 
+Stable purpose -> good abstraction -> cohesive implementations.
+- Purpose must be separated from requirements.
+- The more potentially-useful implementations an interface might have, the better is the interface.
+- Interface reflects the purpose. 
+  - Purpose is stable. 
+  - Purpose has no details.
+  - Purpose is client-oriented.
+  - Stable purpose is a base for a good abstraction.
+  - Abstraction is stable and reusable.
+- Implementations fulfill the requirements.
+    - Requirements change and grow.
+    - Focused, cohesive.
+
+Coupling at the endpoints (Application main, REST controllers) is fine, because nothing usually depends on them. 
+
 An excessive number of layers of indirection negatively affects the ability to reason about the code. Having as few layers of indirection as possible is necessary. In most backend systems only three are enough: 
 1. Domain model
 2. Application service layer (controllers)
