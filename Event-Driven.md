@@ -17,6 +17,8 @@ travel in only one direction and expect no response (sometimes called “fire an
 ### Commands
 Commands are actions—requests for some operation to be performed by another service, something that will change the state of the system. Commands execute synchronously and typically indicate completion, although they may also include a result.
 
+Sending commands from a service to another service violates autonomy of a service business capability.
+
 ### Queries
 Queries are a request to look something up. Unlike events or commands, queries are **free of side effects**; they leave the state of the system unchanged.
 
