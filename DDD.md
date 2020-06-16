@@ -298,6 +298,7 @@ You can use events to record **changes to a model** or as a form of **communicat
 
 Before implementing eventual consistency, you should have a business agreement.
 
+
 ### Return Domain Events
 - Decouple the publishing and handling of events, so that side effects are isolated.
 - Implemented by storing a collection of events on the aggregate root and publishing them once the aggregate root has completed its task.
