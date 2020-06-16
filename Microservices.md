@@ -73,6 +73,8 @@ In the context of SOA, each service will have its own **Domain Model**. We striv
 
 The problem with modeling an entity a whole in a single place is that different services understand it differently and typically need only a part of it. Therefore, it's better to model only fragments of what and where is needed.
 
+By modeling entities in code, try to ignore their physical representation. Customer objects, for example, doesn't have to contain all fields from a real customer. 
+
 ## Architecture of Microservices
 
 - Think of microservices as a specific approach for SOA.
@@ -133,7 +135,7 @@ Avoid introducing pure infrastructure teams. Distributing responsibility for sha
 - Keep the middleware (as a message queue) dumb, and keep the smarts in the endpoints.
 - Shared database is a bad idea: allows external parties to view and bind to internal implementation details, and ties consumers to a specific technology choice - we lose both strong cohesion and loose coupling.
 - Event-based collaboration is highly decoupled.
--  With SOA the unit of reuse should be the event, not the function.
+- With SOA the unit of reuse should be the event, not the function.
 - Asynchronous programming style is more decoupled and scalable, but increases in complexity.
 - Try to avoid overusing the API Gateway (anti)pattern. Don't put too much logic in it.
 - Implementation of the pattern *backends for frontends* should stay in the services themselves.
@@ -149,6 +151,8 @@ Saga has its own state, data.
 Saga handles typically multiple types of messages (a message-handler only one).
 - Send messages to communicate with services.
 - Should be unit-tested (in opposite to message-handlers).
+
+Saga belongs always to only one business capability.
 
 ## Deploying Microservices
 - A microservice can be **deployed independently** of the rest of the system.
