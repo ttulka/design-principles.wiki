@@ -282,7 +282,6 @@ Support logging is a business requirement and should be reflected explicitly in 
 - Treat support logging as any other functionality that works with an out-of-process dependency.
 - Use domain events to track changes in the domain model; convert those domain events into calls to `DomainLogger` in controllers.
 
-
 ### Domain Events
 Domain events signify something that **has happened** in the problem domain that the business cares about.
 
@@ -298,6 +297,7 @@ You can use events to record **changes to a model** or as a form of **communicat
 
 Before implementing eventual consistency, you should have a business agreement.
 
+Sending **commands** from a service to another service violates autonomy of a service business capability.
 
 ### Return Domain Events
 - Decouple the publishing and handling of events, so that side effects are isolated.
