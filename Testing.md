@@ -139,6 +139,8 @@ A test should tell a story about the problem your code helps to solve, and this 
 - Private methods should generally be considered an implementation detail. That's why you shouldn't even have the urge to test them.
 - Unit tests are less useful in a setting without business complexity - they quickly descend into trivial tests. At the same, integration tests retain their value - it's still important to verify how code works in integration with other subsystems.
 - Don't test trivial code.
+- Test only concrete classes; don’t test abstract classes directly. 
+  - Abstract classes are implementation details.
 
 There are three types of unit testing:
 1. Output-based
