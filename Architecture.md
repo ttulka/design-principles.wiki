@@ -2,6 +2,7 @@
 - [Architectural Drivers](#architectural-drivers)
 - [API Design](#api-design)
 - [Abstraction](#abstraction)
+- [Dependency Injection](#dependency-injection)
 - [Common Architectural Approaches](#common-architectural-approaches)
   * [Package by layer](#package-by-layer)
   * [Package by feature](#package-by-feature)
@@ -70,6 +71,7 @@ Architecture consists of
 - The devil is the implementation details, and it's really easy to fall at the last hurdle if you don't give that some thought, too.
 - When faced two or more options which are delivering roughly the same value, choose the one that makes future changes easier.
 - Think about up-front design as being about creating a _starting point_ and _setting a direction_ for the team, rather than creating a plan that needs to be followed.
+- The more experience you have in the application domain and with software development, in general, the more likely your are to make good predictions about future changes. That's why it's typically difficult to get the design right immediately when starting a project.
 - Software achitecture is about putting some boundaries in place, inside which you can build software using whatever xDD and agile practices you like.
 
 **Component** is a reasonably large-scale code structure within an application, with a well-defined API, that could potentially be swapped out for another implementation.
@@ -136,6 +138,22 @@ With an interface you can remove a circular dependency at compile time, but at r
 Introducing an interface doesn't solve cyclically coupled classes, it only camouflages the problem. The compilation static dependencies are now move to the runtime.
 
 Solving cycles is only possible on the basis of criteria that grow out of the system's architecture and its domain. If a system has cycles, it is because the task of the classes involved are not clearly defined.
+
+**Abstract classes vs. interfaces** - Abstract classes can easily be abused as *base classes*. Base classes can easily turn into ever-changing, ever-growing God Objects.
+
+## Dependency Injection
+**Dependency Injection** (DI) is a set of software design principles and patterns that enables you to develop loosely coupled code.
+- Collaborating classes should rely on infrastructure to provide necessary services.
+
+**Inversion of Control** (IoC) originally meant any sort of programming style where an overall framework or runtime controlled the program flow.
+- IoC is a much broader term that includes, but isn't limited to, DI.
+
+**Dependency Inversion Principle** prescribes *what* we would like to accomplish, and DI states *how* we would like to accomplish it.
+- The principle doesn't describe how a consumer should get ahold of its dependencies.
+
+Constructor shouldn't do anything else but injecting dependencies. Keep the constructor free of any other logic to prevent it from any work on dependencies. The Single Responsibility Principle implies that members should do only one thing - constructor injects dependencies and is free of other concerns. 
+
+Only the Application should rely on configuration files. Other parts, such as factories, shouldn't request values from a configuration files but, instead, shoud be configurable by their callers.
 
 ## Common Architectural Approaches
 All the following approaches are syntactically identical - Java packages become irrelevant if all of the types are marked as public. So it's important not to use the `public` keyword as default and make public only those classes which are a part of the API - the devil is the implementation details.
@@ -244,6 +262,8 @@ The code structure should reflect the architectural intent.
 
 - **Common Reuse Principe (CRP)**: Don't force users of a component to depend on things they don't need.
 
+Any time a consumer depends on an abstraction where some of its members are unused, the ISP is violated.
+
 ### Dependency Inversion Principle (DIP)
 - Code (component) should depend only on interfaces or abstract classes.
 - The most flexible systems are those in which source code dependencies refer only to abstractions, not to concretions.
@@ -321,6 +341,7 @@ The separation between business logic and side effects is done by segregating tw
 ## References 
 - Robert C. Martin: Clean Architecture
 - Robert C. Martin: Clean Code
+- Mark Seemann: Dependency Injection in .NET
 - http://alistair.cockburn.us/Hexagonal+architecture
 - Sam Newman: Building Microservices
 - http://www.laputan.org/mud
