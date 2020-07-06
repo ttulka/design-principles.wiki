@@ -198,3 +198,4 @@ Saga belongs always to only one business capability.
 - [Untangling microservices](https://vladikk.com/2020/04/09/untangling-microservices/)
 - [What are Aggregates in DDD](https://www.jamesmichaelhickey.com/domain-driven-design-aggregates/)
 - [Bounded Contexts are NOT Microservices](https://vladikk.com/2018/01/21/bounded-contexts-vs-microservices/)
+- [Finding your service boundaries](https://youtu.be/655zq4Sdu2w)
