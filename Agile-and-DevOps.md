@@ -23,6 +23,8 @@
 
 **Agility** is the ability to respond to changing product demands.
 
+*Holub's test for Agility*: Once you discover the need for a change, even a significant one, can you get it into your user’s hands in a couple days or less?
+
 *DevOps*: a working culture where all *product owner*, development, QA, IT operations and infosec work together.
 DevOps model encourages the whole team to make decisions and overtake responsibility as whole (no levels as architects, seniors, juniors etc.).
 
