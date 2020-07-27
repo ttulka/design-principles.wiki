@@ -31,7 +31,7 @@ DevOps model encourages the whole team to make decisions and overtake responsibi
 *How people act and react is decisive, not the form of the organization.* (Mike Rother in Toyota Kata)
 
 **Lead time**: starts when the request is made and ends when it is fulfilled.
-**Process tome**: starts only when we begin to work on the request.
+**Process time**: starts only when we begin to work on the request.
 
 - In the absence of improvements, processes don't stay the same - due to chaos and entropy, processes actually degrade over time.
 
