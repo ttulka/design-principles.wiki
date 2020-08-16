@@ -59,6 +59,8 @@ The more stress you feel, the less testing you will do. The less testing you do,
 
 Refactoring (without automated tools) is likely to result in errors, errors that you won’t catch because you don’t have the tests -- write tests for the whole thing and refactor the whole thing.
 
+- Testing is the first form of reuse.
+
 ## General TDD Cycle
 1. **Write a test**. Think about how you would like the operation in your mind to appear in your code. You are writing a story. Invent the interface you wish you had. Include all the elements in the story that you imagine will be necessary to
 calculate the right answers.
