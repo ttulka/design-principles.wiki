@@ -67,12 +67,14 @@ There are known knowns; there are things we know we know. We also know there are
 - Code, without tests, is not clean.
 - Don't use the same code (a method) if it doesn't belong to the same use case (it's better to violate DRY here).
 - Ideally, when you have finished with each change, the system will have the structure it would have had if you had designed it from the start with that change in mind.
+- **Duplication** of logic suggests that there are concepts hidden in the code that are not yet visible because they haven't been isolated and named. 
+- **Abstraction** tells you where your code *relies* upon an idea.
 
 ### Tactical vs. strategic programming
 **Tactical programming** focuses on getting something working, such a new feature or a bug fix. At first glance this seems totally reasonable, but it's short-sighted.
 - Each tactical programming task contributes a few of small incremental complexities.
 
-*Tactical tornado* is a profilic programmer who pumps out code far faster than others but works in a totally tactical fasion. Often treated as a hero by management, however, leaves behind a wake of desctruction.
+*Tactical tornado* is a profilic programmer who pumps out code far faster than others but works in a totally tactical fasion. Often treated as a hero by management, however, leaves behind a wake of destruction.
 
 The problem with test-driven development is that it focuses attention on getting specific feature working, rather than finding the best design. This is tactical programming pure and simple, with all of its disadvantages.
 
@@ -85,6 +87,7 @@ The problem with test-driven development is that it focuses attention on getting
 
 ### Naming
 - The name of a variable, function, or class, should tell you why it exists, what it does, and how it is used.
+- Name methods not after what they do, but after what they mean, what they represent in the context of your domain.
 - Say what you mean. Mean what you say.
 - Single-letter names can ONLY be used as local variables inside short methods. The length of a name should correspond to the size of its scope.
 - It is a bad idea to prefix every class.
@@ -95,6 +98,7 @@ The problem with test-driven development is that it focuses attention on getting
 - Instead of hiding the complexity issue, we need to make it more visible - we simply need to prohibit long variable names.
 - Code must be descriptive enough by itself. Each scope of visibility (method, class, script) must only have as many variables as it can have without making the names longer than single or plural nouns. When it becomes necessary to make names longer, the scope has to be broken down into smaller ones.
 - So, don't use any compound names anywhere in the code. If you can't explain your code using just single and plural nouns, refactor the code.
+- Names should neither be too general nor too specific. For example, `thing` is too broad, and `itOrOne` too narrow.
 
 If it's hard to find a simple name for a variable or method that creates a clear image of the underlaying object, that's a hint that the underlaying object may not have a clean design.
 
@@ -113,6 +117,7 @@ If it's hard to find a simple name for a variable or method that creates a clear
 - Three arguments (triadic) should be avoided where possible. More than three (polyadic) requires very special justification—and then shouldn’t be used anyway.
 - Flag arguments are ugly (it does one thing if the flag is true and another if the flag is false).
 - When a function seems to need more than two or three arguments, it is likely that some of those arguments ought to be wrapped into a class of their own.
+- Having multiple methods that take the same argument is a code smell, however, it's important to recognize that here "same" means same concept not identical name.
 - A method should take as a parameter exactly the same format (datatype) as it uses.
 - **Command Query Separation** - functions should either do something or answer something, but not both.
 - Returning error codes from command functions is a subtle violation of command query separation - it is better to extract the bodies of the `try` and `catch` blocks out into functions of their own. Functions should do one thing. Error handing is one thing.
@@ -200,6 +205,7 @@ Imperative style technically can't be combined with declarative. Once you start 
 - Jez Humble: Continuous Delivery
 - Yegor Bugayenko: Elegant Objects
 - John Ousterhout: A Philosophy of Software Design
+- Sandi Metz: 99 Bottles of OOP
 - [Decomposition of responsibility](https://www.yegor256.com/2016/08/30/decomposition-of-responsibility.html)
 - [Design Patterns and Anti-Patterns](https://www.yegor256.com/2016/02/03/design-patterns-and-anti-patterns.html)
 - [Dependency Injection is Loose Coupling](https://blog.ploeh.dk/2010/04/07/DependencyInjectionisLooseCoupling/)
