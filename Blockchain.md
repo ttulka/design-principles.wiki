@@ -247,3 +247,4 @@ Colored coins refers to a set of similar technologies that use bitcoin transacti
 - David Gerard: Attack of the 50 Foot Blockchain
 - https://blog.po.et/in-the-crypto-ecosystem-its-still-1968-but-we-re-moving-fast-8995770a2863
 - Stefan Tilkov - Achieving Consensus in Blockchain-based Systems https://www.youtube.com/watch?v=lgHh4de_6ZI
+- [Blockchain, the amazing solution for almost nothing](https://thecorrespondent.com/655/blockchain-the-amazing-solution-for-almost-nothing/84495599980-95473476)
