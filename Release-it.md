@@ -191,5 +191,6 @@ Any software, no matter how big, small, complex, or simple it is, inevitably con
 - Michael T. Nyguard - Release it! (2nd edition)
 - Yegor Bugayenko: Elegant Objects
 - https://www.reactivemanifesto.org
-- CAP Theorem: https://www.youtube.com/watch?v=MRtOtQXiUUU
-- Sharding Effects: https://www.youtube.com/watch?v=tekgG9CMRj0
+- [CAP Theorem](https://www.youtube.com/watch?v=MRtOtQXiUUU)
+- [Sharding Effects](https://www.youtube.com/watch?v=tekgG9CMRj0)
+- [High Scalability Blog](http://highscalability.com/)
