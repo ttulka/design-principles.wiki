@@ -87,7 +87,8 @@ The problem with test-driven development is that it focuses attention on getting
 
 ### Naming
 - The name of a variable, function, or class, should tell you why it exists, what it does, and how it is used.
-- Name methods not after what they do, but after what they mean, what they represent in the context of your domain.
+- Name interfaces and methods not after what they do, but after what they mean, what they represent in the context of your domain.
+- Classes can be named by a concrete implementation.
 - Say what you mean. Mean what you say.
 - Single-letter names can ONLY be used as local variables inside short methods. The length of a name should correspond to the size of its scope.
 - It is a bad idea to prefix every class.
