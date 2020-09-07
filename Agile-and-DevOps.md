@@ -254,11 +254,12 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Ensuring that each library has significant amounts of automated tests included means the library becomes *self-documenting* and shows other engineers how to use it.
 
 ## References
+- Winston W. Royce: Managing the Development of Large Software Systems
 - Gene Kim, John Willis, Patrick Debois, Jez Humble: The DevOPS Handbook
 - Michael T. Nyguard - Release it! (2nd edition)
 - Evan Leybourn, Shane Hastie: #noprojects - A Culture of Continuous Value
 - Kent Beck: Extreme Programming Explained
-- Rober C. Martin: Clean Agile - Back to Basics
+- Robert C. Martin: Clean Agile - Back to Basics
 - 97 Things Every Scrum Practitioner Should Know
 - https://www.scrumguides.org
 - https://agilemanifesto.org
