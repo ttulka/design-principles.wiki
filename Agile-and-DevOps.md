@@ -281,3 +281,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - On Standups (Tweet): https://twitter.com/allenholub/status/1245492483938635777
 - [Security is part of Story (Tweet)](https://twitter.com/allenholub/status/1264681987010203650)
 - [Git Vizualized](https://dev.to/lydiahallie/cs-visualized-useful-git-commands-37p1)
+- [How to Do Code Reviews Like a Human](https://mtlynch.io/human-code-reviews-1/)
