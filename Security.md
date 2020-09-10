@@ -45,3 +45,4 @@ Components use direct (**back channel**) and indirect (**front channel**) HTTP t
 - [10 ways to secure Spring boot](https://developer.okta.com/blog/2018/07/30/10-ways-to-secure-spring-boot)
 - [Cryptography in Java](https://www.youtube.com/watch?v=SEKsvHYZz8s)
 - [OAuth 2.0 Patterns with Spring Cloud](https://developer.okta.com/blog/2020/08/14/spring-gateway-patterns)
+- [JWTs Suck as Session Tokens](https://developer.okta.com/blog/2017/08/17/why-jwts-suck-as-session-tokens)
