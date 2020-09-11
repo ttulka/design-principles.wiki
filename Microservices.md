@@ -200,3 +200,4 @@ Saga belongs always to only one business capability.
 - [Bounded Contexts are NOT Microservices](https://vladikk.com/2018/01/21/bounded-contexts-vs-microservices/)
 - [Finding your service boundaries](https://youtu.be/655zq4Sdu2w)
 - [All our aggregates are wrong](https://youtu.be/MotE7e30jGM)
+- [When to use Microservices](https://www.youtube.com/watch?v=GBTdnfD6s5Q)
