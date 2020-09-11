@@ -12,6 +12,7 @@ The essence of software design is problem decomposition.
   - [Error Handling](#error-handling)
   - [Concurrency](#concurrency)
   - [Comments](#comments)
+  - [Documentation](#documentation)
   - [When to use inheritance](#when-to-use-inheritance)
 - [Imperative vs. Declarative Style](#imperative-vs-declarative-style)
 - [References](#references)
@@ -190,8 +191,21 @@ With exceptions, as with many other areas in software design, you must determine
 - Don’t comment bad code - rewrite it.
 - It is just plain silly to have a rule that says that every function must have a javadoc, or every variable must have a comment.
 
-### When to use inheritance
+### Documentation
+- Write for your audience (beginners, intermediate and expers) in sections: 
+  - start with a simple overview, 
+  - then get into details, 
+  - and low-level specifics.
+- Write to help.
+- Be minimalistic.
+- Use no more words than necessary.
+- Use present tense.
+- Prefer shorter words.
+- Be direct, use "you".
+- Use Use-Cases.
+- Review your documentation.
 
+### When to use inheritance
 When a child object is a parent object (#1). Parent object methods are either properly overridden or left alone (#2). There is more than one child object that extends parent object and parent object interface is used (#3). The problem is that all these conditions are not met all that often. And that is the reason that you should **favor composition over inheritance**. 
 
 ## Imperative vs. Declarative Style
