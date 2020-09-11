@@ -37,6 +37,13 @@ Components use direct (**back channel**) and indirect (**front channel**) HTTP t
 
 **OAuth Authorization Grant** - method for getting a token (the entire OAuth process) - the flow of the OAuth protocol.
 
+### OpenID Connect
+OAuth is designed only for authorization. OpenID Connect is a thin layer on the top of OAuth that add login session and profile information about who the user is (identity). 
+
+With OpenID Connect the client receives both the access token and additionally an ID token (JWT). 
+- Information in JWT are called claims. 
+- The client can request additional identity information from the authorization server, such as user's e-mail address.
+
 ## References
 - Justin Richer, Antonio Sanso: OAuth 2 in Action
 - [Security Cheatsheets](https://cheatsheetseries.owasp.org)
