@@ -44,6 +44,11 @@ With OpenID Connect the client receives both the access token and additionally a
 - Information in JWT are called claims. 
 - The client can request additional identity information from the authorization server, such as user's e-mail address.
 
+Do **not** use ID tokens to gain access to an API. Each token contains information for the intended audience (which is usually the recipient). According to the OpenID Connect specification, the audience of the ID token (indicated by the aud claim) must be the client ID of the application making the authentication request. If this is not the case, you should not trust the token.
+
+**Access tokens** (which aren't always JWTs) are used to inform an API that the *bearer* of the token has been authorized to access the API and perform a predetermined set of actions (specified by the scopes granted).
+- Access tokens must **never** be used for authentication. 
+
 ## References
 - Justin Richer, Antonio Sanso: OAuth 2 in Action
 - [Security Cheatsheets](https://cheatsheetseries.owasp.org)
