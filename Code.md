@@ -87,6 +87,8 @@ There are known knowns; there are things we know we know. We also know there are
   - Responsibility,
   - Geography, etc.
 
+High Cohesion by business responsibility often leads to loose coupling.
+
 ## Clean Code
 - To write clean code, you must first write dirty code and then clean it (*LeBlanc’s law*: later equals never).
 - Most managers want the truth, even when they don’t act like it. Most managers want good code, even when they are obsessing about the schedule. So too it is unprofessional for programmers to bend to the will of managers who don’t understand the risks of making messes.
