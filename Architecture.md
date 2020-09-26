@@ -73,6 +73,7 @@ Software Architecture consists from **structure** (building blocks), **relations
 - Design APIs so, that they can stay untouched forever.
 - Prefer to introduce a new endpoint over changing (and breaking) an existing one.
 - Be conservative in what you do, be liberal in what you accept from others. (Postel's Law)
+  - Makes the system more robust, but less precise and more complex (breaks separation of concerns). 
 - Use consumer-driven contracts.
 - For legacy systems without unit tests first write acceptance tests and then start refactoring with unit tests.
 - *Strangler pattern:* capture and intercept calls to the old system and decide to route either to the legacy or new code.
@@ -203,7 +204,8 @@ Organize code based upon what the code does from a **functional perspective**. V
 ### Ports and adapters 
 Variations are _Hexagonal_, _Clean_ or _Onion_ architectures.
 
-Keep **domain** related code separate from **technical details**.
+Keep **domain** (business) related code separate from **technical details**.
+- Because business and technical requirements have different life-cycles.
 
 ![Ports and adapters](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters.png)
 
