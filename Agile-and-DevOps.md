@@ -1,7 +1,8 @@
 - [DevOps](#devops)
 - [Lean Software Development](#lean-software-development)
-- [Learning Culture](#learning-culture)
-  - [Reserve 20 % for non-functional requirements and reducing technical debt](#reserve-20--for-non-functional-requirements-and-reducing-technical-debt)
+- [Social Aspects](#social-aspects)
+  - [Learning Culture](#learning-culture)
+  - [Code Review Best Practices](#code-review-best-practices)
 - [#noprojects](#noprojects)
 - [The Agile Manifesto](#the-agile-manifesto)
   - [Modern agile methods](#modern-agile-methods)
@@ -50,7 +51,15 @@ Heroic efforts are a sign of dysfunction. If you need them, something's seriousl
 1. Build integrity in (refactoring).
 1. See the whole (think big, act small, fail fast, learn rapidly).
 
-## Learning Culture
+## Social Aspects
+- Humility
+  - Be open to self-improvement.
+- Respect
+  - Care genuinely about others you work with.
+- Trust
+  - Believe other to be competent to do the right thing.
+
+### Learning Culture
 *By removing blame, you remove fear; by removing fear, you enable honesty; and honesty enables prevention.* (Bethany Marci)
 - When engineers make mistakes and feel safe when giving details about it, they are not only willing to be held accountable, they are also enthusiastic in helping the rest of the company avoid the same error in the future.
 - DevOps must allow this sort of innovation and the resulting risks of people making mistakes.
@@ -67,13 +76,27 @@ Heroic efforts are a sign of dysfunction. If you need them, something's seriousl
 1. What is your expected outcome?
 1. When can we check?
 
-### Reserve 20 % for non-functional requirements and reducing technical debt
+#### Reserve 20 % for non-functional requirements and reducing technical debt
 *When organizations do not pay their "20% tax", technical debt will increase to the point where an organization inevitably spends all of its cycles paying down the technical debt.*  (Marty Cagan)
 
 *Paired programmers are 15% slower then two independent individual programmers, while "error-free" code increased from 70% to 85%. Since testing an debugging are often many times more costly than initial programming, this is an impressive result.* (Laurie Williams)
 
 #### Game Day
 Helps teams to simulate and rehearse accidents to give them the ability to practice. First, schedule a catastrophic event, such as the simulated destruction of an entire data center. Then give teams time to prepare, to eliminate all the single points of failure and to create the necessary monitoring procedures, failover procedures etc.
+
+### Code Review Best Practices
+After checking a piece of code into the codebase, it is no longer yours in any case.
+
+- Be polite and professional
+  - It's better to ask questions on why something was done the way it was before assuming that approach is wrong.
+- Write small changes
+  - Generally about 200 lines of code.
+- Write good change descriptions
+  - What is being changed and *why*.
+- Keep reviewers to a minimum
+  - Mostly precisely one reviewer.
+- Automate where possible
+  - Use automatic static analysis of a given code change.
 
 ## #noprojects
 
@@ -261,6 +284,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Kent Beck: Extreme Programming Explained
 - Robert C. Martin: Clean Agile - Back to Basics
 - 97 Things Every Scrum Practitioner Should Know
+- Software Engineering at Google
 - https://www.scrumguides.org
 - https://agilemanifesto.org
 - http://modernagile.org
