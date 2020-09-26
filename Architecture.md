@@ -361,7 +361,8 @@ The separation between business logic and side effects is done by segregating tw
 - design structures and relations
 - define cross-cutting concepts,
 - communicate architecture,
-- check and help with implementation.
+- evaluate architecture,
+- check integrity and help with implementation.
 
 In detail:
 - Write architecture documentation,
