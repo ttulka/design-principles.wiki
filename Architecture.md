@@ -28,8 +28,9 @@
 *The only way to go fast, is to go well.* (Robert Martin)
 
 Architecture consists of
-- **Structure** - styles used
-- **Characteristics** -ilities the system must support:
+- **Structure** - components, relations, styles used
+- **Functional requirements** 
+- **Quality requirements** (characteristics) -ilities the system must support:
   - Availability 
   - Reliability 
   - Testability 
@@ -55,17 +56,19 @@ Architecture consists of
   - Functional suitability, completeness, correctness and appropriateness
 - **Decisions** - rules for how the system should be constructed. 
 - **Design principles** - guidelines for constructing the system rather than rules.
+- **Constraints** 
+  - Physical requirements, system distribution, technologies used, environment.
+  - Process, support, regulatory constraints.
+  - Timelines, budget, human resources.
 
 ## Software Architecture 
 
 Software Architecture consists from **structure** (building blocks), **relations** (organizations) and **concepts** (decisions, principles).
 
-Architecture evolves with the time: *how it is* (documentation) --> *how it should be* (plan).
-- Architecture (design and implementation) is an iterative process.
-
-Every decision is always made in a context.
-- Different problems have different solutions.
-
+- Architecture evolves with the time: *how it is* (documentation) --> *how it should be* (plan).
+  - Architecture (design and implementation) is an iterative process.
+- Every decision is always made in a context.
+  - Different problems have different solutions.
 - You can only achieve a long-lasting architecture if you constantly keep an eye on technical debt.
 - Design APIs so, that they can stay untouched forever.
 - Prefer to introduce a new endpoint over changing (and breaking) an existing one.
@@ -352,6 +355,11 @@ The separation between business logic and side effects is done by segregating tw
 *OOP makes code understandable by encapsulating moving parts, FP makes code understandable by minimizing moving parts.* (Michael Feathers)
 
 ## Role of the Software Architect
+- Understand and analyse requirements and constraints.
+- Design structures and relations.
+- Define cross-cutting concepts.
+- Architecture documentation.
+- Check and help with implementation.
 
 An architect speaks the language of the partner (different language for developers or project managers).
 
@@ -373,7 +381,7 @@ Managers
 - manages risks,
 - consult risks with architects.
 
-### Architects in the Team
+### Team and Architects
 1. Hierarchical model
   - Architect makes decision outside of the team.
   - Applicable on outsourcing.
@@ -385,6 +393,21 @@ Managers
 4. Implicit architect
   - Emergent, democratic.
   - Could be ineffective and chaotic.
+
+### Stakeholders and Architects
+It's necessary for an architect to meet all stakeholders to understand all requirements on the system and documentation.
+- Management, PMO, Business, QA, Testers, Operations, Auditor, Hotline, etc.
+
+### Project vs Product Goals
+
+| Project               | Product       |
+| --------------------- | ------------- |
+| Short-time            | Long-time     |
+| 2 weeks to two months | 5 to 15 years |
+| Project managers      | Architects    |
+| Project goals         | Quality goals |
+
+There should be at least a small intersection between project and product goals. Both must be negotiated and agreed.
 
 ## References 
 - Robert C. Martin: Clean Architecture
