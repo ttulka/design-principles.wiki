@@ -39,6 +39,8 @@
 - **Deterministic** — if nothing changes, the test result shouldn’t change.
 - **Predictive** — if the tests all pass, then the code under test should be suitable for production.
 
+If you have a robust testing practice, you needn't fear change - you can embrace it as an essential quality of developing software.
+
 - Test only APIs never couple the test with the implementation.
 - API defines the unit for a unit test.
 - Testing is a cross-functional activity that involves the whole team, and should be done continuously from the beginning of the project.
@@ -57,9 +59,12 @@ TDD rules imply an order to the tasks of programming:
 
 The more stress you feel, the less testing you will do. The less testing you do, the more errors you will make. The more errors you make, the more stress you feel. Rinse and repeat.
 
+- Testing is the first form of reuse.
+
 Refactoring (without automated tools) is likely to result in errors, errors that you won’t catch because you don’t have the tests -- write tests for the whole thing and refactor the whole thing.
 
-- Testing is the first form of reuse.
+- A test's name should summarize the behavior it is testing.
+- A good name describes both the actions that are being taken on a system and the expected outcome.
 
 ## General TDD Cycle
 1. **Write a test**. Think about how you would like the operation in your mind to appear in your code. You are writing a story. Invent the interface you wish you had. Include all the elements in the story that you imagine will be necessary to
@@ -212,6 +217,9 @@ Only mock types that you own. Write your own adapters on top of third-party libr
 **Mocks** help to emulate and examine **outcoming** interactions. These interactions are calls the system under test makes to its dependencies to change their state.
 
 **Stubs** help to emulate **incoming** interactions. These interactions are calls the system under test makes to its dependencies to get input data.
+
+A test that utilizes test doubles isolates the system under test from its dependencies so that the test does not execute code in the dependencies of the system under test.
+- Prefer realism over isolation.
 
 ### State Testing
 Classic style of running the code with fake objects and test the expected results.
