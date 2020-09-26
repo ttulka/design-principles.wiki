@@ -106,6 +106,10 @@ All Architectural Drivers are connected to each other and often focus on one cau
 
 There's a rule of thumb to determine whether a class leaks its implementation details: If the number of operation the client has to invoke to achieve a single goal is greater than one. *Ideally, any individual goal should be achieved with a single operation.*
 
+Removing things is often more difficult than building them to begin with because existing users are often using the system beyond its original design.
+
+Evolving a system in place is usually cheaper than replacing it with a new one.
+
 ## Abstraction 
 *All problems in computer science can be solved by another level of indirection, except for the problem of too many layers of indirection.* (David Wheeler)
 
@@ -348,7 +352,8 @@ The separation between business logic and side effects is done by segregating tw
 - Michael T. Nyguard - Release it! (2nd edition)
 - Joshua Bloch: How to Design a Good API and Why it Matters
 - Carola Lilienthal: Sustainable Software Architecture
-- https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html
+- Software Engineering at Google
+- [Rest API best practices reloaded](https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html)
 - [Simon Brown - Modular Monoliths](https://m.youtube.com/watch?v=5OjqD-ow8GE)
 - [Modular Monolith](https://www.kamilgrzybek.com/design/modular-monolith-primer/)
 - [Modulithic applications with Spring](https://www.youtube.com/watch?v=0Sw4EthrT9E) https://github.com/odrotbohm/moduliths
