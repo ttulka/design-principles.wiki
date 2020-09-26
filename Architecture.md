@@ -22,6 +22,7 @@
 - [Big Ball of Mud](#big-ball-of-mud)
   * [Antipatterns (and their solutions)](#antipatterns-and-their-solutions)
 - [Functional Architecture](#functional-architecture)
+- [Role of the Software Architect](#role-of-the-software-architect)
 - [References](#references)
 
 *The only way to go fast, is to go well.* (Robert Martin)
@@ -57,6 +58,14 @@ Architecture consists of
 
 ## Software Architecture 
 
+Software Architecture consists from **structure** (building blocks), **relations** (organizations) and **concepts** (decisions, principles).
+
+Architecture evolves with the time: *how it is* (documentation) --> *how it should be* (plan).
+- Architecture (design and implementation) is an iterative process.
+
+Every decision is always made in a context.
+- Different problems have different solutions.
+
 - You can only achieve a long-lasting architecture if you constantly keep an eye on technical debt.
 - Design APIs so, that they can stay untouched forever.
 - Prefer to introduce a new endpoint over changing (and breaking) an existing one.
@@ -72,7 +81,7 @@ Architecture consists of
 - When faced two or more options which are delivering roughly the same value, choose the one that makes future changes easier.
 - Think about up-front design as being about creating a _starting point_ and _setting a direction_ for the team, rather than creating a plan that needs to be followed.
 - The more experience you have in the application domain and with software development, in general, the more likely your are to make good predictions about future changes. That's why it's typically difficult to get the design right immediately when starting a project.
-- Software achitecture is about putting some boundaries in place, inside which you can build software using whatever xDD and agile practices you like.
+- Software architecture is about putting some boundaries in place, inside which you can build software using whatever xDD and agile practices you like.
 
 **Component** is a reasonably large-scale code structure within an application, with a well-defined API, that could potentially be swapped out for another implementation.
 
@@ -90,7 +99,7 @@ Architecture consists of
 
 Architectural drivers are formally defined as the set of requirements that have significant influence over your architecture.
 
-- **Fuctional Requirements** – what and how problems does the system solve
+- **Functional Requirements** – what and how problems does the system solve
 - **Quality Attributes** – a set of attributes that determine the quality of architecture like maintainability or scalability.
 - **Technical Constraints** – technology standards, tools limitations, team experience
 - **Business Constraints** – budget, hard deadline
@@ -341,6 +350,41 @@ The separation between business logic and side effects is done by segregating tw
 2. Code that acts upon that decision
 
 *OOP makes code understandable by encapsulating moving parts, FP makes code understandable by minimizing moving parts.* (Michael Feathers)
+
+## Role of the Software Architect
+
+An architect speaks the language of the partner (different language for developers or project managers).
+
+Architects don't have to make all decisions by themselves, but they **decide who decide**.
+- For example, if a interface design will be consumer- or provider-driven.
+
+### Managers and Architects
+Architects
+- search an adequate, not perfect solution,
+- define acceptance of the architecture (set constrains),
+- moderate and coordinate at the boundaries (external interfaces),
+- collect and analyse feedback,
+- choose members of the team,
+- choose tools and technologies,
+- make technical decisions,
+- analyse risks and escalates,
+- advice the managers about risks.
+Managers
+- manages risks,
+- consult risks with architects.
+
+### Architects in the Team
+1. Hierarchical model
+  - Architect makes decision outside of the team.
+  - Applicable on outsourcing.
+2. As a team member
+  - Architect could still be a bottelneck.
+3. Multiple architect roles in the team
+  - Responsibility of the architecture is shared, or
+  - team members are responsible for different parts of architecture.
+4. Implicit architect
+  - Emergent, democratic.
+  - Could be ineffective and chaotic.
 
 ## References 
 - Robert C. Martin: Clean Architecture
