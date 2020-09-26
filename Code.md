@@ -4,6 +4,7 @@ The essence of development is composition.
 The essence of software design is problem decomposition.
 
 - [Complexity](#complexity)
+- [Coupling and Cohesion](#coupling-and-cohesion)
 - [Clean Code](#clean-code)
   - [Tactical vs. strategic programming](#tactical-vs-strategic-programming)
   - [Naming](#naming)
@@ -60,6 +61,31 @@ Complexity is caused by *dependencies* and *obscurity*.
 +------------------+-------+---------+--------+----------+
 ```
 There are known knowns; there are things we know we know. We also know there are known unknowns; that is to say we know there are some things we do not know. But there are also unknown unknowns — there are things we do not know we don’t know.
+
+## Coupling and Cohesion
+
+**Coupling** is defined by the degree of dependencies.
+- High level of coupling leads to
+  - cascade changes,
+  - expensive changes,
+  - difficult separation of work,
+  - limited reusability.
+- Not all coupling can be seen in code. There are
+  - Data coupling,
+  - Dynamic coupling,
+  - Logical coupling,
+  - Semantic coupling,
+  - Temporal coupling, etc.
+
+**Cohesion** is defined by degree to which the elements inside a module belong together.
+- There are no good tools to measure the cohesion degree precisely.
+- Plenty of cohesion criterias:
+  - Distribution, hardware,
+  - Technology,
+  - Data, middleware,
+  - Access,
+  - Responsibility,
+  - Geography, etc.
 
 ## Clean Code
 - To write clean code, you must first write dirty code and then clean it (*LeBlanc’s law*: later equals never).
