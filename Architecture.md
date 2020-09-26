@@ -357,19 +357,14 @@ The separation between business logic and side effects is done by segregating tw
 *OOP makes code understandable by encapsulating moving parts, FP makes code understandable by minimizing moving parts.* (Michael Feathers)
 
 ## Role of the Software Architect
-- Understand and analyse requirements and constraints.
-- Design structures and relations.
-- Define cross-cutting concepts.
-- Architecture documentation.
-- Check and help with implementation.
+- Understand and analyse requirements and constraints,
+- design structures and relations
+- define cross-cutting concepts,
+- communicate architecture,
+- check and help with implementation.
 
-An architect speaks the language of the partner (different language for developers or project managers).
-
-Architects don't have to make all decisions by themselves, but they **decide who decide**.
-- For example, if a interface design will be consumer- or provider-driven.
-
-### Managers and Architects
-Architects
+In detail:
+- Write architecture documentation,
 - search an adequate, not perfect solution,
 - define acceptance of the architecture (set constrains),
 - moderate and coordinate at the boundaries (external interfaces),
@@ -377,11 +372,12 @@ Architects
 - choose members of the team,
 - choose tools and technologies,
 - make technical decisions,
-- analyse risks and escalates,
-- advice the managers about risks.
-Managers
-- manages risks,
-- consult risks with architects.
+- analyse risks and escalates.
+
+An architect speaks the language of the partner (different language for developers or project managers).
+
+Architects don't have to make all decisions by themselves, but they **decide who decide**.
+- For example, if a interface design will be consumer- or provider-driven.
 
 ### Team and Architects
 1. Hierarchical model
@@ -396,11 +392,14 @@ Managers
   - Emergent, democratic.
   - Could be ineffective and chaotic.
 
-### Stakeholders and Architects
-It's necessary for an architect to meet all stakeholders to understand all requirements on the system and documentation.
-- Management, PMO, Business, QA, Testers, Operations, Auditor, Hotline, etc.
+### Managers and Architects
+Architects
+- advice the managers about risks.
+Managers
+- manages risks,
+- consult risks with architects.
 
-### Project vs Product Goals
+#### Project vs Product Goals
 
 | Project               | Product       |
 | --------------------- | ------------- |
@@ -410,6 +409,10 @@ It's necessary for an architect to meet all stakeholders to understand all requi
 | Project goals         | Quality goals |
 
 There should be at least a small intersection between project and product goals. Both must be negotiated and agreed.
+
+### Stakeholders and Architects
+It's necessary for an architect to meet all stakeholders to understand all requirements on the system and documentation.
+- Management, PMO, Business, QA, Testers, Operations, Auditor, Hotline, etc.
 
 ## References 
 - Robert C. Martin: Clean Architecture
