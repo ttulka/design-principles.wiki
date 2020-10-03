@@ -160,6 +160,8 @@ Modern Agile tries to explain the agile principles to a non-technical members li
 
 Scrum can be and often is used in software development. However, Scrum itself has no software-focused elements. No software principles or practices. Scrum is defined that way. Scrum is trying to be a general way to develop products, not simply a software method.
 
+Scrum is a framework, not a methodology, that is, Scrum prescribes roles and events, but particular processes how to implement them.
+
 **Product** is "discovered" throughout the development process. At the beginning, there is a vision, but not the specific details of the final system. These emerge iteratively and incrementally.
 - Product increment should always deliver a Spring Goal. Correspondingly, there are no user stories on the Product Backlog! Each of these Product Backlog slices represents some aspect of a deliverable.
 
