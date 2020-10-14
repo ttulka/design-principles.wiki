@@ -5,6 +5,7 @@
   - [Code Review Best Practices](#code-review-best-practices)
 - [#noprojects](#noprojects)
 - [The Agile Manifesto](#the-agile-manifesto)
+  - [Agile vs. Waterfall](#agile-vs-waterfall)
   - [Modern agile methods](#modern-agile-methods)
   - [Heart of Agile](#heart-of-agile)
 - [Scrum](#scrum)
