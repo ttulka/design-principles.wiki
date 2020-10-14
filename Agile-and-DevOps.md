@@ -150,6 +150,8 @@ Modern Agile tries to explain the agile principles to a non-technical members li
 - *Meaning of work*: Are we working on something that is personally important for each of us?
 - *Impact of work*: Do we fundamentally believe that the work we’re doing matters?
 
+Without trust, you can't have transparency.
+
 ### Heart of Agile
 - *Collaborate* - closely with others to generate and develop better starting ideas. Communicate often to smooth transitions.
 - *Deliver* - small probes initially to learn how the world really works. Expand deliveries as you learn to predict and influence outcomes.
@@ -162,8 +164,14 @@ Scrum can be and often is used in software development. However, Scrum itself ha
 
 Scrum is a framework, not a methodology, that is, Scrum prescribes roles and events, but particular processes how to implement them.
 
+When you decide to adopt Scrum, you accept not only the practices but also the Scrum values.
+
 **Product** is "discovered" throughout the development process. At the beginning, there is a vision, but not the specific details of the final system. These emerge iteratively and incrementally.
 - Product increment should always deliver a Spring Goal. Correspondingly, there are no user stories on the Product Backlog! Each of these Product Backlog slices represents some aspect of a deliverable.
+
+Purpose is a powerful tool that can bring a team together and keep them inspired and motivated to deliver great products.
+- By focusing on accomplishing this goal and not on trying to finish all the product backlog items, we target a business-value based outcome.
+- In Scrum it doesn't matter how many PBIs the development team finishes each spring so long as they've met the spring goal.
 
 Nothing in Scrum is designed for managing projects; rather, it is a product-development framework.
 
@@ -191,6 +199,7 @@ The problem isn’t that Scrum isn’t a software development framework, though 
 - A beginning of the story. The job of design is to solve the riddle and to deliver an implementation commensurate with the answer.
 
 **Story Points** are estimated _effort_, not estimated time.
+- Scrum doesn't require you to estimate work in a specific way. You can use story points, PBIs count, or any other appropriate for your situation. Important is, all estimates must come from the people doing the work: the development team.
 
 **Velocity** means how many story points the programmers think they can complete.
 
@@ -202,6 +211,9 @@ The problem isn’t that Scrum isn’t a software development framework, though 
 - **Product Backlog Items (PBIs)** can be annotated with requirements, but only Product Owner responsibilities are to *own* the product, not only requirements.
 - Product Backlog is ordered by delivery - not priority. Mismanaged dependencies are the bane of complex development. By designing the delivery plan around delivery order, the team can easily plan to reduce dependency surprises up front.
 - PBIs may be tagged with user stories, but a proper PBI is not a story, it's a business solution.
+- "As a (role), I want (behavior), so that I get (business value)."
+- Treat the Product Backlog as a living, changing document.
+- Delete everything that's older than six months, as you likely won't ever do the work for those features. And if that work is important, it will reappear via feedback from customers and stakeholders.
 
 **Daily Scrum** is an event where developers re-plan their work daily.
 - It's no reporting meeting, anything that needs to be communicated with SM or PO should be done without having to have a meeting.
@@ -287,6 +299,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Robert C. Martin: Clean Agile - Back to Basics
 - 97 Things Every Scrum Practitioner Should Know
 - Software Engineering at Google
+- Ripley, Miller: Fixing Your Scrum
 - https://www.scrumguides.org
 - https://agilemanifesto.org
 - http://modernagile.org
