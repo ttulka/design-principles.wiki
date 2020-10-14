@@ -76,6 +76,8 @@ Heroic efforts are a sign of dysfunction. If you need them, something's seriousl
 1. What is your expected outcome?
 1. When can we check?
 
+The overarching purpose of any form of prototype is to learn something at a much lower cost in terms of time and effort than building out a product.
+
 #### Reserve 20 % for non-functional requirements and reducing technical debt
 *When organizations do not pay their "20% tax", technical debt will increase to the point where an organization inevitably spends all of its cycles paying down the technical debt.*  (Marty Cagan)
 
@@ -111,6 +113,8 @@ You are not in business to make money. That is not your purpose. If you’re foc
 
 ![Output vs Outcome](https://raw.githubusercontent.com/ttulka/blog-assets/master/output-outcome.png)
 
+A strong product culture means that the team understands the importance of continuous and rapid testing and learning. They understand that they need to make mistakes in order to learn, but they need to make them quickly and mitigate the risks. They understand the need for continuous innovation. They know that great products are the result of true collaboration. They respect and value their designers and engineers. They understand the power of a motivated product team.
+
 ## The Agile Manifesto
 
 - Individuals and interactions over processes and tools.
@@ -128,6 +132,29 @@ The main reason for the Agile movement is to **bring business and development to
 Agile is to solve how to effectively organize a relatively _small_ group of programmers to be effective.
 
 Even the first column points are more important than the second column points, it doesn't mean we should eliminate the latter whatsoever. For example, we still need *processes and tools* (2), but *individuals and interactions* (1) are more important.
+
+### Agile vs. Waterfall
+
+- Typical roadmaps are the root cause of most waste and failed efforts in product organizations.
+- Truth is that at least half of our product ideas are just not going to work.
+- We need to solve the underlying problem, not just deliver a feature.
+  - Fall in love with the problem, not with the solution.
+  - Obsess over customers, not over competitors.
+  - Customers don't know what's possible, and with technology products, none of us know what we really want until we actually see it.
+    - Technology drivers (and enables) the functionality as much as the other way around.
+    - If the first time your developers see an idea is at sprint planning, you have failed. We need to ensure the feasibility before we decide to build, not after.
+
+Main components providing the business context:
+- **Product vision and strategy** - big picture of what the organization as whole is trying to accomplish and what the plan is for achieving that vision.
+- **Business objectives** - specific, prioritized for each product team.
+
+Tell the team what you need them to accomplish and how the result will be measured, and let the team figure out the best way to solve the problem.
+- The product manager has the responsibility to understand the considerations and constraints of the various stakeholders, and to bring this knowledge into the product team.
+
+The difference between vision and strategy is analogous to the difference between good leadership and good management. Leadership inspires and sets the direction, and management helps get us there.
+- The product vision should be inspiring, and the product strategy should be focused.
+
+Don't try to please everyone in a single release. Focus on one new target market, or one new target persona, for each release.
 
 ### Modern agile methods
 
@@ -300,6 +327,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - 97 Things Every Scrum Practitioner Should Know
 - Software Engineering at Google
 - Ripley, Miller: Fixing Your Scrum
+- Marty Cagan: INSPIRED: How to Create Tech Products Customers Love
 - https://www.scrumguides.org
 - https://agilemanifesto.org
 - http://modernagile.org
