@@ -194,3 +194,4 @@ Any software, no matter how big, small, complex, or simple it is, inevitably con
 - [CAP Theorem](https://www.youtube.com/watch?v=MRtOtQXiUUU)
 - [Sharding Effects](https://www.youtube.com/watch?v=tekgG9CMRj0)
 - [High Scalability Blog](http://highscalability.com/)
+- [Fit Rest API URLs with signing](https://blog.ploeh.dk/2020/10/26/fit-urls/)
