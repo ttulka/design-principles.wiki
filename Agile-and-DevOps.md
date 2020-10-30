@@ -1,3 +1,5 @@
+**Efficiency** - doing things right. **Effectiveness** - doing right things.
+
 - [DevOps](#devops)
 - [Lean Software Development](#lean-software-development)
 - [Social Aspects](#social-aspects)
