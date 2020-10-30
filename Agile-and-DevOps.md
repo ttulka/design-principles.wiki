@@ -375,3 +375,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - [Git Vizualized](https://dev.to/lydiahallie/cs-visualized-useful-git-commands-37p1)
 - [How to Do Code Reviews Like a Human](https://mtlynch.io/human-code-reviews-1/)
 - [The mythical DevOps engineer](https://alediaferia.com/2020/07/27/the-mythical-devops-engineer/)
+- [Doing Right Things vs. Doing Things Right](https://medium.com/swlh/going-nowhere-fast-doing-right-things-vs-doing-things-right-da201b652c05)
