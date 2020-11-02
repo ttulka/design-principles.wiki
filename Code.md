@@ -28,7 +28,9 @@ The essence of software design is problem decomposition.
 *Essential complexity* is the kind that is inevitable and inherent in the nature of a project domain. Can never be resolved or avoided just by using a particularly good design. The essential complexity of the problem has thus become the essential complexity of the solution.
 - Ideally, a solution will only be as complex as the problem.
 
-*Accidental complexity* can arise from misunderstandings during analysis of the domain as well as during implementation by the development team.
+*Accidental complexity* can arise from misunderstandings during the analysis of the domain as well as during implementation by the development team.
+
+The problem complexity defines the essential complexity. The solution complexity cannot be lower than the problem complexity. Otherwise, the solution would not solve the problem. Ideally, the solution complexity equals the problem complexity. In that case, we do not have any accidental complexity.
 
 Symptoms of complexity:
 1. *Change amplification*: Simple change requires code modifications in many different places.
@@ -36,8 +38,10 @@ Symptoms of complexity:
 3. *Unknown unknowns*: It is not obvious which pieces of code must be modified to complete a task.
 
 Complexity is caused by *dependencies* and *obscurity*.
-- Dependencies are a fundamental part of software and can't be completely eliminated. In fact, we intentionally introduce dependencies as part of the software design process.
+- Dependencies are a fundamental part of the software and can't be completely eliminated. In fact, we intentionally introduce dependencies as part of the software design process.
 - Reduce the number of dependencies and make the dependencies that remain as simple and obvious as possible.
+
+Excessive complexity is extremely unhealthy for people and companies.
 
 **Maintainability** is the most important quality of any modern software, and it may be measure as "the time required for me to understand your code" before I can make any modifications.
 
@@ -60,7 +64,12 @@ Complexity is caused by *dependencies* and *obscurity*.
 | Chaotic          | x     | ✓       | x      | ✓        |
 +------------------+-------+---------+--------+----------+
 ```
-There are known knowns; there are things we know we know. We also know there are known unknowns; that is to say we know there are some things we do not know. But there are also unknown unknowns — there are things we do not know we don’t know.
+There are known knowns; there are things we know we know. We also know there are known unknowns; that is to say, we know there are some things we do not know. But there are also unknown unknowns — there are things we do not know we don’t know.
+
+Simplicity is the prerequisite of building reliable and robust solutions:
+- The more complex a solution becomes, the harder it becomes to understand.
+- The harder a solution becomes to understand, the more likely are undetected bugs and other unexpected behavior that reduce reliability and robustness.
+
 
 ## Coupling and Cohesion
 
