@@ -66,10 +66,9 @@ Excessive complexity is extremely unhealthy for people and companies.
 ```
 There are known knowns; there are things we know we know. We also know there are known unknowns; that is to say, we know there are some things we do not know. But there are also unknown unknowns — there are things we do not know we don’t know.
 
-Simplicity is the prerequisite of building reliable and robust solutions:
+**Simplicity** is the prerequisite of building *reliable* and *robust* solutions:
 - The more complex a solution becomes, the harder it becomes to understand.
 - The harder a solution becomes to understand, the more likely are undetected bugs and other unexpected behavior that reduce reliability and robustness.
-
 
 ## Coupling and Cohesion
 
