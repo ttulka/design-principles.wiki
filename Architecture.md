@@ -449,3 +449,4 @@ It's necessary for an architect to meet all stakeholders to understand all requi
 - [Flintstoning](https://stackingthebricks.com/the-fine-art-of-flintstoning/)
 - [Don’t buy into the Technical Debt Illusion](https://www.michaelagreiler.com/technical-debt-illusion/)
 - [Fit Rest API URLs with signing](https://blog.ploeh.dk/2020/10/26/fit-urls/)
+- [Papers we love](https://github.com/papers-we-love/papers-we-love)
