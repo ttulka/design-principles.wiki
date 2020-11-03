@@ -5,6 +5,7 @@ The essence of software design is problem decomposition.
 
 - [Complexity](#complexity)
 - [Coupling and Cohesion](#coupling-and-cohesion)
+- [Reuse](#reuse)
 - [Clean Code](#clean-code)
   - [Tactical vs. strategic programming](#tactical-vs-strategic-programming)
   - [Naming](#naming)
@@ -85,9 +86,9 @@ There are known knowns; there are things we know we know. We also know there are
   - Semantic coupling,
   - Temporal coupling, etc.
 
-**Cohesion** is defined by degree to which the elements inside a module belong together.
+**Cohesion** is defined by the degree to which the elements inside a module belong together.
 - There are no good tools to measure the cohesion degree precisely.
-- Plenty of cohesion criterias:
+- Plenty of cohesion criteria:
   - Distribution, hardware,
   - Technology,
   - Data, middleware,
@@ -97,10 +98,27 @@ There are known knowns; there are things we know we know. We also know there are
 
 High Cohesion by business responsibility often leads to loose coupling.
 
+## Reuse
+
+**Reusability**
+
+The value of reuse in distributed systems unfolds inside a process boundary, not across service boundaries.
+- Inside a process boundary, reusability still leads to very tight coupling, but it does not harm you: if the reused part fails due to a process crash, the reusing part is also dead because it also lives in the just crashed process. Thus, from a logical point of view, it cannot happen that the reused part fails in a non-deterministic way from the reusing part’s perspective.
+
+An important property of reuse is that the reusing part does not work without the reused asset. The reused functionality is an integral part of the solution that (re-)uses it.
+
+You should not aim for reusability in the design of distributed systems like, e.g., going for reusable services. Reusability compromises loose functional coupling which is the prerequisite for robust, highly available and fast service designs.
+
+**Usability** on the other hand is based on collaboration. The usable asset is not part of the solution you create to address a given problem.
+
+If the used asset does not work, your solution can still work – if you designed the collaboration correctly. An important aspect of a usability dependency between two assets is their functional independence. They fulfill independent tasks. It is not that one is needed for the other to fulfill its task. That would be reuse.
+
+E.g.: An accounting service is a usable asset, not a reusable one. Another service, e.g., a checkout service of an e-commerce solution, could complete its task without the accounting service.
+
 ## Clean Code
 - To write clean code, you must first write dirty code and then clean it (*LeBlanc’s law*: later equals never).
 - Most managers want the truth, even when they don’t act like it. Most managers want good code, even when they are obsessing about the schedule. So too it is unprofessional for programmers to bend to the will of managers who don’t understand the risks of making messes.
-- You will not make the deadline by making the mess. Indeed, the mess will slow you down instantly, and will force you to miss the deadline. The only way to make the deadline—the only way to go fast—is to keep the code as clean as possible at all times.
+- You will not make the deadline by making a mess. Indeed, the mess will slow you down instantly and will force you to miss the deadline. The only way to make the deadline—the only way to go fast—is to keep the code as clean as possible at all times.
 - Code, without tests, is not clean.
 - Don't use the same code (a method) if it doesn't belong to the same use case (it's better to violate DRY here).
 - Ideally, when you have finished with each change, the system will have the structure it would have had if you had designed it from the start with that change in mind.
@@ -108,24 +126,24 @@ High Cohesion by business responsibility often leads to loose coupling.
 - **Abstraction** tells you where your code *relies* upon an idea.
 
 ### Tactical vs. strategic programming
-**Tactical programming** focuses on getting something working, such a new feature or a bug fix. At first glance this seems totally reasonable, but it's short-sighted.
-- Each tactical programming task contributes a few of small incremental complexities.
+**Tactical programming** focuses on getting something working, such a new feature or a bug fix. At first glance, this seems totally reasonable, but it's short-sighted.
+- Each tactical programming task contributes a few small incremental complexities.
 
-*Tactical tornado* is a profilic programmer who pumps out code far faster than others but works in a totally tactical fasion. Often treated as a hero by management, however, leaves behind a wake of destruction.
+*Tactical tornado* is a prolific programmer who pumps out code far faster than others but works in a totally tactical fashion. Often treated as a hero by management, however, leaves behind a wake of destruction.
 
 The problem with test-driven development is that it focuses attention on getting specific feature working, rather than finding the best design. This is tactical programming pure and simple, with all of its disadvantages.
 
 **Strategic programming** does not accept unnecessary complexities in order to finish the current task faster.
 - Working code isn't enough.
 - Primary goal is to produce a great design, which also happens to work.
-- Continous small improvements to the system design.
-    - There will inevitable be mistakes in an up-front design (waterfall).
+- Continuous small improvements to the system design.
+    - There will inevitably be mistakes in an up-front design (waterfall).
     - Ideal design tends to emerge in bits and pieces, as you get experience with the system.
 
 ### Naming
 - The name of a variable, function, or class, should tell you why it exists, what it does, and how it is used.
 - Name interfaces and methods not after what they do, but after what they mean, what they represent in the context of your domain.
-- Classes can be named by a concrete implementation.
+- Classes can be named by concrete implementation.
 - Say what you mean. Mean what you say.
 - Single-letter names can ONLY be used as local variables inside short methods. The length of a name should correspond to the size of its scope.
 - It is a bad idea to prefix every class.
@@ -138,7 +156,7 @@ The problem with test-driven development is that it focuses attention on getting
 - So, don't use any compound names anywhere in the code. If you can't explain your code using just single and plural nouns, refactor the code.
 - Names should neither be too general nor too specific. For example, `thing` is too broad, and `itOrOne` too narrow.
 
-If it's hard to find a simple name for a variable or method that creates a clear image of the underlaying object, that's a hint that the underlaying object may not have a clean design.
+If it's hard to find a simple name for a variable or method that creates a clear image of the underlying object, that's a hint that the underlying object may not have a clean design.
 
 - Resist mirroring implementation details in a function name
 - Resist describing current implementation details in a function name
@@ -146,7 +164,7 @@ If it's hard to find a simple name for a variable or method that creates a clear
 - Choose names from your application lexicon
 
 ### Functions
-- Functions should do one thing. Do it well and do it only an completely.
+- Functions should do one thing. Do it well and do it only and completely.
 - Functions should have a clean and simple interface.
 - Functions should be small.
 - Any function with more than one statement is a candidate for refactoring. Ideally, all functions must have just a single statement, and that statement must be `return`.
@@ -160,7 +178,7 @@ If it's hard to find a simple name for a variable or method that creates a clear
 - **Command Query Separation** - functions should either do something or answer something, but not both.
 - Returning error codes from command functions is a subtle violation of command query separation - it is better to extract the bodies of the `try` and `catch` blocks out into functions of their own. Functions should do one thing. Error handing is one thing.
 - Keeping functions small, then the occasional multiple `return`, `break`, or `continue` statement does no harm and can sometimes even be more expressive than the *single-entry, single-exit rule*.
-- Configuration parametes result in an incomplete solution, which adds to system complexity
+- Configuration parameters result in an incomplete solution, which adds to system complexity
     - Compute reasonable defaults automatically, so uses will only need to provide values under exceptional conditions.
     - Ideally, each module should solve a problem completely.
 
@@ -170,7 +188,7 @@ If it's hard to find a simple name for a variable or method that creates a clear
 - **Single Responsibility Principle (SRP)** - class or module should have one, and only one, reason to change.
 - **Open-Closed Principle (OCP)** - class should be open for extension but closed for modification.
 - Incorporate new features by extending the system, not by making modifications to existing code.
-- Don't use generic container (such as `Pair<T>`) - generic containers result in nonobvious code because the grouped elements have generic names that obscure their meaning.
+- Don't use generic containers (such as `Pair<T>`) - generic containers result in nonobvious code because the grouped elements have generic names that obscure their meaning.
    - Generic containers are expedient for the person writing the code, but they create confusion for all the readers.
    - Define a new class or structure that is specialized for the particular use.
 
@@ -268,4 +286,5 @@ Imperative style technically can't be combined with declarative. Once you start 
 - [Where to use Inheritance](https://medium.com/12-developer-labors/when-to-use-inheritance-83b656c502ab)
 - [Simple vs. Complicated vs. Complex vs. Chaotic](https://medium.com/better-programming/simple-vs-complicated-vs-complex-vs-chaos-737b5964849d)
 - [Composition and decomposition (Tweet)](https://twitter.com/_ericelliott/status/1259561354203140096)
+- [Reusability Fallacy](https://www.ufried.com/blog/reusability_fallacy_1/)
 - https://quickref.dev
