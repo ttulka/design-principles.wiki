@@ -14,7 +14,7 @@
   * [Liskov Substitution Principle (LSP)](#liskov-substitution-principle-lsp)
   * [Interface Segregation Principle (ISP)](#interface-segregation-principle-isp)
   * [Dependency Inversion Principle (DIP)](#dependency-inversion-principle-dip)
-  * [Reuse/Release Equivalence Principle (REP)](#reuse-release-equivalence-principle-rep)
+  * [Reuse/Release Equivalence Principle (REP)](#reuserelease-equivalence-principle-rep)
   * [Stable Abstractions Principle (SAP)](#stable-abstractions-principle-sap)
 - [Hexagonal Architecture](#hexagonal-architecture)
 - [Deployment](#deployment)
