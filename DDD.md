@@ -86,7 +86,7 @@ Bounded contexts combine at run time to carry out full use cases, so teams need 
 
 ### Domain primitives
 
-"Make illegal states unrepresentable." ~ Yaron Minsky
+*"Make illegal states unrepresentable." ~ Yaron Minsky*
 
 Domain primitives are similar to value objects in Domain-Driven Design. Key differences are that we require invariants to exist and they must be enforced at the point of creation. 
 - Prohibit the use of simple language primitives, or generic types (including null), as representations of concepts in the domain model.
