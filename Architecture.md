@@ -24,7 +24,7 @@
   * [Antipatterns (and their solutions)](#antipatterns-and-their-solutions)
 - [Functional Architecture](#functional-architecture)
 - [Role of the Software Architect](#role-of-the-software-architect)
-- [System Thinking]
+- [System Thinking](#system-thinking)
 - [References](#references)
 
 *The only way to go fast, is to go well.* (Robert Martin)
