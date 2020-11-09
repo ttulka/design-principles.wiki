@@ -24,6 +24,7 @@
   * [Antipatterns (and their solutions)](#antipatterns-and-their-solutions)
 - [Functional Architecture](#functional-architecture)
 - [Role of the Software Architect](#role-of-the-software-architect)
+- [System Thinking]
 - [References](#references)
 
 *The only way to go fast, is to go well.* (Robert Martin)
@@ -425,6 +426,26 @@ There should be at least a small intersection between project and product goals.
 ### Stakeholders and Architects
 It's necessary for an architect to meet all stakeholders to understand all requirements on the system and documentation.
 - Management, PMO, Business, QA, Testers, Operations, Auditor, Hotline, etc.
+
+## System Thinking
+
+**Efficiency** - doing things right. **Effectiveness** - doing right things.
+
+The definition of quality has to do with meeting or exceeding the expectations of the customer or the consumer. Therefore, if their expectations are not met, it’s a failure.
+
+The essential or defining properties of any system are properties of the whole which none of its parts have. Therefore, when a system is taken apart it loses its essential properties. A system is not the sum of the behavior of its parts, it’s a product of their interactions.
+
+If we have a system of improvement that’s directed at improving the parts taken separately you can be absolutely sure that the performance of the whole will not be improved. The performance of a system depends on how the parts fit, not how they act taken separately.
+
+A defect is something that’s wrong. When you get rid of something that you don’t want you don’t necessarily get what you do want. And so, finding deficiencies and getting rid of them is not a way of improving the performance of a system.
+
+Therefore, improvement must be directed at what you want, not at what you don’t want.
+
+While continuous improvement is a good thing, it is not sufficient if you actually want to become a (market) leader in what you are doing. You need some bigger, creative steps for that - discontinuous improvement. 
+
+Quality ought to contain a notion of value, not merely efficiency. That’s a difference between efficiency and effectiveness. Quality ought to be directed at effectiveness.
+
+The difference between efficiency and effectiveness is a difference between knowledge and wisdom, and unfortunately we don’t have enough wisdom to go around. Until managers take into account the systemic nature of their organizations, most of their efforts to improve their performance are doomed to failure.
 
 ## References 
 - Robert C. Martin: Clean Architecture
