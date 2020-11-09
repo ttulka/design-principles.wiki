@@ -1,4 +1,5 @@
 - [Software Architecture](#software-architecture)
+  * [Technical Debt](#technical-debt)
 - [Architectural Drivers](#architectural-drivers)
 - [API Design](#api-design)
 - [Abstraction](#abstraction)
@@ -110,6 +111,16 @@ Architectural drivers are formally defined as the set of requirements that have 
 
 All Architectural Drivers are connected to each other and often focus on one causes loss of another.
 - Software architecture is a continuous choice between one driver and another.
+
+### Technical Debt
+
+#### The Kitchen Metaphor
+
+If you run a kitchen and you only ever cook food, because selling cooked food is your business - if you never clean the dishes, never scrape the grill, never organize the freezer, etc - the health inspector will shut your shit down pretty quickly.
+
+Software, on the other hand, doesn't have health inspectors. It has kitchen staff who become more alarmed over time at the state of the kitchen they're working in every day, and if nothing is done about it, there will come a point where the kitchen starts failing to produce edible meals.
+
+Generally, you can either convince decision makers that cleaning the kitchen is more profitable in the long run or you can dust off your resume and get out before it burns down.
 
 ## API Design
 - API should take a form of use-cases.
