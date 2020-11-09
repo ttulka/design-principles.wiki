@@ -187,6 +187,10 @@ Any software, no matter how big, small, complex, or simple it is, inevitably con
 
 *Fail save* makes bugs more expensive. We need time and resources to find out exactly where the bugs are, and to determine when and why they appear. 
 
+## Scaled Latency
+
+![Scaled Latency](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/scaled_latency.png)
+
 ## References
 - Michael T. Nyguard - Release it! (2nd edition)
 - Yegor Bugayenko: Elegant Objects
