@@ -429,13 +429,39 @@ It's necessary for an architect to meet all stakeholders to understand all requi
 
 ## System Thinking
 
-**Efficiency** - doing things right. **Effectiveness** - doing right things.
+Everything you know, and everything everyone knows, is only a model.
 
-The definition of quality has to do with meeting or exceeding the expectations of the customer or the consumer. Therefore, if their expectations are not met, it’s a failure.
+### Systems
+
+**System** is not just any collection of things. A **system** is an interconnected set of elements that is coherently organized in a way that achieves something: *elements*, *interconnections*, and a *function* or *purpose*.
+
+A system is more than the sum of its parts. I may exhibit adaptive, dynamic, goal-seeking, self-preserving, and sometimes evolutionary behavior.
+- Systems can be nested within systems. Therefore, there can be purposes within purposes.
+- Keeping sub-purposes and overall system purposes in harmony is an essential function of sucessful systems.
+- A change in purpose changes a system profoundly, even if every element and interconnection remains the same.
 
 The essential or defining properties of any system are properties of the whole which none of its parts have. Therefore, when a system is taken apart it loses its essential properties. A system is not the sum of the behavior of its parts, it’s a product of their interactions.
 
-If we have a system of improvement that’s directed at improving the parts taken separately you can be absolutely sure that the performance of the whole will not be improved. The performance of a system depends on how the parts fit, not how they act taken separately.
+If we have a system of improvement that's directed at improving the parts taken separately you can be absolutely sure that the performance of the whole will not be improved. The performance of a system depends on how the parts fit, not how they act taken separately.
+
+Systems need to be managed not only for productivity or stability, they also need to be managed for **resilience** - the ability to recover from perturbation, the ability to restore or repair themselves.
+
+System **structure** is the source of system behavior. System behavior reveals itself as a series of events over time.
+- Structure is the key to understanding not just *what* is happening, but *why*.
+- For any physical entity in a finite environment, perpetual growth is impossible. Ultimately, the choice is not to grow forever but to decide what limits to live within.
+
+Systems often have the property of **self-organization** - the ability to structure themselves, to create new structures, to learn, diversify, and complexify. Even complex forms of self-organization may arise from relatively simple organizing rules - or may not.
+
+**Hierarchical** systems evolve from the bottom up. The purpose of the upper layers of the hierarchy is to server the purposes of the lower layers.
+- The original purpose of a hierarchy is always to help its originating subsystems do their jobs better.
+
+Disorderly, mixed-up borders are sources of diversity and creativity.
+
+### Efficiency vs Effectiveness
+
+**Efficiency** - doing things right. **Effectiveness** - doing right things.
+
+The definition of quality has to do with meeting or exceeding the expectations of the customer or the consumer. Therefore, if their expectations are not met, it’s a failure.
 
 A defect is something that’s wrong. When you get rid of something that you don’t want you don’t necessarily get what you do want. And so, finding deficiencies and getting rid of them is not a way of improving the performance of a system.
 
@@ -458,6 +484,7 @@ The difference between efficiency and effectiveness is a difference between know
 - Joshua Bloch: How to Design a Good API and Why it Matters
 - Carola Lilienthal: Sustainable Software Architecture
 - Software Engineering at Google
+- Donella Meadows: Thinking in Systems
 - [Rest API best practices reloaded](https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html)
 - [Simon Brown - Modular Monoliths](https://m.youtube.com/watch?v=5OjqD-ow8GE)
 - [Modular Monolith](https://www.kamilgrzybek.com/design/modular-monolith-primer/)
