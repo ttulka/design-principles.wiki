@@ -118,6 +118,8 @@ You are not in business to make money. That is not your purpose. If you’re foc
 
 A strong product culture means that the team understands the importance of continuous and rapid testing and learning. They understand that they need to make mistakes in order to learn, but they need to make them quickly and mitigate the risks. They understand the need for continuous innovation. They know that great products are the result of true collaboration. They respect and value their designers and engineers. They understand the power of a motivated product team.
 
+More work gets done at those rare businesses where people care about the product, their superiors, and the company itself.
+
 ## The Agile Manifesto
 
 - Individuals and interactions over processes and tools.
