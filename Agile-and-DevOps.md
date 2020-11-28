@@ -1,4 +1,4 @@
-**Efficiency** - doing things right. **Effectiveness** - doing right things.
+**Efficiency** is doing things right. **Effectiveness** is doing right things. ~ Peter Drucker
 
 - [DevOps](#devops)
 - [Lean Software Development](#lean-software-development)
