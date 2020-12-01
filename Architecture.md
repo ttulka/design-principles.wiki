@@ -277,6 +277,8 @@ The code structure should reflect the architectural intent.
 - A class should have only a single responsibility.
 - Only one reason for a change.
 
+This principle is about people. Changes can only originate from a single person, or rather, a single tightly coupled group of people representing a single narrowly defined business function.
+
 - **Common Closure Principle (CCP)**: A component should not have multiple reasons to change.
 
 ### Open-Closed Principle (OCP)
