@@ -9,6 +9,7 @@
 - [Implementing Microservices](#implementing-microservices)
   * [Sagas](#sagas)
 - [Deploying Microservices](#deploying-microservices)
+- [The Twelve Factors](#the-twelve-factors)
 - [References](#references)
 
 ## Services
@@ -171,6 +172,52 @@ Saga belongs always to only one business capability.
 
 **Resiliency testing**: code testing, load testing, chaos testing.
 - Chaos testing is best provided as a service, and not implemented in various ad hoc manners across development teams.
+
+## The Twelve Factors
+
+- **I. Codebase**
+  - One codebase tracked in revision control, many deploys.
+  - No need to recompile for different environments.
+- **II. Dependencies**
+  - _Explicit_ declare and isolate dependencies.
+  - No implicit system-wide packages.
+- **III. Config**
+  - Store config in the environment.
+  - Anything that differs in dev/prod etc.
+  - Not in properties files etc. - it's a code.
+  - Use properties (or YAML etc.) only as a hierarchical abstraction.
+- **IV. Backing Services** (DB, REST, SMTP, ...)
+  - Treat backing services as attached resources.
+  - Thru URLs, never locally.
+  - No code change is needed.
+- **V. (Design), Build, Release, Run**
+  - Strictly separate build and run stages.
+- **VI. Processes**
+  - Execute the app as one or more _stateless_ processes.
+  - Design for failure.
+  - Shared-nothing architecture.
+- **VII. Port Binding**
+  - Export services via port binding.
+  - Use a port per service.
+  - Mapping is done by the platform.
+- **VIII. Concurrency**
+  - Scale out via the process model.
+  - Design ability to horizontal scaling.
+- **IX. Disposability**
+  - Maximize robustness with fast startup and graceful shutdown.
+- **X. Dev/Prod Parity**
+  - Keep development, staging, and production as similar as possible.
+  - Designed for Continuous Delivery.
+- **XI. Logs**
+  - Treat logs as event stream.
+  - Log to stdout or stderr - the platform implements then the handling.
+- **XII. Admin Processes**
+  - Run admin/management tasks as one-off processes.
+  - Like Kubernetes side-cars.
+
+- **XIII. Audit**
+- **XIV. AuthN/AuthZ, Security**
+- **API First**
 
 ## References 
 - [Microservices by Martin Fowler](https://martinfowler.com/articles/microservices.html)
