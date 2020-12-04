@@ -512,3 +512,4 @@ The difference between efficiency and effectiveness is a difference between know
 - [Fit Rest API URLs with signing](https://blog.ploeh.dk/2020/10/26/fit-urls/)
 - [Papers we love](https://github.com/papers-we-love/papers-we-love)
 - [The continuous amnesia issue](https://www.ufried.com/blog/continuous_amnesia_issue/)
+- [The Devil’s Dictionary of Software Design (Humor)](https://medium.com/young-coder/the-devils-dictionary-of-software-design-8f4fab207808)
