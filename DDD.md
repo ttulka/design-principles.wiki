@@ -2,7 +2,7 @@
 
 The real value of DDD: **collaboration, communication, and context**.
 
-- [Core Domain](#core-domain)
+- [Domain](#domain)
   - [Ubiquitous Language (UL)](#ubiquitous-language-ul)
   - [Anticorruption layer](#anticorruption-layer)
   - [Model-Driven Design](#model-driven-design)
@@ -24,7 +24,13 @@ The real value of DDD: **collaboration, communication, and context**.
 - [Domain Specific Language (DSL)](#domain-specific-language-dsl)
 - [References](#references)
 
-## Core Domain
+DDD should be fuzzy. By having fuzziness in DDD, we can explore, model and solve new and novel problems because the existing patterns and principles don’t over-constrain our thinking.
+
+## Domain
+A **(sub)domain** is a non-mutually-exclusive, arbitrary subset of concepts in the universe.
+
+Domains are subjective and they are not mutually exclusive. The same concepts can exist in many different domains. 
+
 **Problem domain** refers to the subject area for which you are building software.
 - Software projects fail when you don’t understand the business domain you are working within well enough.
 - A lack of focus on a shared language and knowledge of the problem domain results in a codebase that works but does not reveal the intent of the business.
@@ -35,6 +41,9 @@ The real value of DDD: **collaboration, communication, and context**.
 - Don’t model real life: the relationship may exist in the problem domain, but it may not provide a benefit by existing in
 your code.
 - Satisfy business use cases — not real life.
+- Some domains are only relevant to the solution and not the problem.
+- Whenever using the terms problem space and solution space, you need to clarify from which perspective you are speaking. Your problem space is someone else’s solution space. It’s your view of the domain.
+- *Problem space* is everything we can't touch, *solution space* is everything we can make choices in.
 
 DDD stresses the importance of **collaboration between the development teams and business experts** to produce useful models to solve problems.
 - Knowledge crunching is an ongoing process.
@@ -63,6 +72,10 @@ A domain model is not a model of real life; it is a system of **abstractions on 
 - The code *is* the model; the code *is* the truth.
 
 ### Bounded Context
+
+A **bounded context** is the boundary of a model that represents domain concepts, their relationships, and their rules.
+- The same subdomain could be represented by an infinite number of modelling choices.
+
 Models are defined based on team structure, ambiguity in language, business process alignment, or physical deployment.
 - Provides conceptual consistency.
 - Bounded contexts don’t have to be consistent with each other.
@@ -70,6 +83,7 @@ Models are defined based on team structure, ambiguity in language, business proc
 - Based on their responsibilities and behavior.
 - Ideally there would be a one-to-one mapping between models and subdomains, but this is not always the case.
 - Subdomain could contain more than a single model and a model could span more than a single subdomain.
+- Bounded context could include concepts from multiple subdomains. Or a single subdomain could be modelled as multiple bounded contexts.
 
 Bounded contexts combine at run time to carry out full use cases, so teams need a big-picture understanding of how their bounded context(s) fit into the wider system.
 - Retain some communication between teams.
@@ -365,4 +379,6 @@ The problem domain and the solution domain need to share a common vocabulary for
 - [What are Aggregates in DDD](https://www.jamesmichaelhickey.com/domain-driven-design-aggregates/)
 - [How To Define Bounded Contexts](https://codeburst.io/ddd-strategic-patterns-how-to-define-bounded-contexts-2dc70927976e)
 - [Bounded Contexts are NOT Microservices](https://vladikk.com/2018/01/21/bounded-contexts-vs-microservices/)
+- [Domain, Subdomain, Bounded Context, Problem/Solution Space in DDD](https://medium.com/nick-tune-tech-strategy-blog/domains-subdomain-problem-solution-space-in-ddd-clearly-defined-e0b49c7b586c)
+- [Core Domain Patterns](https://medium.com/nick-tune-tech-strategy-blog/core-domain-patterns-941f89446af5)
 - https://github.com/ddd-crew
