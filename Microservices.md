@@ -25,6 +25,7 @@ Services are coarse grained units of logic.
 - A service that has only functionality is a function not a service (like calculation, validation).
 - A service that has only data is a database not a service (like CRUD entity).
 - A service is autonomous, its ability to function is not controlled or inhibited by other services.
+  - services can decide on their own.
   - self-governing, self-controlling, independent, self-contained, and free from external control and constraint.
 
 Services interact by way of exchanging explicitly defined messages via their endpoints. The messages and endpoints are described by service contracts.
