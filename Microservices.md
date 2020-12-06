@@ -27,6 +27,7 @@ Services are coarse grained units of logic.
 - A service is autonomous, its ability to function is not controlled or inhibited by other services.
   - services can decide on their own.
   - self-governing, self-controlling, independent, self-contained, and free from external control and constraint.
+  - you first need team autonomy on an organizational and functional level that then is supported by microservices on a technical level.
 
 Services interact by way of exchanging explicitly defined messages via their endpoints. The messages and endpoints are described by service contracts.
 - A service interacts with other services using asynchronous communication patterns.
