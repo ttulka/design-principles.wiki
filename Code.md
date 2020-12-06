@@ -102,12 +102,16 @@ High Cohesion by business responsibility often leads to loose coupling.
 
 **Reusability**
 
+Reusability means tight coupling. 
+- If the reused part fails, the reusing part also inevitably fails.
+
 The value of reuse in distributed systems unfolds inside a process boundary, not across service boundaries.
 - Inside a process boundary, reusability still leads to very tight coupling, but it does not harm you: if the reused part fails due to a process crash, the reusing part is also dead because it also lives in the just crashed process. Thus, from a logical point of view, it cannot happen that the reused part fails in a non-deterministic way from the reusing part’s perspective.
 
 An important property of reuse is that the reusing part does not work without the reused asset. The reused functionality is an integral part of the solution that (re-)uses it.
 
 You should not aim for reusability in the design of distributed systems like, e.g., going for reusable services. Reusability compromises loose functional coupling which is the prerequisite for robust, highly available and fast service designs.
+- Aiming for reusable microservices means deliberately crippling availability.
 
 **Usability** on the other hand is based on collaboration. The usable asset is not part of the solution you create to address a given problem.
 
