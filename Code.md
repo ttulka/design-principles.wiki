@@ -81,7 +81,7 @@ Complexity occurs when the number of *interactions* between components increases
 
 The density of interactions means that even a relatively small number of elements can quickly defy prediction.
 
-![https://raw.githubusercontent.com/ttulka/design-principles/master/assets/complex-vs-complicated.png](Complex vs Complicated)
+![Complex vs Complicated](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/complex-vs-complicated.png)
 
 ## Coupling and Cohesion
 
