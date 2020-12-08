@@ -83,6 +83,8 @@ The density of interactions means that even a relatively small number of element
 
 ![Complex vs Complicated](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/complex-vs-complicated.png)
 
+Because of these dense interactions, complex systems exhibit *nonlinear* change.
+
 ## Coupling and Cohesion
 
 **Coupling** is defined by the degree of dependencies.
