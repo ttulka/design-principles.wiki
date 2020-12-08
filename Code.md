@@ -71,6 +71,18 @@ There are known knowns; there are things we know we know. We also know there are
 - The more complex a solution becomes, the harder it becomes to understand.
 - The harder a solution becomes to understand, the more likely are undetected bugs and other unexpected behavior that reduce reliability and robustness.
 
+**Complex vs. Complicated**
+
+Being *complex* is different from being *complicated*. 
+
+Things that are complicated may have many parts, but those parts are joined, one to the next, in relatively simple ways. 
+
+Complexity occurs when the number of *interactions* between components increases dramatically.
+
+The density of interactions means that even a relatively small number of elements can quickly defy prediction.
+
+![https://raw.githubusercontent.com/ttulka/design-principles/master/assets/complex-vs-complicated.png](Complex vs Complicated)
+
 ## Coupling and Cohesion
 
 **Coupling** is defined by the degree of dependencies.
