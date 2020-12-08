@@ -8,6 +8,7 @@
 - [The Agile Manifesto](#the-agile-manifesto)
   - [Agile vs. Waterfall](#agile-vs-waterfall)
   - [Modern agile methods](#modern-agile-methods)
+  - [Good Team](#good-team)
   - [Heart of Agile](#heart-of-agile)
 - [Scrum](#scrum)
   - [Tao of Scrum](#tao-of-scrum)
@@ -37,6 +38,10 @@ You can only optimize for efficiency if you can identify x and y sufficiently fa
 
 To survive, we need to become both robust *and* resilient. *[a]*
 
+Diverse specialized abilities are essential. We wanted to fuse generalized awareness with specialized expertise. *[a]*
+
+The speed and interdependencies of the modern environment create complexity. Coupling shared consciousness and empowered execution creates an adaptable organization able to react to complex problems. *[a]*
+
 ## DevOps
 
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
@@ -61,6 +66,10 @@ A group called the DevOps team sitting between development and operations with t
 
 Heroic efforts are a sign of dysfunction. If you need them, something's seriously wrong.
 
+A new layout with an old culture can deliver the worst of both worlds: countless managers, eager to adopt the new trend that promises innovation but reluctant to abandon the org chart, have done away with cubicles only to produce a noisier, more distracting environment that is neither efficient nor effective. *[a]*
+
+Cultures are more resistant to designed change than bricks and mortar. *[a]*
+
 ## Lean Software Development
 1. Eliminate waste (everything what doesn't add a value to the customer is waste).
 1. Learning in small iterations.
@@ -84,6 +93,8 @@ While building trust gives teams the ability to reconfigure and "do the right th
 *By removing blame, you remove fear; by removing fear, you enable honesty; and honesty enables prevention.* (Bethany Marci)
 - When engineers make mistakes and feel safe when giving details about it, they are not only willing to be held accountable, they are also enthusiastic in helping the rest of the company avoid the same error in the future.
 - DevOps must allow this sort of innovation and the resulting risks of people making mistakes.
+
+*Education vs. training:* Education is resilient, traning is robust. Education requires fundamental understanding, which can be used to grasp and respond to a nearly infinite variety of threads; training involves singular actions, which are useful only against anticipated challenges. Medical school is education, first aid is traning. *[a]*
 
 - The most organizations rely on change approvals, the worse their IT performance in terms of both stability an throughput.
 *Ask a programmer to review ten lines of code, he'll find ten issues. Ask him to do five hundred lines, and he'll say it looks good.* (Giray Özil)
@@ -195,7 +206,7 @@ Don't try to please everyone in a single release. Focus on one new target market
 
 Modern Agile tries to explain the agile principles to a non-technical members like customers.
 
-#### What makes a good team
+### Good team
 
 - *Psychological safety*: Can we take risks on this team without feeling insecure or embarrassed?
 - *Dependability*: Can we count on each other to do high quality work on time?
@@ -210,6 +221,12 @@ Fundamental structural differences separate commands from teams. The former is r
 Team of teams is possible only if everyone knows *someone* on every team.
 
 Functional safety in an interdependent environment requires that every team possess a *holistic understanding* of the interaction between all the moving parts. Everyone has to see the system in its entirety for the plan to work. *[a]*
+
+An individual who makes a decision becomes more invested in its outcome. *[a]*
+
+*Enabling rather than directing:* The role of the leader is no longer that of controlling puppet master, but rather that of an empathetic crafter of culture. *[a]*
+
+Instead of exploiting technology to monitor employee performance, the leader must allow team members to monitor *him*. More than directing, leaders must exhibit personal transparency. *[a]*
 
 #### Strong product teams vs. weak teams
 - Good teams have a compelling product vision that they pursue with a missionary-like passion. Bad teams are mercenaries.
