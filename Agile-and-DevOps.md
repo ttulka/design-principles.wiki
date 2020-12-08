@@ -1,5 +1,4 @@
-**Efficiency** is doing things right. **Effectiveness** is doing right things. ~ Peter Drucker
-
+- [Efficiency vs Effectiveness](efficiency-vs-effectiveness)
 - [DevOps](#devops)
 - [Lean Software Development](#lean-software-development)
 - [Social Aspects](#social-aspects)
@@ -20,6 +19,14 @@
   - [Ideal Testing Pyramid](#ideal-testing-pyramid)
 - [Documentation](#documentation)
 - [References](#references)
+
+## Efficiency vs Effectiveness
+
+**Efficiency** is doing things right. **Effectiveness** is doing right things. ~ Peter Drucker
+
+Efficiency is necessary but no longer sufficient to be a sucessful organization. *[a]*
+
+Management models based on planning and predicting instead of resilient adaptation to changing circumstances are no longer suited to today's challenges. Organizations must be networked, not siloed, in order to succeed. Their goal must shift from efficiency to sustained organizational adaptability. *[a]*
 
 ## DevOps
 
@@ -158,6 +165,8 @@ Tell the team what you need them to accomplish and how the result will be measur
 
 The difference between vision and strategy is analogous to the difference between good leadership and good management. Leadership inspires and sets the direction, and management helps get us there.
 - The product vision should be inspiring, and the product strategy should be focused.
+
+The role of the leader becomes creating the broader environment instead of command-and-control micromanaging. *[a]*
 
 Don't try to please everyone in a single release. Focus on one new target market, or one new target persona, for each release.
 
@@ -344,6 +353,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Ensuring that each library has significant amounts of automated tests included means the library becomes *self-documenting* and shows other engineers how to use it.
 
 ## References
+- Stanley A. McChrystal: Team of Teams *[a]*
 - Winston W. Royce: Managing the Development of Large Software Systems
 - Gene Kim, John Willis, Patrick Debois, Jez Humble: The DevOPS Handbook
 - Michael T. Nyguard - Release it! (2nd edition)
