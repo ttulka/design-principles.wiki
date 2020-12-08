@@ -28,6 +28,15 @@ Efficiency is necessary but no longer sufficient to be a sucessful organization.
 
 Management models based on planning and predicting instead of resilient adaptation to changing circumstances are no longer suited to today's challenges. Organizations must be networked, not siloed, in order to succeed. Their goal must shift from efficiency to sustained organizational adaptability. *[a]*
 
+The more you optimize elements of a complex system of humans and nature for some specific goal, the more dimish that system's resilience. 
+A drive for efficient optimal state outcome has the effect of making the total system more vulnerable to shocks and disturbances. *[a]*
+
+You can only optimize for efficiency if you can identify x and y sufficiently far in advance to build a dependable system for converting one into the other; the pursuit of efficiency is grounded in prediction. *[a]*
+
+**Robustness** is achieved by *strengthening* parts of the system (e.g. an Egyptian pyramid); **resilience** is the result of *linking* elements that allow them to reconfigure or adapt in response to change or damage (e.g. a coral reef). *[a]*
+
+To survive, we need to become both robust *and* resilient. *[a]*
+
 ## DevOps
 
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
@@ -62,12 +71,14 @@ Heroic efforts are a sign of dysfunction. If you need them, something's seriousl
 1. See the whole (think big, act small, fail fast, learn rapidly).
 
 ## Social Aspects
-- Humility
+- **Humility**
   - Be open to self-improvement.
-- Respect
+- **Respect**
   - Care genuinely about others you work with.
-- Trust
+- **Trust**
   - Believe other to be competent to do the right thing.
+
+While building trust gives teams the ability to reconfigure and "do the right thing," it is also necessary to make sure that team members must all work toward the same goal, and in volatile, complex environments that goal is changeable. *[a]*
 
 ### Learning Culture
 *By removing blame, you remove fear; by removing fear, you enable honesty; and honesty enables prevention.* (Bethany Marci)
@@ -184,7 +195,8 @@ Don't try to please everyone in a single release. Focus on one new target market
 
 Modern Agile tries to explain the agile principles to a non-technical members like customers.
 
-#### What makes a good team (by Google)
+#### What makes a good team
+
 - *Psychological safety*: Can we take risks on this team without feeling insecure or embarrassed?
 - *Dependability*: Can we count on each other to do high quality work on time?
 - *Structure & clarity*: Are goals, roles, and execution plans on our team clear?
@@ -192,6 +204,12 @@ Modern Agile tries to explain the agile principles to a non-technical members li
 - *Impact of work*: Do we fundamentally believe that the work we’re doing matters?
 
 Without trust, you can't have transparency.
+
+Fundamental structural differences separate commands from teams. The former is rooted in reductionist prediction, and very good at executing planned procedures efficiently. The latter is less efficient, but much more adaptable. *[a]*
+
+Team of teams is possible only if everyone knows *someone* on every team.
+
+Functional safety in an interdependent environment requires that every team possess a *holistic understanding* of the interaction between all the moving parts. Everyone has to see the system in its entirety for the plan to work. *[a]*
 
 #### Strong product teams vs. weak teams
 - Good teams have a compelling product vision that they pursue with a missionary-like passion. Bad teams are mercenaries.
