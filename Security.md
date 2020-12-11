@@ -58,3 +58,4 @@ Do **not** use ID tokens to gain access to an API. Each token contains informati
 - [Cryptography in Java](https://www.youtube.com/watch?v=SEKsvHYZz8s)
 - [OAuth 2.0 Patterns with Spring Cloud](https://developer.okta.com/blog/2020/08/14/spring-gateway-patterns)
 - [JWTs Suck as Session Tokens](https://developer.okta.com/blog/2017/08/17/why-jwts-suck-as-session-tokens)
+- [Mutual TLS Authentication (mTLS) De-Mystified](https://codeburst.io/mutual-tls-authentication-mtls-de-mystified-11fa2a52e9cf)
