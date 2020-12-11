@@ -220,3 +220,4 @@ Amazon Cognito enables you to save data locally on users' devices, allowing your
 - [Serverless Microservice Patterns for AWS](https://www.jeremydaly.com/serverless-microservice-patterns-for-aws/)
 - [Fn - Container-native serverless platform](https://fnproject.io)
 - [Don't get locked up into avoiding lock-in](https://martinfowler.com/articles/oss-lockin.html)
+- [Hybrid cloud](https://architectelevator.com/cloud/hybrid-cloud/)
