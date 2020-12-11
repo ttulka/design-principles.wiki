@@ -250,3 +250,4 @@ Saga belongs always to only one business capability.
 - [Finding your service boundaries](https://youtu.be/655zq4Sdu2w)
 - [All our aggregates are wrong](https://youtu.be/MotE7e30jGM)
 - [When to use Microservices](https://www.youtube.com/watch?v=GBTdnfD6s5Q)
+- [Deconstructing the CAP theorem](http://markburgess.org/blog_cap.html)
