@@ -251,3 +251,4 @@ Saga belongs always to only one business capability.
 - [All our aggregates are wrong](https://youtu.be/MotE7e30jGM)
 - [When to use Microservices](https://www.youtube.com/watch?v=GBTdnfD6s5Q)
 - [Deconstructing the CAP theorem](http://markburgess.org/blog_cap.html)
+- [Microservice Design IDEALS](https://www.infoq.com/articles/microservices-design-ideals/)
