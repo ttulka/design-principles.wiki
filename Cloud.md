@@ -221,3 +221,4 @@ Amazon Cognito enables you to save data locally on users' devices, allowing your
 - [Fn - Container-native serverless platform](https://fnproject.io)
 - [Don't get locked up into avoiding lock-in](https://martinfowler.com/articles/oss-lockin.html)
 - [Hybrid cloud](https://architectelevator.com/cloud/hybrid-cloud/)
+- [Building serverless SaaS on AWS](https://m.youtube.com/watch?v=egskuX3YYO4)
