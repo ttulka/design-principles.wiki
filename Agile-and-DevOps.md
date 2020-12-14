@@ -290,7 +290,10 @@ Agile teams don't have long backlog, but instead looks three or four Sprints ahe
 
 The problem isn’t that Scrum isn’t a software development framework, though it isn’t. The problem might be that you’re not using Agile Software Development values and principles, or agile software development techniques to build software inside Scrum.
 
+The biggest drawback of Scrum is its ignoring of individuals in the team. Scrum sees developers as resources, more developers better velocity, with no respect of individual skills and experience.
+
 **User Story** is an abbreviated description of a feature, told from the point of view of a user.
+- User stories shouldn't propose any solution (only requirements).
 - Refactoring, architecture, code cleanup are never a story.
 - A story is always something that the business values.
 - A beginning of the story. The job of design is to solve the riddle and to deliver an implementation commensurate with the answer.
