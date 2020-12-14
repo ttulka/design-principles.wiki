@@ -174,6 +174,8 @@ Saga belongs always to only one business capability.
 
 **Resiliency testing**: code testing, load testing, chaos testing.
 - Chaos testing is best provided as a service, and not implemented in various ad hoc manners across development teams.
+- Chaos engineering is a technique for finding failures before they happen.
+
 
 ## The Twelve Factors
 
