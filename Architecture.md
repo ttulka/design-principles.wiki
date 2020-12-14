@@ -138,6 +138,8 @@ Evolving a system in place is usually cheaper than replacing it with a new one.
 ## Abstraction 
 *All problems in computer science can be solved by another level of indirection, except for the problem of too many layers of indirection.* (David Wheeler)
 
+Abstraction must solve a problem, otherwise stay concrete.
+
 Stable purpose -> good abstraction -> cohesive implementations.
 - Purpose must be separated from requirements.
 - The more potentially-useful implementations an interface might have, the better is the interface.
