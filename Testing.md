@@ -51,6 +51,7 @@ If you have a robust testing practice, you needn't fear change - you can embrace
 - Unit of isolation is the test - tests mustn't impact each other and must be able to run in isolation. Don't mock component  (except very expensive resources) from the rest of the system.
 - Organize tests so that each test’s data is only visible to that test.
 - Readability matters. Duplication is okay, if it improves readability. 
+- A good test should stay inside itself, no references or trips into the environment.
 
 TDD rules imply an order to the tasks of programming:
 1. *Red* — write a little test that doesn’t work, perhaps doesn’t even compile at first
