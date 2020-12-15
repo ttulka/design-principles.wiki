@@ -67,6 +67,8 @@ Architecture consists of
 
 Software Architecture consists from **structure** (building blocks), **relations** (organizations) and **concepts** (decisions, principles).
 
+Good architecture makes the system easy to understand, easy to develop, easy to maintain, and easy to deploy. *[a]*
+
 - Architecture evolves with the time: *how it is* (documentation) --> *how it should be* (plan).
   - Architecture (design and implementation) is an iterative process.
 - Every decision is always made in a context.
@@ -343,6 +345,9 @@ Nothing concretes should be depended on.
 ### Stable Abstractions Principle (SAP)
 - Stable component should also be abstract so that its stability does not prevent it from being extended.
 - Unstable component should be concrete since it its instability allows the concrete code within it to be easily changed.
+
+Abstract components are very stable and, therefore, are ideal targets for less stable components to depend on.
+- Dependencies run in the direction of abstraction.
 
 ![Cohesion principles: tension diagram](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/CohesionPrinciplesTensionDiagram.jpg)
 
