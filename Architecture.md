@@ -280,19 +280,34 @@ The code structure should reflect the architectural intent.
 ![Clean Architecture: Web App](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/clean_architecture_web.jpg)
 
 ### Single Responsibility Principle (SRP)
-- A class should have only a single responsibility.
+
+Gather together those things that change at the same times and for the same reasons. Separate those things that change at different times and or for different reasons.
+
+- System structure is influenced by the social structure of the organization.
+- A module should be responsible to one, and only one, actor.
 - Only one reason for a change.
+- An actor refers to a group of people (one or more) who require the change.
+
+Cohesion is the force that binds together the code responsible to a single actor.
+- Separate code that supports different actors.
+- Classes and modules that are formed into a component must belong to a cohesive group.
+- Classes and modules that are grouped together into a component should be *released* together.
 
 This principle is about people. Changes can only originate from a single person, or rather, a single tightly coupled group of people representing a single narrowly defined business function.
+
+SRP doesn't mean that every module should do just one thing. 
 
 - **Common Closure Principle (CCP)**: A component should not have multiple reasons to change.
 
 ### Open-Closed Principle (OCP)
 - A software artifact should be open for extension but closed for modification.
+- Adding new code, rather than changing existing code.
 - If component A should be protected from changes in component B, then component B should depend on component A.
+  - Behavior of a software artifact ought to be extendible, without having to modify that artifact.
 
 ### Liskov Substitution Principle (LSP)
 - Objects in a program should be replaceable with instances of their sub-types without altering the correctness of that program.
+- There must be a contract obeyed by the involved parts.
 - Services of a derived class should require no more and promise no less than the corresponding services of a base class.
 
 ### Interface Segregation Principle (ISP)
@@ -302,12 +317,25 @@ This principle is about people. Changes can only originate from a single person,
 
 Any time a consumer depends on an abstraction where some of its members are unused, the ISP is violated.
 
+Dynamically typed languages create systems that are more flexible and less tightly coupled than statically typed languages.
+  - Because they don't have any interface declarations, all is inferred at runtime.
+
+It is harmful to depend on modules that contain more than you need.
+
 ### Dependency Inversion Principle (DIP)
 - Code (component) should depend only on interfaces or abstract classes.
 - The most flexible systems are those in which source code dependencies refer only to abstractions, not to concretions.
+- High-level policies should not depend on the code that implements low-level details. Rather, details should depend on policies.
 - Don't refer to, derive from volatile concrete classes.
 - Don't override concrete functions.
 - Never mention the name of anything concrete and volatile.
+
+Nothing concretes should be depended on.
+- Treating this idea as a rule is unrealistic, because software systems must depend on many concrete facilities (eg. `String` class in Java).
+- Ignore the stable background of operating system and platform facilities.
+  - Those concrete dependencies are very stable.
+  - It is the *volatile* concrete elements of our system that we want to avoid depending on.
+  - Interfaces are less volatile as a change in a concrete implementation doesn't correspond to a change in the interface (but the opposite is always true).
 
 ### Reuse/Release Equivalence Principle (REP)
 - Classes and modules that are grouped together into a component should be releasable together.
