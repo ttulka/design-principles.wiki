@@ -54,6 +54,7 @@ Excessive complexity is extremely unhealthy for people and companies.
 - Evolve your program toward the problem, not the other way around.
 - **You Ain’t ’Gonna Need It** (YAGNI) - any behavior we add defensively is potentially wasted effort.
 - Using design patterns doesn't automatically improve a system; it only does so if the design patterns fit. As with many ideas in software design, the notion that design patterns are good doesn't necessarily mean that more design patterns are better.
+- Of all the aspects of a software system, maintenance is the most costly. *[a]*
 
 ```
 +------------------+-------+---------+--------+----------+
