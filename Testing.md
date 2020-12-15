@@ -1,6 +1,7 @@
-*Program testing can be used to show the presence of bugs, but never to show their absence!* (Edsger Dijkstra)
-
 *Tests should be coupled to the behavior of code and decoupled from the structure of code.* (Kent Beck)
+
+*Program testing can be used to show the presence of bugs, but never to show their absence!* (Edsger Dijkstra)
+- Testing is the nature of scientific theories (vs. mathematical) - it's falsifiable but not provable.
 
 - [Properties of a valuable test](#properties-of-a-valuable-test)
 - [General TDD Cycle](#general-tdd-cycle)
