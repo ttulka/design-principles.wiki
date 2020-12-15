@@ -127,6 +127,8 @@ An important property of reuse is that the reusing part does not work without th
 You should not aim for reusability in the design of distributed systems like, e.g., going for reusable services. Reusability compromises loose functional coupling which is the prerequisite for robust, highly available and fast service designs.
 - Aiming for reusable microservices means deliberately crippling availability.
 
+Maintainability is more important than reusability. *[a]*
+
 **Usability** on the other hand is based on collaboration. The usable asset is not part of the solution you create to address a given problem.
 
 If the used asset does not work, your solution can still work – if you designed the collaboration correctly. An important aspect of a usability dependency between two assets is their functional independence. They fulfill independent tasks. It is not that one is needed for the other to fulfill its task. That would be reuse.
@@ -287,6 +289,7 @@ Imperative style technically can't be combined with declarative. Once you start 
 
 ## References 
 - Robert C. Martin: Clean Code
+- Robert C. Martin: Clean Architecture *[a]*
 - Neal Ford: Functional Thinking
 - https://pragprog.com/articles/tell-dont-ask
 - Jez Humble: Continuous Delivery
