@@ -368,7 +368,11 @@ Instead of creating a single system of record for any given concept, we should t
 ## Functional Architecture
 Separates business logic from side effects by pushing those side effects to the edges of a business operation.
 
-Maximizes the amount of code written on a purely functional (immutable) way, while minimizing code that deals with side effects. Immutable means unchangeable: once an  object is created, its state can't be modified. This is on contrast to a mutable object, which can be modified after been created.
+Maximizes the amount of code written on a purely functional (immutable) way, while minimizing code that deals with side effects. 
+
+Immutable means unchangeable: once an object is created, its state can't be modified. This is in contrast to a mutable object, which can be modified after been created.
+
+All race conditions, deadlock conditions, and concurrent update problems are due to mutable variables. *[a]*
 
 The separation between business logic and side effects is done by segregating two types of code:
 1. Code that makes a decision
@@ -479,10 +483,10 @@ While continuous improvement is a good thing, it is not sufficient if you actual
 
 Quality ought to contain a notion of value, not merely efficiency. That’s a difference between efficiency and effectiveness. Quality ought to be directed at effectiveness.
 
-The difference between efficiency and effectiveness is a difference between knowledge and wisdom, and unfortunately we don’t have enough wisdom to go around. Until managers take into account the systemic nature of their organizations, most of their efforts to improve their performance are doomed to failure.
+The difference between efficiency and effectiveness is a difference between knowledge and wisdom, and unfortunately, we don’t have enough wisdom to go around. Until managers take into account the systemic nature of their organizations, most of their efforts to improve their performance are doomed to failure.
 
 ## References 
-- Robert C. Martin: Clean Architecture
+- Robert C. Martin: Clean Architecture *[a]*
 - Robert C. Martin: Clean Code
 - Mark Seemann: Dependency Injection in .NET
 - http://alistair.cockburn.us/Hexagonal+architecture
