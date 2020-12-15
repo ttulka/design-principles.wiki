@@ -3,6 +3,8 @@
 *Program testing can be used to show the presence of bugs, but never to show their absence!* (Edsger Dijkstra)
 - Testing is the nature of scientific theories (vs. mathematical) - it's falsifiable but not provable.
 
+## Table of contents
+
 - [Properties of a valuable test](#properties-of-a-valuable-test)
 - [General TDD Cycle](#general-tdd-cycle)
 - [Agile Testing Principles](#agile-testing-principles)
