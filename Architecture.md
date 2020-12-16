@@ -297,7 +297,9 @@ Cohesion is the force that binds together the code responsible to a single actor
 
 This principle is about people. Changes can only originate from a single person, or rather, a single tightly coupled group of people representing a single narrowly defined business function.
 
-SRP doesn't mean that every module should do just one thing. 
+The SRP tells us where to draw our boundaries.
+
+The SRP doesn't mean that every module should do just one thing. 
 
 - **Common Closure Principle (CCP)**: A component should not have multiple reasons to change.
 
