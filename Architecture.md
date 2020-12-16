@@ -77,18 +77,18 @@ Good architecture makes the system easy to understand, easy to develop, easy to 
 - Design APIs so, that they can stay untouched forever.
 - Prefer to introduce a new endpoint over changing (and breaking) an existing one.
 - Be conservative in what you do, be liberal in what you accept from others. (Postel's Law)
-  - Makes the system more robust, but less precise and more complex (breaks separation of concerns). 
+  - Makes the system more robust, but less precise and more complex (breaks the separation of concerns). 
 - Use consumer-driven contracts.
-- For legacy systems without unit tests first write acceptance tests and then start refactoring with unit tests.
+- For legacy systems without unit tests first, write acceptance tests and then start refactoring with unit tests.
 - *Strangler pattern:* capture and intercept calls to the old system and decide to route either to the legacy or new code.
-- *Partial boundary* is to do all the work necessart to create independently compilable and deployable components, and then simply keep them together in the same component.
-- Passing database rows and tables around the system as object couples the use-cases, business rules and even the UI to the relational structure of the data.
-- Performance is an architectural concern.
-- There is no such thing as an object relational mapper (ORM). Reason is simple: Object are not data structures. At least, they are not data structures from their users' point of view. The users of an object cannot see the data, sunce it is all private. Those users see only the public methods of that object. So, from the user's point of view, an object is simply a set of operations.
+- *Partial boundary* is to do all the work necessary to create independently compilable and deployable components, and then simply keep them together in the same component.
+- Passing database rows and tables around the system as objects couples the use-cases, business rules, and even the UI to the relational structure of the data.
+- Performance *is* an architectural concern that can be entirely encapsulated and separated from the business rules.
+- There is no such thing as an object-relational mapper (ORM). The reason is simple: Objects are not data structures. At least, they are not data structures from their users' point of view. The users of an object cannot see the data, since it is all private. Those users see only the public methods of that object. So, from the user's point of view, an object is simply a set of operations.
 - The devil is the implementation details, and it's really easy to fall at the last hurdle if you don't give that some thought, too.
-- When faced two or more options which are delivering roughly the same value, choose the one that makes future changes easier.
+- When facing two or more options that are delivering roughly the same value, choose the one that makes future changes easier.
 - Think about up-front design as being about creating a _starting point_ and _setting a direction_ for the team, rather than creating a plan that needs to be followed.
-- The more experience you have in the application domain and with software development, in general, the more likely your are to make good predictions about future changes. That's why it's typically difficult to get the design right immediately when starting a project.
+- The more experience you have in the application domain and with software development, in general, the more likely you are to make good predictions about future changes. That's why it's typically difficult to get the design right immediately when starting a project.
 - Software architecture is about putting some boundaries in place, inside which you can build software using whatever xDD and agile practices you like.
 - *Agile architecture*:
   - Architecture is an ongoing activity.
@@ -99,14 +99,14 @@ Good architecture makes the system easy to understand, easy to develop, easy to 
 
 **Module** is a unit of deployment.
 
-**Service** is an organization of ownership; can be built, deployed and run independently; autonomous, owns all its data, owns it communication contact.
+**Service** is an organization of ownership; can be built, deployed, and run independently; autonomous owns all its data, owns its communication contact.
 
 **Layer** is an organization of code; interface -> logic -> resources.
 
 **Tier** is a runtime organization (e.g. gateway tier, backend tier, storage tier).
 
 ## Architectural Drivers
-- Each of our decisions are made in a given context.
+- Each of our decisions is made in a given context.
     - The same decision made in one context can bring great results, while in another it can cause devastating failure.
 
 Architectural drivers are formally defined as the set of requirements that have significant influence over your architecture.
@@ -130,14 +130,14 @@ Software, on the other hand, doesn't have health inspectors. It has kitchen staf
 Generally, you can either convince decision makers that cleaning the kitchen is more profitable in the long run or you can dust off your resume and get out before it burns down.
 
 ## API Design
-- API should take a form of use-cases.
+- API should take the form of use-cases.
 - When in doubt leave it out - You can always add, but you can never remove.
 - Implementation should not impact API.
 - Don't let implementation details “leak” into API.
 
-There's a rule of thumb to determine whether a class leaks its implementation details: If the number of operation the client has to invoke to achieve a single goal is greater than one. *Ideally, any individual goal should be achieved with a single operation.*
+There's a rule of thumb to determine whether a class leaks its implementation details: If the number of operations the client has to invoke to achieve a single goal is greater than one. *Ideally, any individual goal should be achieved with a single operation.*
 
-Removing things is often more difficult than building them to begin with because existing users are often using the system beyond its original design.
+Removing things is often more difficult than building them, to begin with because existing users are often using the system beyond its original design.
 
 Evolving a system in place is usually cheaper than replacing it with a new one.
 
@@ -159,22 +159,22 @@ Stable purpose -> good abstraction -> cohesive implementations.
     - Requirements change and grow.
     - Focused, cohesive.
 
-Coupling at the endpoints (Application main, REST controllers) is fine, because nothing usually depends on them. 
+Coupling at the endpoints (Application main, REST controllers) is fine because nothing usually depends on them. 
 
 An excessive number of layers of indirection negatively affects the ability to reason about the code. Having as few layers of indirection as possible is necessary. In most backend systems only three are enough: 
 1. Domain model
 2. Application service layer (controllers)
 3. Infrastructure
 
-Interfaces with a single implementation are not abstraction and don't provide loose coupling any more than concrete classes. Trying to anticipate future implementations violates the YAGNI principle.
+Interfaces with a single implementation are not abstractions and don't provide loose coupling any more than concrete classes. Trying to anticipate future implementations violates the YAGNI principle.
 - Use such interfaces only for unmanaged dependencies,
 - use concrete classes for managed dependencies.
 
-With an interface you can remove a circular dependency at compile time, but at runtime. The cognitive load required to understand the code doesn't become any smaller.
+With an interface, you can remove a circular dependency at compile time, but at runtime. The cognitive load required to understand the code doesn't become any smaller.
 
-Introducing an interface doesn't solve cyclically coupled classes, it only camouflages the problem. The compilation static dependencies are now move to the runtime.
+Introducing an interface doesn't solve cyclically coupled classes, it only camouflages the problem. The compilation static dependencies are now moved to the runtime.
 
-Solving cycles is only possible on the basis of criteria that grow out of the system's architecture and its domain. If a system has cycles, it is because the task of the classes involved are not clearly defined.
+Solving cycles is only possible on the basis of criteria that grow out of the system's architecture and its domain. If a system has cycles, it is because the task of the classes involved is not clearly defined.
 
 **Abstract classes vs. interfaces** - Abstract classes can easily be abused as *base classes*. Base classes can easily turn into ever-changing, ever-growing God Objects.
 
@@ -188,15 +188,15 @@ Solving cycles is only possible on the basis of criteria that grow out of the sy
 **Dependency Inversion Principle** prescribes *what* we would like to accomplish, and DI states *how* we would like to accomplish it.
 - The principle doesn't describe how a consumer should get ahold of its dependencies.
 
-Constructor shouldn't do anything else but injecting dependencies. Keep the constructor free of any other logic to prevent it from any work on dependencies. The Single Responsibility Principle implies that members should do only one thing - constructor injects dependencies and is free of other concerns. 
+Constructors shouldn't do anything else but injecting dependencies. Keep the constructor free of any other logic to prevent it from any work on dependencies. The Single Responsibility Principle implies that members should do only one thing - the constructor injects dependencies and is free of other concerns. 
 
-Only the Application should rely on configuration files. Other parts, such as factories, shouldn't request values from a configuration files but, instead, shoud be configurable by their callers.
+Only the Application should rely on configuration files. Other parts, such as factories, shouldn't request values from a configuration file but, instead, should be configurable by their callers.
 
 ## Common Architectural Approaches
 All the following approaches are syntactically identical - Java packages become irrelevant if all of the types are marked as public. So it's important not to use the `public` keyword as default and make public only those classes which are a part of the API - the devil is the implementation details.
 
 - Choose the domain-oriented division of a system as the most important criterion for the packet or artifact structure within the system.
-- Disassemble domain-oriented units that belongs together.
+- Disassemble domain-oriented units that belong together.
 - One public interface and one implementation project cover everything.
 
 ### Package by layer
@@ -204,12 +204,12 @@ Organize code based upon what the code does from a **technical perspective**. Ho
 
 ![Package by layer](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Package-by-layer.png)
 
-- Changes to a layred architecture usually results in changes across all layers.
-- Does't screams anything about the business domain.
-- With the software grow in scale and complexity three large buckets of code isn't sufficient.
-- In a layered architecture it easily happends that domain logic is scattered throught the layers.
+- Changes to a layered architecture usually results in changes across all layers.
+- Doesn't screams anything about the business domain.
+- As the software grows in scale and complexity three large buckets of code aren't sufficient.
+- In a layered architecture it easily happends that domain logic is scattered through the layers.
     - Often leads to very broad services that serve multiple use-cases.
-- Better to have a highly-specialized narrow domain services that each serve a single use-case.
+- Better to have highly-specialized narrow domain services that each serve a single use-case.
     - Eg. instead of searching for the user registration use-case in the `UserService`, we'd just open up the `RegisterUserService` etc.
 
 ### Package by feature
@@ -218,25 +218,25 @@ Organize code based upon what the code does from a **functional perspective**. V
 ![Package by feature](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Package-by-feature.png)
 
 - Top-level organization screams something about the business domain.
-- Higher cohesion, lower coupling, easier to find related code (all sitting in a single package rather then being spread out).
-- Promlematic when a feature needs functionality of another (Customer needs Order etc.).
+- Higher cohesion, lower coupling, easier to find related code (all sitting in a single package rather than being spread out).
+- Problematic when a feature needs the functionality of another (Customer needs Order etc.).
 
 ### Ports and adapters 
-Variations are _Hexagonal_, _Clean_ or _Onion_ architectures.
+Variations are _Hexagonal_, _Clean_, or _Onion_ architectures.
 
 Keep **domain** (business) related code separate from **technical details**.
 - Because business and technical requirements have different life-cycles.
 
 ![Ports and adapters](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters.png)
 
-- The "inside" is technology agnostic, and is often described in terms of a ubiquitous language.
+- The "inside" is technology agnostic and is often described in terms of a ubiquitous language.
 - The "outside" is technology specific (database, frameworks, third-parties, ...).
 - The "outside" depends on the "inside" - never the other way around.
 
 ![Ports and adapters - in-outside](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters_in-outside.png)
 
 - May end up creating a lot of adapting and abstracting code, which is not really necessary.
-- It's still possible, but mostly undesirable, to bypass the business logic layer to skip around adjacent neigbors (like calling the repository direct from the controller) - _relaxed layered architecture_.
+- It's still possible, but mostly undesirable, to bypass the business logic layer to skip around adjacent neighbors (like calling the repository directly from the controller) - _relaxed layered architecture_.
 
 Clean Architecture comes at a cost. Since the domain layer is completely decoupled from the outer layers like persistence and UI, we have to maintain a model of our application's entities in each of the layers.
 - We have to translate between both representations when the domain layer sends and receives data to and from the other outer layer (eg. persistence). 
@@ -246,7 +246,7 @@ Renaming eg. `AccountService` to `SendMoneyService` to narrow its responsibiliti
 ### Package by component
 Organize code based by bundling **together everything related** to a component.
 
-- Hybrid approach to package by layer and package by feature.
+- Hybrid approach to the package by layer and package by feature.
 - Component here is a grouping of related functionality behind an interface, which resides inside an execution environment like an application. System > Container (eg. webapp) > Component (eg. service) > Code element (eg. class).
 - Separates visual things (UI, web, ...) from the non-visible functionality.
 
@@ -260,12 +260,12 @@ The code structure should reflect the architectural intent.
 
 ![Clean Architecture](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/CleanArchitecture.png)
 
-- A service must get what it needs; example: by image processing must get the image as file or inputstream, not only an id to get the file via a service in a higher layer -> violate clean architecture layers.
+- A service must get what it needs; for example, image processing must get the image as a file or inputstream, not only an id to get the file via a service in a higher layer -> violate clean architecture layers.
 - A workaround as a decoupled component, to be removed easily in one step.
 - Application must not be aware of the logging implementation, should talk only to an abstraction (like `commons-logging`).
-- Software architects are the best programmers, and they continue to take programming tasks.
+- Software architects are the best programmers, and they continue to take on programming tasks.
 - Source code dependencies must point only inward, toward higher-level policies. The name of something declared in an outer circle must not be mentioned by the code in an inner circle.
-- Definition of the data structure is on the calling side if the boundary. Data passed across a boundary is always in the form most convenient for the inner circle.
+- Definition of the data structure is on the calling side of the boundary. Data passed across a boundary is always in the form most convenient for the inner circle.
 - Entity is pure business and *nothing* else.
 - Use-cases depend on Entities; Entities do not depend on Use-cases.
 - Use-case describes *application-specific* business rules as opposed to the Critical Business Rules within the Entities.
@@ -277,13 +277,13 @@ The code structure should reflect the architectural intent.
 - In the *Main component* the dependencies should be injected by a dependency injection framework. Then, Main should distribute those dependencies normally, without using the framework.
 - You can use a framework - just don't couple to it.
 - To keep the rest of the application clean, we need an outside component that takes care of the wiring.
-    - This component has to know all the moving parts to assemble them to a working application (eg. Spring's `@Configuration`).
+    - This component has to know all the moving parts to assemble them into a working application (eg. Spring's `@Configuration`).
 
 ![Clean Architecture: Web App](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/clean_architecture_web.jpg)
 
 ### Single Responsibility Principle (SRP)
 
-Gather together those things that change at the same times and for the same reasons. Separate those things that change at different times and or for different reasons.
+Gather together those things that change at the same time and for the same reasons. Separate those things that change at different times and or for different reasons.
 
 - System structure is influenced by the social structure of the organization.
 - A module should be responsible to one, and only one, actor.
@@ -310,7 +310,7 @@ The SRP doesn't mean that every module should do just one thing.
   - Behavior of a software artifact ought to be extendible, without having to modify that artifact.
 
 ### Liskov Substitution Principle (LSP)
-- Objects in a program should be replaceable with instances of their sub-types without altering the correctness of that program.
+- Objects in a program should be replaceable with instances of their subtypes without altering the correctness of that program.
 - There must be a contract obeyed by the involved parts.
 - Services of a derived class should require no more and promise no less than the corresponding services of a base class.
 
@@ -336,7 +336,7 @@ It is harmful to depend on modules that contain more than you need.
 
 Nothing concretes should be depended on.
 - Treating this idea as a rule is unrealistic, because software systems must depend on many concrete facilities (eg. `String` class in Java).
-- Ignore the stable background of operating system and platform facilities.
+- Ignore the stable background of the operating system and platform facilities.
   - Those concrete dependencies are very stable.
   - It is the *volatile* concrete elements of our system that we want to avoid depending on.
   - Interfaces are less volatile as a change in a concrete implementation doesn't correspond to a change in the interface (but the opposite is always true).
@@ -366,7 +366,7 @@ Abstract components are very stable and, therefore, are ideal targets for less s
 - Cloud is a kind of deployment, must be decoupled.
 - Only the app self should know how it could be installed/updated/removed.
 - In build descriptor (`pom.xml`) mustn't be anything build-not-specific (no IDE configs etc.).
-- Think of a service in Java as a set of abstract classes in one or more JAR files. Think of each new feature or feature extension as another JAR file that contains classes that extend the abstract classes in the first JAR files.
+- Think of service in Java as a set of abstract classes in one or more JAR files. Think of each new feature or feature extension as another JAR file that contains classes that extend the abstract classes in the first JAR files.
 - Think of the tests as the outermost circle in the architecture. Nothing within the system depends on the tests, and the tests always depend inward on the components of the system.
 
 ### EJB and tightly coupling to the application "container"
@@ -376,12 +376,13 @@ The hard part is getting all parts of the enterprise to agree on what those conc
 - Because of this coupling to the heavyweight container, isolated unit testing is difficult. It is necessary to mock out the container, which is hard, or waste a lot of time deploying EJBs and tests to a real server. 
 - Reuse outside of the EJB architecture is effectively impossible, due to the tight coupling.
 - Even object-oriented programming is undermined. One bean cannot inherit from another bean.
-- Across an organization there are several definition of every concept term (eg. Product, Consumer, ...).
+- Across an organization, there are several definitions of every concept term (eg. Product, Consumer, ...).
 
 Instead of creating a single system of record for any given concept, we should think in terms of federated zones of authority. We allow different systems to own their own data, but we emphasize interchange via common formats and representations.
 
 ## Big Ball of Mud
-*Big Ball of Mud* is haphazardly structured, sprawling, sloppy, duct-tape and bailing wire, spaghetti code jungle.
+
+*Big Ball of Mud* is haphazardly structured, sprawling, sloppy, duct-tape and baling wire, spaghetti code jungle.
 
 **Complexity:** One reason for a muddled architecture is that software often reflects the inherent complexity of the application domain.
 **Change:** may cut directly across the grain of fundamental architectural decisions made in the light of the certainty that these new contingencies could never arise.
@@ -391,7 +392,7 @@ Instead of creating a single system of record for any given concept, we should t
 **Throwaway code (Quick Hack)** - You need an immediate fix for a small problem, or a quick prototype or proof of concept,
 - Produce, by any means available, simple, expedient, disposable code that adequately addresses just the problem at-hand.
 
-**Keep it working** - Maintenance needs have accumulated, but an overhaul is unwise, since you might break the system.
+**Keep it working** - Maintenance needs have accumulated, but an overhaul is unwise since you might break the system.
 - Do what it takes to maintain the software and keep it going. 
 
 **Shearing layers** - Different artifacts change at different rates.
@@ -403,7 +404,7 @@ Instead of creating a single system of record for any given concept, we should t
 ## Functional Architecture
 Separates business logic from side effects by pushing those side effects to the edges of a business operation.
 
-Maximizes the amount of code written on a purely functional (immutable) way, while minimizing code that deals with side effects. 
+Maximizes the amount of code written in a purely functional (immutable) way, while minimizing code that deals with side effects. 
 
 Immutable means unchangeable: once an object is created, its state can't be modified. This is in contrast to a mutable object, which can be modified after been created.
 
@@ -416,47 +417,47 @@ The separation between business logic and side effects is done by segregating tw
 *OOP makes code understandable by encapsulating moving parts, FP makes code understandable by minimizing moving parts.* (Michael Feathers)
 
 ## Role of the Software Architect
-- Understand and analyse requirements and constraints,
+- Understand and analyze requirements and constraints,
 - design structures and relations
 - define cross-cutting concepts,
 - communicate architecture,
 - evaluate architecture,
-- check integrity and help with implementation.
+- check the integrity and help with implementation.
 
 In detail:
 - Write architecture documentation,
-- search an adequate, not perfect solution,
+- search for an adequate, not perfect solution,
 - define acceptance of the architecture (set constrains),
 - moderate and coordinate at the boundaries (external interfaces),
-- collect and analyse feedback,
+- collect and analyze feedback,
 - choose members of the team,
 - choose tools and technologies,
 - make technical decisions,
-- analyse risks and escalates.
+- analyze risks and escalates.
 
-An architect speaks the language of the partner (different language for developers or project managers).
+An architect speaks the language of the partner (a different language for developers or project managers).
 
-Architects don't have to make all decisions by themselves, but they **decide who decide**.
-- For example, if a interface design will be consumer- or provider-driven.
+Architects don't have to make all decisions by themselves, but they **decide who decides**.
+- For example, if an interface design will be consumer- or provider-driven.
 
 ### Team and Architects
 1. Hierarchical model
-  - Architect makes decision outside of the team.
-  - Applicable on outsourcing.
+  - Architect makes decisions outside of the team.
+  - Applicable to outsourcing.
 2. As a team member
-  - Architect could still be a bottelneck.
+  - Architect could still be a bottleneck.
 3. Multiple architect roles in the team
   - Responsibility of the architecture is shared, or
-  - team members are responsible for different parts of architecture.
+  - team members are responsible for different parts of the architecture.
 4. Implicit architect
   - Emergent, democratic.
   - Could be ineffective and chaotic.
 
 ### Managers and Architects
 Architects
-- advice the managers about risks.
+- advise the managers about risks.
 Managers
-- manages risks,
+- manage risks,
 - consult risks with architects.
 
 #### Project vs Product Goals
@@ -484,14 +485,14 @@ Everything you know, and everything everyone knows, is only a model.
 
 A system is more than the sum of its parts. I may exhibit adaptive, dynamic, goal-seeking, self-preserving, and sometimes evolutionary behavior.
 - Systems can be nested within systems. Therefore, there can be purposes within purposes.
-- Keeping sub-purposes and overall system purposes in harmony is an essential function of sucessful systems.
+- Keeping sub-purposes and overall system purposes in harmony is an essential function of successful systems.
 - A change in purpose changes a system profoundly, even if every element and interconnection remains the same.
 
 The essential or defining properties of any system are properties of the whole which none of its parts have. Therefore, when a system is taken apart it loses its essential properties. A system is not the sum of the behavior of its parts, it’s a product of their interactions.
 
 If we have a system of improvement that's directed at improving the parts taken separately you can be absolutely sure that the performance of the whole will not be improved. The performance of a system depends on how the parts fit, not how they act taken separately.
 
-Systems need to be managed not only for productivity or stability, they also need to be managed for **resilience** - the ability to recover from perturbation, the ability to restore or repair themselves.
+Systems need to be managed not only for productivity or stability, but they also need to be managed for **resilience** - the ability to recover from perturbation, the ability to restore or repair themselves.
 
 System **structure** is the source of system behavior. System behavior reveals itself as a series of events over time.
 - Structure is the key to understanding not just *what* is happening, but *why*.
@@ -499,7 +500,7 @@ System **structure** is the source of system behavior. System behavior reveals i
 
 Systems often have the property of **self-organization** - the ability to structure themselves, to create new structures, to learn, diversify, and complexify. Even complex forms of self-organization may arise from relatively simple organizing rules - or may not.
 
-**Hierarchical** systems evolve from the bottom up. The purpose of the upper layers of the hierarchy is to server the purposes of the lower layers.
+**Hierarchical** systems evolve from the bottom up. The purpose of the upper layers of the hierarchy is to serve the purposes of the lower layers.
 - The original purpose of a hierarchy is always to help its originating subsystems do their jobs better.
 
 Disorderly, mixed-up borders are sources of diversity and creativity.
