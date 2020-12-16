@@ -201,6 +201,8 @@ An end-to-end test verifies that a system meets external requirements and achiev
 - Make tests data-independent.
 - Testing your user interface doesn't have to be done in an end-to-end fashion.
 
+*Don't depend on volatile things.* GUIs are volatile. Therefore, tests suites that operate the system through the GUI must be fragile.
+
 ### Acceptance Testing (given-when-then)
 Acceptance tests are executable specifications of the behavior of the software being developed. They should verify that your application delivers value to its users.
 
