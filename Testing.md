@@ -46,12 +46,15 @@ If you have a robust testing practice, you needn't fear change - you can embrace
 
 - Test only APIs never couple the test with the implementation.
 - API defines the unit for a unit test.
-- Testing is a cross-functional activity that involves the whole team, and should be done continuously from the beginning of the project.
+- Tests are very detailed and concrete; and they always depend inward towards the code being tested.
+- You can think of tests as the outermost circle in the architecture.
+- Nothing within the system depends on the tests, and the tests always depend inward on the components of the system.
+- Testing is a cross-functional activity that involves the whole team and should be done continuously from the beginning of the project.
 - A good automated test suite should give you the confidence necessary to perform refactorings and even rearchitecting of your application knowing that if the tests pass, your application’s behavior really hasn’t been affected.
 - Unit tests, component tests, and deployment tests are written and maintained exclusively by developers.
 - Test the code that you change.
 - The ideal test should be atomic. Having atomic tests means that the order in which they execute does not matter, eliminating a major cause of hard-to-track bugs.
-- Unit of isolation is the test - tests mustn't impact each other and must be able to run in isolation. Don't mock component  (except very expensive resources) from the rest of the system.
+- Unit of isolation is the test - tests mustn't impact each other and must be able to run in isolation. Don't mock components (except very expensive resources) from the rest of the system.
 - Organize tests so that each test’s data is only visible to that test.
 - Readability matters. Duplication is okay, if it improves readability. 
 - A good test should stay inside itself, no references or trips into the environment.
