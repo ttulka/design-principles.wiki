@@ -90,6 +90,7 @@ Good architecture makes the system easy to understand, easy to develop, easy to 
 - Think about up-front design as being about creating a _starting point_ and _setting a direction_ for the team, rather than creating a plan that needs to be followed.
 - The more experience you have in the application domain and with software development, in general, the more likely you are to make good predictions about future changes. That's why it's typically difficult to get the design right immediately when starting a project.
 - Software architecture is about putting some boundaries in place, inside which you can build software using whatever xDD and agile practices you like.
+- New technologies with old practices will result in anti-patterns.
 - *Agile architecture*:
   - Architecture is an ongoing activity.
   - Make changes reversible  (eg. DB migrations).
