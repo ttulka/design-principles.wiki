@@ -327,7 +327,7 @@ Dynamically typed languages create systems that are more flexible and less tight
 
 It is harmful to depend on modules that contain more than you need.
 
-Stop saying "what is this thing?" but rather "what can you do with it?" That leads us toward segregated interfaces.
+Stop saying "what is this thing?" but rather "what can you do with it?" That leads us toward segregated interfaces. [ref](https://www.michaelnygard.com/blog/2016/07/wittgenstein-and-design)
 
 ### Dependency Inversion Principle (DIP)
 - Code (component) should depend only on interfaces or abstract classes.
