@@ -382,3 +382,5 @@ The problem domain and the solution domain need to share a common vocabulary for
 - [Domain, Subdomain, Bounded Context, Problem/Solution Space in DDD](https://medium.com/nick-tune-tech-strategy-blog/domains-subdomain-problem-solution-space-in-ddd-clearly-defined-e0b49c7b586c)
 - [Core Domain Patterns](https://medium.com/nick-tune-tech-strategy-blog/core-domain-patterns-941f89446af5)
 - https://github.com/ddd-crew
+
+![DDD on a page](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/ddd-on-a-page.jpg)
