@@ -186,13 +186,26 @@ https://auth.server.com/authorize?
   state=foo
 ```
 
-Authorization server return an access token and ID token
+Authorization server returns an access token and ID token
 ```json
 {
   "access_token": "qwerty123456",
   "id_token": "eqyW4a57ds...",
   "expires_in": 3920,
   "token_type": "Bearer"
+}
+```
+
+Calling the userinfo endpoint
+```
+GET https://auth.server.com/userinfo
+Authorization: Bearer qwerty123456
+
+200 OK 
+{
+  "sub": "your@mail.com",
+  "name": "Homer Simpson",
+  "profile_picture": "..."
 }
 ```
 
