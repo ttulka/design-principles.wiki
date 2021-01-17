@@ -61,6 +61,50 @@ Desined only for authorization.
 
 Components use direct (**back channel**) and indirect (**front channel**) HTTP to communicate with each other.
 
+#### Authorization Code Flow
+
+Best used by server-side apps where the source code isn't publicly exposed, because the request that exchanges the authorization code for a token requires a client secret, which has to be stored in your client.
+
+The server-side app requires an end user, however, because it relies on interaction with the end user's web browser, which redirects the user and then receives the authorization code.
+
+![Authorization Code Flow](https://developer.okta.com/img/oauth_auth_code_flow.png)
+
+#### Authorization Code Flow with PKCE 
+
+For web/native/mobile applications, the client secret can't be stored in the application because it could easily be exposed.
+
+Therefore native apps should make use of Proof Key for Code Exchange (PKCE), which acts like a secret but isn't hard-coded, to keep the Authorization Code flow secure.
+
+PKCE is an extension to the regular Authorization Code flow, so the flow is very similar, except that PKCE elements are included at various steps in the flow.
+
+The PKCE-enhanced Authorization Code flow requires your application to generate a cryptographically random key called a "code verifier". A "code challenge" is then created from the verifier, and this challenge is passed along with the request for the authorization code.
+
+When the authorization code is sent in the access token request, the code verifier is sent as part of the request. The authorization server recomputes the challenge from the verifier using an agreed-upon hash algorithm and then compares that. If the two code challenges and verifier match, then it knows that both requests were sent by the same client.
+
+![Authorization Code Flow with PKCE](https://developer.okta.com/img/oauth_auth_code_flow_pkce.png)
+
+#### Implicit Flow 
+
+The Implicit flow is intended for applications where the confidentiality of the client secret can't be guaranteed.
+
+In this flow, the client doesn't make a request to the `/token` endpoint, but instead receives the access token directly from the `/authorize` endpoint. 
+
+The client must be capable of interacting with the resource owner's user agent and also capable of receiving incoming requests (through redirection) from the authorization server.
+
+Because it is intended for less-trusted clients, the Implicit flow doesn't support refresh tokens.
+
+![Implicit Flow](https://developer.okta.com/img/oauth_implicit_flow.png)
+
+### Resource Owner Password Flow
+
+Intended for use cases where you control both the client application and the resource that it is interacting with. 
+
+It requires that the client can store a client secret and can be trusted with the resource owner's credentials, and so is most commonly found in clients made for online services, like the Facebook client applications that interact with the Facebook service.
+
+It doesn't require redirects like the Authorization Code or Implicit flows, and involves a single authenticated call to the /token endpoint.
+
+![Resource Owner Password Flow](https://developer.okta.com/img/oauth_password_flow.png)
+
 ## OpenID Connect
 
 A thin layer that sits on top of OAuth 2.0 that adds functionality around login and profile information.
