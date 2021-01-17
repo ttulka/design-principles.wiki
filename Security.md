@@ -234,3 +234,4 @@ Authorization: Bearer qwerty123456
 - [OAuth 2.0 and OpenID Connect Overview](https://developer.okta.com/docs/concepts/oauth-openid/)
 - https://oauthdebugger.com
 - https://oidcdebugger.com
+- https://jwt.io
