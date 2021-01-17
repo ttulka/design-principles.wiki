@@ -48,6 +48,8 @@ Desined only for authorization.
 
 ### OAuth Flow
 
+Components use direct **back channel** (highly secure, like HTTP communication between servers) and indirect **front channel** (less secure, like a web browser) HTTP to communicate with each other.
+
 1. The Client redirects your browser to the Authorization Server and includes the Client ID, Redirect URI, Response Type, and Scopes.
 2. The Authorization Server verifies who you are and prompts a login if necessary.
 3. The Authorization Server then presents your a request form based on Scopes requested by the Client to grant or deny the permission.
@@ -59,7 +61,48 @@ Desined only for authorization.
 
 ![OAuth 2 in Twitter](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/oauth-in-twitter.png)
 
-Components use direct **back channel** (highly secure, like HTTP communication between servers) and indirect **front channel** (less secure, like a web browser) HTTP to communicate with each other.
+1. Starting the flow
+```
+https://auth.server.com/authorize?
+  client_id=abc123&
+  redirect_uri=https://client.com/callback&
+  scope=profile&
+  response_type=code&
+  state=foo
+```
+
+2. Calling back
+```
+https://client.com/callback?
+  code=xyz123&
+  state=foo
+```
+
+3. Exchange code for an access token
+```
+POST https://auth.server.com/token
+Content-Type: application/x-www-form-urlencoded
+
+code=xyz123&
+client_id=abc123&
+client_secret=secret123&
+grant_type=authorization_code
+```
+
+4. Authorization server return an access token
+```json
+{
+  "access_token": "qwerty123456",
+  "expires_in": 3920,
+  "token_type": "Bearer"
+}
+```
+
+5. Client uses the access token
+```
+GET http://my.resource.com/something
+Authorization: Bearer qwerty123456
+```
 
 ### Authorization Code Flow
 
