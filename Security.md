@@ -61,7 +61,7 @@ Desined only for authorization.
 
 Components use direct (**back channel**) and indirect (**front channel**) HTTP to communicate with each other.
 
-#### Authorization Code Flow
+### Authorization Code Flow
 
 Best used by server-side apps where the source code isn't publicly exposed, because the request that exchanges the authorization code for a token requires a client secret, which has to be stored in your client.
 
@@ -69,7 +69,7 @@ The server-side app requires an end user, however, because it relies on interact
 
 ![Authorization Code Flow](https://developer.okta.com/img/oauth_auth_code_flow.png)
 
-#### Authorization Code Flow with PKCE 
+### Authorization Code Flow with PKCE 
 
 For web/native/mobile applications, the client secret can't be stored in the application because it could easily be exposed.
 
@@ -83,7 +83,7 @@ When the authorization code is sent in the access token request, the code verifi
 
 ![Authorization Code Flow with PKCE](https://developer.okta.com/img/oauth_auth_code_flow_pkce.png)
 
-#### Implicit Flow 
+### Implicit Flow 
 
 The Implicit flow is intended for applications where the confidentiality of the client secret can't be guaranteed.
 
