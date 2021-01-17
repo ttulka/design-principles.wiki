@@ -181,7 +181,7 @@ Starting the flow with `openid` scope
 https://auth.server.com/authorize?
   client_id=abc123&
   redirect_uri=https://client.com/callback&
-  scope=**openid** profile&
+  scope=openid profile&
   response_type=code&
   state=foo
 ```
