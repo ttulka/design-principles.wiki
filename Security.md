@@ -59,7 +59,7 @@ Desined only for authorization.
 
 ![OAuth 2 in Twitter](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/oauth-in-twitter.png)
 
-Components use direct (**back channel**) and indirect (**front channel**) HTTP to communicate with each other.
+Components use direct **back channel** (highly secure) and indirect **front channel** (less secure) HTTP to communicate with each other.
 
 ### Authorization Code Flow
 
