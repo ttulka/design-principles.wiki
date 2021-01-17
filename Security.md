@@ -106,6 +106,8 @@ Authorization: Bearer qwerty123456
 
 ### Authorization Code Flow
 
+Front channel + back channel
+
 Best used by server-side apps where the source code isn't publicly exposed (like a hard-coded password in a JavaScript file), because the request that exchanges the authorization code for a token requires a client secret, which has to be stored in your client.
 
 The server-side app requires an end user, however, because it relies on interaction with the end user's web browser, which redirects the user and then receives the authorization code.
@@ -130,7 +132,9 @@ When the authorization code is sent in the access token request, the code verifi
 
 ### Implicit Flow 
 
-The Implicit flow is intended for applications where the confidentiality of the client secret can't be guaranteed.
+Front channel only
+
+The Implicit flow is intended for applications where the confidentiality of the client secret can't be guaranteed (like a pure JavaScript application with no backend).
 
 In this flow, the client doesn't make a request to the `/token` endpoint, but instead receives the access token directly from the `/authorize` endpoint. 
 
@@ -141,6 +145,8 @@ Because it is intended for less-trusted clients, the Implicit flow doesn't suppo
 ![Implicit Flow](https://developer.okta.com/img/oauth_implicit_flow.png)
 
 ### Resource Owner Password Flow
+
+Back channel only
 
 Intended for use cases where you control both the client application and the resource that it is interacting with. 
 
@@ -168,6 +174,28 @@ Access Tokens are meant for the Resource Server, ID Tokens are meant for the Cli
 
 Access Tokens must never be used for authentication.
 
+### OpenID Connect Authorization Code Flow
+
+Starting the flow with `openid` scope
+```
+https://auth.server.com/authorize?
+  client_id=abc123&
+  redirect_uri=https://client.com/callback&
+  scope=**openid** profile&
+  response_type=code&
+  state=foo
+```
+
+Authorization server return an access token and ID token
+```json
+{
+  "access_token": "qwerty123456",
+  "id_token": "eqyW4a57ds...",
+  "expires_in": 3920,
+  "token_type": "Bearer"
+}
+```
+
 ## References
 - Justin Richer, Antonio Sanso: OAuth 2 in Action
 - [Security Cheatsheets](https://cheatsheetseries.owasp.org)
@@ -181,3 +209,4 @@ Access Tokens must never be used for authentication.
 - [An Illustrated Guide to OAuth and OpenID Connect](https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc)
 - [OAuth 2.0 and OpenID Connect Overview](https://developer.okta.com/docs/concepts/oauth-openid/)
 - https://oauthdebugger.com
+- https://oidcdebugger.com
