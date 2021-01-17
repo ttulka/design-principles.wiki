@@ -2,18 +2,17 @@
 - **HTTP Basic Auth:** - browser is able to authenticate to a web page using a username and password.
 - **HTTP Digest Auth:** - password is not used directly in the digest, but rather `HA1 = MD5(username:realm:password)`.
 
-### OAuth 2.0
-*The Goal:* Give the client access to the protected resource on behalf of the resource owner.
+## OAuth 2.0
 
-The OAuth 2.0 authorization framework **enables a third-party application to obtain limited access to an HTTP service**, either **on behalf of a resource owner** by orchestrating an approval interaction between the resource owner and the HTTP service, or by allowing the third-party application to obtain access on its own behalf.
+Is a security standard where you give one application permission to access your data in another application.
+
+Instead of giving credentials (username + password), you can give one app a key that gives them speicific permission to access your data or do things on your behalf in another app. 
+
+Delegated authorization: You authorize one app to access your data or features in another app on your behalf without giving them your password. The key can then be taken away anyway you want.
 
 OAuth replaces the password-sharing antipattern with a delegation protocol that’s simultaneously more secure and more usable.
 
-![OAuth 2 in Twitter](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/oauth-in-twitter.png)
-
-OAuth systems often follow the principle of *TOFU: Trust On First Use*. In a TOFU model, the first time a **security decision needs to be made at runtime**, and there is no existing context or configuration under which the decision can be made, the user is prompted (“Do you want this client to do what it’s asking to do?”).
-
-Components use direct (**back channel**) and indirect (**front channel**) HTTP to communicate with each other.
+Desined only for authorization.
 
 - OAuth isn’t an authentication protocol, even though it can be used to build one.
 - OAuth doesn’t define a mechanism for user-to-user delegation.
@@ -21,33 +20,64 @@ Components use direct (**back channel**) and indirect (**front channel**) HTTP t
 - OAuth doesn’t define a token format.
 - OAuth 2.0 defines no cryptographic methods (unlike OAuth 1.0).
 
-**OAuth Access Token** - artifact issued by the authorization server to a client that indicates the rights that the client has been delegated.
-- OAuth tokens are opaque to the client, which means that the client has no need (and often no ability) to look at the token itself.
-- The client’s job is to carry the token, requesting it from the authorization server and presenting it to the protected resource.
-- The authorization server’s job is to issue the token, and the protected resource’s job is to validate the token.
+**OAuth Flow** - Visible steps to grant Consent as well as some invisible steps where two services agree on a secure way of exchanging information.
 
-**OAuth Scope** - representation of a set of rights at a protected resource.
-- Scopes are defined by the protected resource, based on the API that it’s offering.
-- *Example:* `read-photo` scope, `read-metadata` scope.
+**Resource Owner** - It's you, owner of the identity, any data and actions that can be performed with your accounts.
 
-**OAuth Refresh Token** - used by the client to request new access tokens without involving the resource owner.
-- The refresh token is never sent to the protected resource.
-- Access token could stop working for a client at any point => need of a refresh token.
-- Refresh tokens also give the client the ability to down-scope its access (this lets a smart client follow the security principle of least privilege).
+**Client** - The application that wants to access data or perform actions on behalf of you, the Resource Owner.
 
-**OAuth Authorization Grant** - method for getting a token (the entire OAuth process) - the flow of the OAuth protocol.
+**Authorization Server** - The application that knows the resource owner where the Resource Owner already has an account.
 
-### OpenID Connect
-OAuth is designed only for authorization. OpenID Connect is a thin layer on the top of OAuth that add login session and profile information about who the user is (identity). 
+**Resource Server** - The API or service the Client wants to use on behalf of the Resource Owner. (Could be same as the Authorization Server).
 
-With OpenID Connect the client receives both the access token and additionally an ID token (JWT). 
-- Information in JWT are called claims. 
-- The client can request additional identity information from the authorization server, such as user's e-mail address.
+**Redirect URI / Callback URL** - The URL the Authorization Server will redirect the Resource Owner after granting permission to the Client.
 
-Do **not** use ID tokens to gain access to an API. Each token contains information for the intended audience (which is usually the recipient). According to the OpenID Connect specification, the audience of the ID token (indicated by the aud claim) must be the client ID of the application making the authentication request. If this is not the case, you should not trust the token.
+**Response Type** - The type of information the Client expects to receive (e.g. Authorization Code). 
 
-**Access tokens** (which aren't always JWTs) are used to inform an API that the *bearer* of the token has been authorized to access the API and perform a predetermined set of actions (specified by the scopes granted).
-- Access tokens must **never** be used for authentication. 
+**Scope** - The granual permissions the Client wants, such as *access data* or *perform actions*.
+
+**Consent** - Verification of requesting Scopes with the Resource Owner. "Wanna allow XYZ to do ABC?"
+
+**Client ID** - To identify the Client with the Authorization Server.
+
+**Client Secret** - A secret password that only the Client and Authorization Server know to securely share information privately behind the scenes.
+
+**Authorization Code** - Short-lived temporary code the Authorization Server sends back to the Client. The Client then send it back to the Authorization Server along with the Client Secret in exchange for an Access Token.
+
+**Access Token** - The key the Client will use from that point forward to communicate with the Resource Server. It's like a key card to the Client permission to access data or features of the Resource Server on your behalf.
+
+### OAuth Flow
+
+1. The Client redirects your browser to the Authorization Server and includes the Client ID, Redirect URI, Response Type, and Scopes.
+2. The Authorization Server verifies who you are and prompts a login if necessary.
+3. The Authorization Server then presents your a request form based on Scopes requested by the Client to grant or deny the permission.
+4. The Authorization Server redirects back to the Client using the Redirect URI along with temporary Authorization Code.
+5. The Client then contacts the Authorization Server directly (not using Resource Owner's browser) and securely sends its Client ID, Client Secret, and the Authorization Code.
+6. The Authorization Server verifies the data and responds with an Access Token.
+7. The Client does not understand the Access Token. However, the Client can use the Access Token to send the request to the Resource Server.
+8. The Resource Server verifies the Access Token and if valid responds with the requested action.
+
+![OAuth 2 in Twitter](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/oauth-in-twitter.png)
+
+Components use direct (**back channel**) and indirect (**front channel**) HTTP to communicate with each other.
+
+## OpenID Connect
+
+A thin layer that sits on top of OAuth 2.0 that adds functionality around login and profile information.
+
+If OAuth is giving the client app a key, OpenID Connect is like giving the client app a badge with permission and identity.
+
+Designed for authentication (login session) and identity.
+
+An Authorization Server that supports OpenID Connect is sometimes called an **Identity Provider**.
+
+In the OAuth Flow with OpenID Connect, the Client receives both an Access Token and an **ID Token**. The Client still does not understand the Access Token, however it do undestand the ID Token (JWT). 
+
+JWT tokens are self-contained in that it is not necessary for the recipient to call a server to validate the token. Information in JWT are called **Claims**.
+
+Access Tokens are meant for the Resource Server, ID Tokens are meant for the Client.
+
+Access Tokens must never be used for authentication.
 
 ## References
 - Justin Richer, Antonio Sanso: OAuth 2 in Action
@@ -59,3 +89,4 @@ Do **not** use ID tokens to gain access to an API. Each token contains informati
 - [OAuth 2.0 Patterns with Spring Cloud](https://developer.okta.com/blog/2020/08/14/spring-gateway-patterns)
 - [JWTs Suck as Session Tokens](https://developer.okta.com/blog/2017/08/17/why-jwts-suck-as-session-tokens)
 - [Mutual TLS Authentication (mTLS) De-Mystified](https://codeburst.io/mutual-tls-authentication-mtls-de-mystified-11fa2a52e9cf)
+- [An Illustrated Guide to OAuth and OpenID Connect](https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc)
