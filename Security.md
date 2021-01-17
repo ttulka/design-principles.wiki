@@ -59,15 +59,17 @@ Desined only for authorization.
 
 ![OAuth 2 in Twitter](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/oauth-in-twitter.png)
 
-Components use direct **back channel** (highly secure) and indirect **front channel** (less secure) HTTP to communicate with each other.
+Components use direct **back channel** (highly secure, like HTTP communication between servers) and indirect **front channel** (less secure, like a web browser) HTTP to communicate with each other.
 
 ### Authorization Code Flow
 
-Best used by server-side apps where the source code isn't publicly exposed, because the request that exchanges the authorization code for a token requires a client secret, which has to be stored in your client.
+Best used by server-side apps where the source code isn't publicly exposed (like a hard-coded password in a JavaScript file), because the request that exchanges the authorization code for a token requires a client secret, which has to be stored in your client.
 
 The server-side app requires an end user, however, because it relies on interaction with the end user's web browser, which redirects the user and then receives the authorization code.
 
 ![Authorization Code Flow](https://developer.okta.com/img/oauth_auth_code_flow.png)
+
+The extra step of exchanging an authorization code and client secret for an access token is added to make the flow more secure, as all the other steps are done via the less secure front channel. This exchange is performed via the back channel. The client secret is never transmitted via a front channel.
 
 ### Authorization Code Flow with PKCE 
 
