@@ -428,3 +428,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - [Doing Right Things vs. Doing Things Right](https://medium.com/swlh/going-nowhere-fast-doing-right-things-vs-doing-things-right-da201b652c05)
 - [Simplify! Series](https://www.ufried.com/blog/simplify_intro/)
 - [What Happened to Yahoo](http://www.paulgraham.com/yahoo.html)
+- [Deadlines are bullshit](https://contrariantruth.substack.com/p/deadlines-are-bullshit)
