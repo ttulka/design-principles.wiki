@@ -145,7 +145,7 @@ Avoid introducing pure infrastructure teams. Distributing responsibility for sha
 - Prefer choreography over orchestration.
 
 ### Sagas
-Saga is a long-running (long life-cycle) process with a state.
+Saga is a long-running (long life-cycle) process with a state (encapsulates the process state).
 - Triggered by messages.
 
 Saga has its own state, data. 
