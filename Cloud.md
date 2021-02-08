@@ -3,10 +3,12 @@
 
 ## Cloud Native 
 *Cloud Native* => designed to thrive in a cloud-based production environment.
-- One can implement cloud-natove solution on premise.
-- Not all softwae should be cloud-native.
-- Store config in environment, not in properties files (they're code); use properties (yaml) only to create a hierarchical abstraction.
-- Use a configuration server (as Spring Cloud Config Server).
+- One can implement a cloud-native solution on-premise.
+- Not all software should be cloud-native.
+- Store config in the environment, not in properties files (they're code); use properties (yaml) only to create a hierarchical abstraction.
+- Use a configuration server (like Spring Cloud Config Server).
+
+Minimizing the strike price - switching cost from one vendor to another - is often seen as the architectural ideal, but it's rarely the most economical choice. *[b]*
 
 ## The Twelve Factors App
 Principles for building software-as-a-service.
@@ -204,7 +206,8 @@ Amazon Cognito enables you to save data locally on users' devices, allowing your
 *User Pool* is a user directory that you can use to sign up and sign in users and to manage user profiles. User pools also provide tokens for your users when they sign in. You can use these tokens to control access for the user (via your app) to resources such as backend APIs. User pools can contain both native users who sign in directly (i.e., with a username and password stored in the user pool) and federated users who sign in via an external identity provider. 
 
 ## References
-- Gregor Hohpe: Cloud Strategy [a]
+- Gregor Hohpe: Cloud Strategy *[a]*
+- Gregor Hohpe: The Software Architect Elevator *[b]*
 - Cornelia Davis: Cloud Native Patterns
 - https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
 - https://d1.awsstatic.com/whitepapers/architecture/AWS-Serverless-Applications-Lens.pdf
