@@ -8,19 +8,6 @@
 - Store config in environment, not in properties files (they're code); use properties (yaml) only to create a hierarchical abstraction.
 - Use a configuration server (as Spring Cloud Config Server).
 
-To be genuinely digital, an organization must change the existing business model. [a]
-- Instead of being a good guesser, companies need to be fast learners so that they can figure out quickly what works and what doesn't.
-
-```
-^                    ^
-|                    |     /
-|     /----          |   /
-|----/               | /
-+----------> t       +----------> t 
-
-Project thinking vs. Constant change
-```
-
 ## The Twelve Factors App
 Principles for building software-as-a-service.
 
