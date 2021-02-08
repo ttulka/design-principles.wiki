@@ -1,4 +1,5 @@
 - [Efficiency vs Effectiveness](efficiency-vs-effectiveness)
+- [Digital Transformation](#digital-transformation)
 - [DevOps](#devops)
 - [Lean Software Development](#lean-software-development)
 - [Social Aspects](#social-aspects)
@@ -41,6 +42,23 @@ To survive, we need to become both robust *and* resilient. *[a]*
 Diverse specialized abilities are essential. We wanted to fuse generalized awareness with specialized expertise. *[a]*
 
 The speed and interdependencies of the modern environment create complexity. Coupling shared consciousness and empowered execution creates an adaptable organization able to react to complex problems. *[a]*
+
+## Digital Transformation
+
+To be genuinely digital, an organization must change the existing business model. *[b]*
+- Instead of being a good guesser, companies need to be fast learners so that they can figure out quickly what works and what doesn't.
+
+```
+^                    ^
+|                    |     /
+|     /----          |   /
+|----/               | /
++----------> t       +----------> t 
+
+Project thinking vs. Constant change
+```
+
+Folks coming from a digital company know the target picture but they don't know the path, especially from your starting point.
 
 ## DevOps
 
@@ -228,6 +246,8 @@ An individual who makes a decision becomes more invested in its outcome. *[a]*
 
 Instead of exploiting technology to monitor employee performance, the leader must allow team members to monitor *him*. More than directing, leaders must exhibit personal transparency. *[a]*
 
+Instead of naming teams by what they do, the name should express the value they deliver. *[b]*
+
 #### Strong product teams vs. weak teams
 - Good teams have a compelling product vision that they pursue with a missionary-like passion. Bad teams are mercenaries.
 - Good teams get their inspiration and product ideas from their vision and objectives, from observing customers’ struggle, from
@@ -392,6 +412,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 
 ## References
 - Stanley A. McChrystal: Team of Teams *[a]*
+- Gregor Hohpe: Cloud Strategy *[b]*
 - Winston W. Royce: Managing the Development of Large Software Systems
 - Gene Kim, John Willis, Patrick Debois, Jez Humble: The DevOPS Handbook
 - Michael T. Nyguard - Release it! (2nd edition)
