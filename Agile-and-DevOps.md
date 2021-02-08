@@ -52,6 +52,11 @@ The speed and interdependencies of the modern environment create complexity. Cou
 
 To be genuinely digital, an organization must change the existing business model. *[b]*
 - Instead of being a good guesser, companies need to be fast learners so that they can figure out quickly what works and what doesn't.
+- Copying digital leaders won't make you digital. This fallacy is known as the *cargo cult*. You can't copy-paste culture!
+- The cultural change must come from within. Cultural changes must be instilled by the company leadership.
+- Many successful traditional businesses suffer from the problem of having too much money.
+
+*Innovator's Dilemma* - Most innovative products can't match established products' performance or profitability during early stages. Traditional budgeting processes may therefore reject new and promising ideas.  
 
 ```
 ^                    ^
@@ -63,15 +68,19 @@ To be genuinely digital, an organization must change the existing business model
 Project thinking vs. Constant change
 ```
 
-If you want to speed up a project, look to reduce friction instead of adding more resources. 
+If you want to speed up a project, look to reduce friction instead of adding more resources.  *[b]*
 - Adding more resources is likely to increase complexity, exacerbating the problem.
 
-Lack of legacy is a key factor of difference between digital companies and traditional ones.
+Outsourcing IT has severe drawbacks in the digital age because it excludes the organization from the critical innovation cycle.
+
+Digital transformation is driven by democratization; giving everyone rapid access to resources. *[b]*
+
+Lack of legacy is a key factor of difference between digital companies and traditional ones. *[b]*
 - Systems fall into the state of legacy because technology moves faster than the business.
 
-For organizational systems, the systemic behavior is primarily guided by its culture. A significant portion of this culture derives from shared beliefs held by the organization's members.
+For organizational systems, the systemic behavior is primarily guided by its culture. A significant portion of this culture derives from shared beliefs held by the organization's members. *[b]*
 
-Folks coming from a digital company know the target picture but they don't know the path, especially from your starting point.
+Folks coming from a digital company know the target picture but they don't know the path, especially from your starting point. *[b]*
 
 ## DevOps
 
