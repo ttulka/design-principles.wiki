@@ -26,11 +26,12 @@
 
 **Efficiency** is doing things right. **Effectiveness** is doing right things. ~ Peter Drucker
 
-Efficiency is necessary but no longer sufficient to be a sucessful organization. *[a]*
+Efficiency is necessary but no longer sufficient to be a successful organization. *[a]*
 
 Management models based on planning and predicting instead of resilient adaptation to changing circumstances are no longer suited to today's challenges. Organizations must be networked, not siloed, in order to succeed. Their goal must shift from efficiency to sustained organizational adaptability. *[a]*
+- Digital giants like Google or Amazon aren't technology companies; they are advertising or fulfillment companies that understand how to use technology for competitive advantage.
 
-The more you optimize elements of a complex system of humans and nature for some specific goal, the more dimish that system's resilience. 
+The more you optimize elements of a complex system of humans and nature for some specific goal, the more diminish that system's resilience. 
 A drive for efficient optimal state outcome has the effect of making the total system more vulnerable to shocks and disturbances. *[a]*
 
 You can only optimize for efficiency if you can identify x and y sufficiently far in advance to build a dependable system for converting one into the other; the pursuit of efficiency is grounded in prediction. *[a]*
