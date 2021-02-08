@@ -50,8 +50,12 @@ The speed and interdependencies of the modern environment create complexity. Cou
 
 ## Digital Transformation
 
+Digital transformation isn't a matter of convenience, but of corporate survival. *[b]*
+
 To be genuinely digital, an organization must change the existing business model. *[b]*
+- Digital companies are not out to replicate existing business models. Rather, they choose weak sports that are highly inefficient or cause unhappy customers.
 - Instead of being a good guesser, companies need to be fast learners so that they can figure out quickly what works and what doesn't.
+- External consultants and vendors can give a boost, but they cannot substitute for an organization's ability to learn.
 - Copying digital leaders won't make you digital. This fallacy is known as the *cargo cult*. You can't copy-paste culture!
 - The cultural change must come from within. Cultural changes must be instilled by the company leadership.
 - Many successful traditional businesses suffer from the problem of having too much money.
