@@ -449,6 +449,10 @@ An architect speaks the language of the partner (a different language for develo
 Architects don't have to make all decisions by themselves, but they **decide who decides**.
 - For example, if an interface design will be consumer- or provider-driven.
 
+**Enterprise architects** must position themselves as the interface between strategic context and the inner delivery loop. *[b]*
+- They translate the delivery teams' learning into a systematic view for IT strategy, while 
+- channeling the strategy to delivery teams with particular attention to security and costs.
+
 ### Team and Architects
 1. Hierarchical model
   - Architect makes decisions outside of the team.
