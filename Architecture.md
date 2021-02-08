@@ -142,6 +142,9 @@ Removing things is often more difficult than building them, to begin with becaus
 
 Evolving a system in place is usually cheaper than replacing it with a new one.
 
+Don't build elaborate APIs that mimic the back-end system's design. Instead, build consumer-driven APIs that provide the service in a format that the front-ends prefer. [a]
+- Design interfaces such that they reflect where we are heading, not where we came from.
+
 ## Abstraction 
 *All problems in computer science can be solved by another level of indirection, except for the problem of too many layers of indirection.* (David Wheeler)
 
@@ -536,6 +539,7 @@ The difference between efficiency and effectiveness is a difference between know
 - Carola Lilienthal: Sustainable Software Architecture
 - Software Engineering at Google
 - Donella Meadows: Thinking in Systems
+- Gregor Hohpe: Cloud Strategy [a]
 - [Rest API best practices reloaded](https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html)
 - [Simon Brown - Modular Monoliths](https://m.youtube.com/watch?v=5OjqD-ow8GE)
 - [Modular Monolith](https://www.kamilgrzybek.com/design/modular-monolith-primer/)
