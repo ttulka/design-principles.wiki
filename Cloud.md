@@ -8,6 +8,19 @@
 - Store config in environment, not in properties files (they're code); use properties (yaml) only to create a hierarchical abstraction.
 - Use a configuration server (as Spring Cloud Config Server).
 
+To be genuinely digital, an organization must change the existing business model. [a]
+- Instead of being a good guesser, companies need to be fast learners so that they can figure out quickly what works and what doesn't.
+
+```
+^                    ^
+|                    |     /
+|     /----          |   /
+|----/               | /
++----------> t       +----------> t 
+
+Project thinking vs. Constant change
+```
+
 ## The Twelve Factors App
 Principles for building software-as-a-service.
 
@@ -204,6 +217,7 @@ Amazon Cognito enables you to save data locally on users' devices, allowing your
 *User Pool* is a user directory that you can use to sign up and sign in users and to manage user profiles. User pools also provide tokens for your users when they sign in. You can use these tokens to control access for the user (via your app) to resources such as backend APIs. User pools can contain both native users who sign in directly (i.e., with a username and password stored in the user pool) and federated users who sign in via an external identity provider. 
 
 ## References
+- Gregor Hohpe: Cloud Strategy [a]
 - Cornelia Davis: Cloud Native Patterns
 - https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
 - https://d1.awsstatic.com/whitepapers/architecture/AWS-Serverless-Applications-Lens.pdf
