@@ -40,6 +40,10 @@ You can only optimize for efficiency if you can identify x and y sufficiently fa
 
 To survive, we need to become both robust *and* resilient. *[a]*
 
+*Automation* is not just about efficiency but primary about repeatability and resilience.
+- Wherever humans are involved, mistakes are bound to happen, and work will be performed ad hoc without proper documentation.
+- The error rate is likely to be the highest for infrequently performed tasks because the operators are lacking routine.
+
 Diverse specialized abilities are essential. We wanted to fuse generalized awareness with specialized expertise. *[a]*
 
 The speed and interdependencies of the modern environment create complexity. Coupling shared consciousness and empowered execution creates an adaptable organization able to react to complex problems. *[a]*
@@ -58,6 +62,9 @@ To be genuinely digital, an organization must change the existing business model
 
 Project thinking vs. Constant change
 ```
+
+Lack of legacy is a key factor of difference between digital companies and traditional ones.
+- Systems fall into the state of legacy because technology moves faster than the business.
 
 Folks coming from a digital company know the target picture but they don't know the path, especially from your starting point.
 
@@ -107,6 +114,8 @@ Cultures are more resistant to designed change than bricks and mortar. *[a]*
   - Believe other to be competent to do the right thing.
 
 While building trust gives teams the ability to reconfigure and "do the right thing," it is also necessary to make sure that team members must all work toward the same goal, and in volatile, complex environments that goal is changeable. *[a]*
+
+A good argument is based on facts and reasoning; trust and authority; and emotions!
 
 ### Learning Culture
 *By removing blame, you remove fear; by removing fear, you enable honesty; and honesty enables prevention.* (Bethany Marci)
