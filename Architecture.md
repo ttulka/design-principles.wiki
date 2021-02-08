@@ -67,7 +67,11 @@ Architecture consists of
 
 Software Architecture consists from **structure** (building blocks), **relations** (organizations) and **concepts** (decisions, principles).
 
+Architecture isn't good or bad, it's fit or unfit for a purpose. *[c]*
+
 Good architecture makes the system easy to understand, easy to develop, easy to maintain, and easy to deploy. *[a]*
+
+*Enterprise architecture* is the organizing logic for business processes and IT infrastructure. *[c]*
 
 - Architecture evolves with the time: *how it is* (documentation) --> *how it should be* (plan).
   - Architecture (design and implementation) is an iterative process.
@@ -95,6 +99,8 @@ Good architecture makes the system easy to understand, easy to develop, easy to 
   - Architecture is an ongoing activity.
   - Make changes reversible  (eg. DB migrations).
   - Continuously check whether the architecture works as expected.
+  - In times of high uncertainty, as we are facing them today both in business and technology, the value of architecture options also increases. Business should therefore invest more into architecture.
+- Architecture options are rarely free. You may pay with increased complexity or loss of another option. *[c]*
 
 **Component** is a reasonably large-scale code structure within an application, with a well-defined API, that could potentially be swapped out for another implementation.
 
@@ -146,6 +152,7 @@ Don't build elaborate APIs that mimic the back-end system's design. Instead, bui
 - Design interfaces such that they reflect where we are heading, not where we came from.
 
 ## Abstraction 
+
 *All problems in computer science can be solved by another level of indirection, except for the problem of too many layers of indirection.* (David Wheeler)
 
 Abstraction must solve a problem, otherwise stay concrete.
@@ -181,6 +188,8 @@ Introducing an interface doesn't solve cyclically coupled classes, it only camou
 Solving cycles is only possible on the basis of criteria that grow out of the system's architecture and its domain. If a system has cycles, it is because the task of the classes involved is not clearly defined.
 
 **Abstract classes vs. interfaces** - Abstract classes can easily be abused as *base classes*. Base classes can easily turn into ever-changing, ever-growing God Objects.
+
+The best abstractions are those that solve and encapsulate the difficult part of the problem while leaving the user with sufficient flexibility. *[c]*
 
 ## Dependency Injection
 **Dependency Injection** (DI) is a set of software design principles and patterns that enables you to develop loosely coupled code.
@@ -453,6 +462,14 @@ Architects don't have to make all decisions by themselves, but they **decide who
 - They translate the delivery teams' learning into a systematic view for IT strategy, while 
 - channeling the strategy to delivery teams with particular attention to security and costs.
 
+The business not wanting to be involved in technical decision making because IT alone can't judge the value of an option. Instead, it's the architect job to translate technical options into meaningful choices for the business. *[c]*
+
+*Skill* - The foundation for practicing architects. It requires knowledge and the ability to apply it to solve real problems.
+
+*Impact* - The measure of how well an architect applies his or her skill to benefit the company.
+
+*Leadership* - Determinates whether an architect advances the state of the practice.
+
 ### Team and Architects
 1. Hierarchical model
   - Architect makes decisions outside of the team.
@@ -484,6 +501,8 @@ Managers
 
 There should be at least a small intersection between project and product goals. Both must be negotiated and agreed.
 
+Architects and project managers typically work under different time horizons and thus value the same option differently. *[c]*
+
 ### Stakeholders and Architects
 It's necessary for an architect to meet all stakeholders to understand all requirements on the system and documentation.
 - Management, PMO, Business, QA, Testers, Operations, Auditor, Hotline, etc.
@@ -491,6 +510,8 @@ It's necessary for an architect to meet all stakeholders to understand all requi
 ## System Thinking
 
 Everything you know, and everything everyone knows, is only a model.
+
+"All models are wrong, but some are useful." ~ George Box
 
 ### Systems
 
@@ -547,6 +568,7 @@ The difference between efficiency and effectiveness is a difference between know
 - Software Engineering at Google
 - Donella Meadows: Thinking in Systems
 - Gregor Hohpe: Cloud Strategy *[b]*
+- Gregor Hohpe: The Software Architect Elevator *[c]*
 - [Rest API best practices reloaded](https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html)
 - [Simon Brown - Modular Monoliths](https://m.youtube.com/watch?v=5OjqD-ow8GE)
 - [Modular Monolith](https://www.kamilgrzybek.com/design/modular-monolith-primer/)
