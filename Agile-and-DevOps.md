@@ -63,8 +63,13 @@ To be genuinely digital, an organization must change the existing business model
 Project thinking vs. Constant change
 ```
 
+If you want to speed up a project, look to reduce friction instead of adding more resources. 
+- Adding more resources is likely to increase complexity, exacerbating the problem.
+
 Lack of legacy is a key factor of difference between digital companies and traditional ones.
 - Systems fall into the state of legacy because technology moves faster than the business.
+
+For organizational systems, the systemic behavior is primarily guided by its culture. A significant portion of this culture derives from shared beliefs held by the organization's members.
 
 Folks coming from a digital company know the target picture but they don't know the path, especially from your starting point.
 
@@ -129,7 +134,7 @@ A good argument is based on facts and reasoning; trust and authority; and emotio
 
 1. What was your last step and what happened?
 1. What did you learn?
-1. What is you condition now?
+1. What is your condition now?
 1. What is your next target condition?
 1. What obstacle are you working on now?
 1. What your next step?
@@ -257,6 +262,13 @@ An individual who makes a decision becomes more invested in its outcome. *[a]*
 Instead of exploiting technology to monitor employee performance, the leader must allow team members to monitor *him*. More than directing, leaders must exhibit personal transparency. *[a]*
 
 Instead of naming teams by what they do, the name should express the value they deliver. *[b]*
+
+#### Autonomous Teams
+
+Strategy without enablement will lead to zero progress but lots of frustration. Autonomy without strategy of feedback will resemble anarchy as teams can't judge the appropriateness of their decisions. And enablement without strategy will only make anarchy more efficient.
+
+Managing nonautonomous teams is comparatively easy: they'll largely do as told. Autonomous teams, in contrast, require leadership.
+- Autonomous teams need better management.
 
 #### Strong product teams vs. weak teams
 - Good teams have a compelling product vision that they pursue with a missionary-like passion. Bad teams are mercenaries.
