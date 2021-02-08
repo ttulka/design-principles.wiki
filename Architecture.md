@@ -1,5 +1,6 @@
 - [Software Architecture](#software-architecture)
   * [Technical Debt](#technical-debt)
+  * [Architecture Diagrams](#architecture-diagrams)
 - [Architectural Drivers](#architectural-drivers)
 - [API Design](#api-design)
 - [Abstraction](#abstraction)
@@ -71,6 +72,8 @@ Architecture isn't good or bad, it's fit or unfit for a purpose. *[c]*
 
 Good architecture makes the system easy to understand, easy to develop, easy to maintain, and easy to deploy. *[a]*
 
+"Simple things should be simple, complex things should be possible." ~ Alan Key
+
 *Enterprise architecture* is the organizing logic for business processes and IT infrastructure. *[c]*
 
 - Architecture evolves with the time: *how it is* (documentation) --> *how it should be* (plan).
@@ -111,6 +114,16 @@ Good architecture makes the system easy to understand, easy to develop, easy to 
 **Layer** is an organization of code; interface -> logic -> resources.
 
 **Tier** is a runtime organization (e.g. gateway tier, backend tier, storage tier).
+
+### Architecture Diagrams
+
+"All models are wrong, but some are useful." ~ George Box
+
+Architecture Diagrams are models of reality. *[c]*
+- Instead of trying to make models right, you should think about whether your models are useful.
+
+Completeness shouldn't be your architecture diagrams' primary goal. Rather, you should depict the appropriate scope. *[c]*
+- Big enough to be meaningful, small enough to be comprehensible, and cohesive enough to make sense.
 
 ## Architectural Drivers
 - Each of our decisions is made in a given context.
@@ -510,8 +523,6 @@ It's necessary for an architect to meet all stakeholders to understand all requi
 ## System Thinking
 
 Everything you know, and everything everyone knows, is only a model.
-
-"All models are wrong, but some are useful." ~ George Box
 
 ### Systems
 
