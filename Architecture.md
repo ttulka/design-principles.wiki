@@ -104,6 +104,7 @@ Good architecture makes the system easy to understand, easy to develop, easy to 
   - Continuously check whether the architecture works as expected.
   - In times of high uncertainty, as we are facing them today both in business and technology, the value of architecture options also increases. Business should therefore invest more into architecture.
 - Architecture options are rarely free. You may pay with increased complexity or loss of another option. *[c]*
+  - Architecture is a profession of trade-offs: flexibility brings complexity; decoupling increases latency; distributing components introduces communication overhead, etc.
 
 **Component** is a reasonably large-scale code structure within an application, with a well-defined API, that could potentially be swapped out for another implementation.
 
