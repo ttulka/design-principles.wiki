@@ -137,6 +137,9 @@ Value objects represent the elements or concepts of your domain that are known o
 - testable
 
 ### Aggregate
+
+Aggregate = Entity + Repository
+
 Aggregate is an explicit grouping of domain objects designed to support the behaviors and invariants of a domain model while acting as a **consistency and transactional boundary**.
 - Domain entities should always be valid entities. 
 
