@@ -370,6 +370,12 @@ Nothing concretes should be depended on.
   - It is the *volatile* concrete elements of our system that we want to avoid depending on.
   - Interfaces are less volatile as a change in a concrete implementation doesn't correspond to a change in the interface (but the opposite is always true).
 
+
+`interface Foo` is a true abstraction. You can depend on abstraction in two ways:
+- 1. By either subtyping it (`SomeFoo` depends on `Foo`, because `SomeFoo implements Foo`)
+- 2. Or by referencing it (by declaring a field, an argument, return value, or referring/mentioning to the `Foo` in any other way (straight or indirect), you make the class dependent on `Foo`)
+- DIP just says that `Foo` should never depend neither on `SomeFoo`, nor on anything that uses `Foo`.
+
 ### Reuse/Release Equivalence Principle (REP)
 - Classes and modules that are grouped together into a component should be releasable together.
 
