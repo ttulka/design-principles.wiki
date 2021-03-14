@@ -141,7 +141,9 @@ Principles for building software-as-a-service.
 2. Single database, multiple schemas
 3. Shared database, a single schema (ForeignKey to TenantId)
 
-## Serverless (FaaS)
+## Serverless
+
+Serverless = FaaS + BaaS
 
 **FaaS** is about running backend code without managing your own server systems or your own server applications.
 - The app is stateless, the state lives in data services.
@@ -153,6 +155,8 @@ Principles for building software-as-a-service.
 - Reduce unnecessary function invocations by leveraging caching when possible at the API level (AWS API Gateway).
 - Lambda environment variables help separate source code from configuration.
 - Establish externalized connection code (such as a connection pool to a relational database) referenced in the Lambda function’s static constructor/initialization code (that is, global scope, outside the handler) to reuse.
+
+**BaaS** means specialized frameworks that cater to specific application requirements. It contains services such as storage management, database management, etc.
 
 ### Security
 - Follow least-privileged access and strictly allow only what’s necessary to perform a given operation.
