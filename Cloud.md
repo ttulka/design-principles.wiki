@@ -145,6 +145,8 @@ Principles for building software-as-a-service.
 
 Serverless = FaaS + BaaS
 
+In the cloud context, serverful computing is like programming in low-level assembly language whereas serverless computing is like programming in a higher-level language such as Python.
+
 **FaaS** is about running backend code without managing your own server systems or your own server applications.
 - The app is stateless, the state lives in data services.
 - Modularize code into separate functions outside of the handler.
