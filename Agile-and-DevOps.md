@@ -488,3 +488,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - [Simplify! Series](https://www.ufried.com/blog/simplify_intro/)
 - [What Happened to Yahoo](http://www.paulgraham.com/yahoo.html)
 - [Deadlines are bullshit](https://contrariantruth.substack.com/p/deadlines-are-bullshit)
+- [Are Your Programmers Working Hard, Or Are They Lazy?](http://mikehadlow.blogspot.com/2013/12/are-your-programmers-working-hard-or.html)
