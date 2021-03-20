@@ -255,3 +255,4 @@ Saga belongs always to only one business capability.
 - [Deconstructing the CAP theorem](http://markburgess.org/blog_cap.html)
 - [Microservice Design IDEALS](https://www.infoq.com/articles/microservices-design-ideals/)
 - [Right vs. right now](https://queue.acm.org/detail.cfm?id=3236388)
+- [Exactly one - Outbox pattern](https://exactly-once.github.io)
