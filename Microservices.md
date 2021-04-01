@@ -72,6 +72,8 @@ A *physically monolithic deployment* is okay for most cases, a *logically monoli
 
 **Don't distribute your objects** - states that no remote calls outside the service should be made in order to get all data needed to fulfill the particular use case.
 
+A monolith is complicated, distributed systems are inherently complex.
+
 In the context of SOA, each service will have its own **Domain Model**. We strive for high cohesion within a service domain model by ensuring that the described business area is highly specific, but loosely coupled with business areas supported by other services.
 
 The problem with modeling an entity a whole in a single place is that different services understand it differently and typically need only a part of it. Therefore, it's better to model only fragments of what and where is needed.
