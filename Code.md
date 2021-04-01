@@ -86,6 +86,8 @@ The density of interactions means that even a relatively small number of element
 
 Because of these dense interactions, complex systems exhibit *nonlinear* change.
 
+A monolith is complicated, distributed systems are inherently complex.
+
 ## Coupling and Cohesion
 
 **Coupling** is defined by the degree of dependencies.
