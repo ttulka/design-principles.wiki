@@ -614,4 +614,5 @@ The difference between efficiency and effectiveness is a difference between know
 - [The continuous amnesia issue](https://www.ufried.com/blog/continuous_amnesia_issue/)
 - [Things You Should Never Do](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/)
 - [Binding the Domain to the Spring Context with ComponentScan](https://beyondxscratch.com/2019/07/28/domaindrivendesign-hexagonalarchitecture-tips-tricks-binding-the-domain-to-the-spring-context-with-componentscan/)
+- [Choose Boring Technology](https://mcfunley.com/choose-boring-technology)
 - [The Devil’s Dictionary of Software Design (Humor)](https://medium.com/young-coder/the-devils-dictionary-of-software-design-8f4fab207808)
