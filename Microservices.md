@@ -160,6 +160,9 @@ Saga handles typically multiple types of messages (a message-handler only one).
 Saga belongs always to only one business capability.
 
 ## Deploying Microservices
+
+Microservices are an organization de-coupling strategy.
+
 - A microservice can be **deployed independently** of the rest of the system.
 - Prefer self-contained deployable microservices as artifacts.
 - Treat staging and production as separate “deployments” or “phases” of the same microservice.
