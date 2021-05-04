@@ -490,3 +490,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - [Deadlines are bullshit](https://contrariantruth.substack.com/p/deadlines-are-bullshit)
 - [Are Your Programmers Working Hard, Or Are They Lazy?](http://mikehadlow.blogspot.com/2013/12/are-your-programmers-working-hard-or.html)
 - [Strong Opinions Loosely Held Might be the Worst Idea in Tech](https://blog.glowforge.com/strong-opinions-loosely-held-might-be-the-worst-idea-in-tech/)
+- [But Isn’t Pair Programming Expensive?](https://chelseatroy.com/2017/04/23/but-isnt-pair-programming-expensive/)
