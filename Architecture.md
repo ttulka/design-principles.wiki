@@ -107,6 +107,7 @@ Simplicity is often not an easy goal to achieve. Programmers love complexity, so
   - In times of high uncertainty, as we are facing them today both in business and technology, the value of architecture options also increases. Business should therefore invest more into architecture.
 - Architecture options are rarely free. You may pay with increased complexity or loss of another option. *[c]*
   - Architecture is a profession of trade-offs: flexibility brings complexity; decoupling increases latency; distributing components introduces communication overhead, etc.
+- Design patterns are typically implementation details that are applied by OO programmers when they translate the initial design to code. *[d]*
 
 **Component** is a reasonably large-scale code structure within an application, with a well-defined API, that could potentially be swapped out for another implementation.
 
