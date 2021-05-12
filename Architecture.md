@@ -76,6 +76,8 @@ Good architecture makes the system easy to understand, easy to develop, easy to 
 
 *Enterprise architecture* is the organizing logic for business processes and IT infrastructure. *[c]*
 
+Simplicity is often not an easy goal to achieve. Programmers love complexity, so they have a strong tendency to overcomplicate their work. It's often easier to quickly build an overly complex system than it is to spend the time required to make the system simple. *[d]* 
+
 - Architecture evolves with the time: *how it is* (documentation) --> *how it should be* (plan).
   - Architecture (design and implementation) is an iterative process.
 - Every decision is always made in a context.
@@ -587,6 +589,7 @@ The difference between efficiency and effectiveness is a difference between know
 - Donella Meadows: Thinking in Systems
 - Gregor Hohpe: Cloud Strategy *[b]*
 - Gregor Hohpe: The Software Architect Elevator *[c]*
+- Allen Holub: Holub on Patterns *[d]*
 - [Rest API best practices reloaded](https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html)
 - [Simon Brown - Modular Monoliths](https://m.youtube.com/watch?v=5OjqD-ow8GE)
 - [Modular Monolith](https://www.kamilgrzybek.com/design/modular-monolith-primer/)
