@@ -82,6 +82,7 @@ Simplicity is often not an easy goal to achieve. Programmers love complexity, so
   - Architecture (design and implementation) is an iterative process.
 - Every decision is always made in a context.
   - Different problems have different solutions.
+  - A "good" decision in one context may be "bad" in another. Every choice has a good and bad side and is made in the context of overall criteria that are defined by necessity. Decisions aren't binary. You often have shades of goodness - consequences associated with your decision - that can mean that none of the possibilities you're contemplating is "best". *[d]*
 - You can only achieve a long-lasting architecture if you constantly keep an eye on technical debt.
 - Design APIs so, that they can stay untouched forever.
 - Prefer to introduce a new endpoint over changing (and breaking) an existing one.
