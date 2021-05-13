@@ -131,6 +131,9 @@ Completeness shouldn't be your architecture diagrams' primary goal. Rather, you 
 - Big enough to be meaningful, small enough to be comprehensible, and cohesive enough to make sense.
 
 ## Architectural Drivers
+
+*If it's your decision, it's design; if not, it's a requirement.* ~ Alistair Cockburn
+
 - Each of our decisions is made in a given context.
     - The same decision made in one context can bring great results, while in another it can cause devastating failure.
 
