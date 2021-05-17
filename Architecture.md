@@ -610,6 +610,7 @@ The difference between efficiency and effectiveness is a difference between know
 - [C4 Model](https://c4model.com/)
 - [System of systems](https://youtu.be/MEySjYD86PQ)
 - [Beyond the Rest](https://youtu.be/Z9E7sDhCn5U)
+- [Interfaces are not abstractions](https://blog.ploeh.dk/2010/12/02/Interfacesarenotabstractions/)
 - [Architecture Decisions](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions)
 - [Complexity has to live somewhere](https://ferd.ca/complexity-has-to-live-somewhere.html)
 - [Monolith vs Microservices (Tweet)](https://twitter.com/unclebobmartin/status/1197112671058849793)
