@@ -90,6 +90,8 @@ Folks coming from a digital company know the target picture but they don't know 
 
 *Conway's Law*: Organizations which design systems are constrained to produce designs which are copies of the **communication** structures of there organizations.
 
+Another implication of Conway’s Law is that if we have managers deciding on teams, and deciding which services will be built, by which teams, we implicitly have managers deciding on the system architecture. – Ruth Malan
+
 **Agility** is the ability to respond to changing product demands.
 
 *Holub's test for Agility*: Once you discover the need for a change, even a significant one, can you get it into your user’s hands in a couple days or less?
@@ -492,3 +494,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - [Strong Opinions Loosely Held Might be the Worst Idea in Tech](https://blog.glowforge.com/strong-opinions-loosely-held-might-be-the-worst-idea-in-tech/)
 - [But Isn’t Pair Programming Expensive?](https://chelseatroy.com/2017/04/23/but-isnt-pair-programming-expensive/)
 - [Maslow's pyramid of code review](http://www.dein.fr/2015-02-18-maslows-pyramid-of-code-review.html)
+- [Shades of Conway’s Law](https://thinkinglabs.io/articles/2021/05/07/shades-of-conways-law.html)
