@@ -495,3 +495,4 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - [But Isn’t Pair Programming Expensive?](https://chelseatroy.com/2017/04/23/but-isnt-pair-programming-expensive/)
 - [Maslow's pyramid of code review](http://www.dein.fr/2015-02-18-maslows-pyramid-of-code-review.html)
 - [Shades of Conway’s Law](https://thinkinglabs.io/articles/2021/05/07/shades-of-conways-law.html)
+- [SLC instead of MVPs](https://blog.asmartbear.com/slc.html)
