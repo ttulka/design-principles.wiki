@@ -215,6 +215,10 @@ Agile is to solve how to effectively organize a relatively _small_ group of prog
 
 Even the first column points are more important than the second column points, it doesn't mean we should eliminate the latter whatsoever. For example, we still need *processes and tools* (2), but *individuals and interactions* (1) are more important.
 
+- **Successful outcomes over efficient delivery**
+
+If the software is your product, not the service of building it, then your highest priority had better be outcomes like more people trying, using, and continuing to use your product. Because those are the things that earn or save your company money. *[d]*
+
 ### Agile vs. Waterfall
 
 - Typical roadmaps are the root cause of most waste and failed efforts in product organizations.
@@ -466,22 +470,22 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - https://agilemanifesto.org
 - http://modernagile.org
 - https://heartofagile.com
-- https://miro.com
-- The five keys to a successful Google team: https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/
-- Frankenbuilds; if Agile is so good, why are our Products so bad? https://m.youtube.com/watch?v=2JNXx8VdbAE
-- Dark Scrum: https://ronjeffries.com/articles/016-09ff/defense/
-- Building Trust: https://www.estherderby.com/six-ways-to-build-trust/
-- Daily Scrum Tips: https://medium.com/serious-scrum/10-tips-to-improve-your-daily-scrum-f3d66946a487
-- Heroic Effort (Tweet): https://twitter.com/allenholub/status/1193244861094338560
-- Trust People (Tweet): https://twitter.com/allenholub/status/1187444433957949440
-- PO is not a manager (Tweet): https://twitter.com/allenholub/status/1184977561685618694
-- Daily Scrum (Tweet): https://twitter.com/allenholub/status/1182365961849958401
-- Agile hopes (Tweet): https://twitter.com/unclebobmartin/status/1178280059783786496
-- Fulltime Scrum Master (Tweet): https://twitter.com/allenholub/status/1203463120213217281 
-- No Refinement in Scrum (Tweet): https://twitter.com/allenholub/status/1211374562820014080
-- On Jira (Tweet): https://twitter.com/allenholub/status/1220804107331624963
-- On Standups (Tweet): https://twitter.com/allenholub/status/1245492483938635777
-- On deployments (Tweet) *[c]*: https://twitter.com/allenholub/status/1366834649805242369
+- [Jeff Patton: The Mindset That Kills Product Thinking *[d]*](https://www.jpattonassociates.com/mindset-that-kills-product-thinking/)
+- [The five keys to a successful Google team](https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/)
+- [Frankenbuilds; if Agile is so good, why are our Products so bad?](https://m.youtube.com/watch?v=2JNXx8VdbAE)
+- [Dark Scrum](https://ronjeffries.com/articles/016-09ff/defense/)
+- [Building Trust](https://www.estherderby.com/six-ways-to-build-trust/)
+- [Daily Scrum Tips](https://medium.com/serious-scrum/10-tips-to-improve-your-daily-scrum-f3d66946a487)
+- [Heroic Effort (Tweet)](https://twitter.com/allenholub/status/1193244861094338560)
+- [Trust People (Tweet)](https://twitter.com/allenholub/status/1187444433957949440)
+- [PO is not a manager (Tweet)](https://twitter.com/allenholub/status/1184977561685618694)
+- [Daily Scrum (Tweet)](https://twitter.com/allenholub/status/1182365961849958401)
+- [Agile hopes (Tweet)](https://twitter.com/unclebobmartin/status/1178280059783786496)
+- [Fulltime Scrum Master (Tweet)](https://twitter.com/allenholub/status/1203463120213217281)
+- [No Refinement in Scrum (Tweet)](https://twitter.com/allenholub/status/1211374562820014080)
+- [On Jira (Tweet)](https://twitter.com/allenholub/status/1220804107331624963)
+- [On Standups (Tweet)](https://twitter.com/allenholub/status/1245492483938635777)
+- [On deployments (Tweet) *[c]*](https://twitter.com/allenholub/status/1366834649805242369)
 - [Security is part of Story (Tweet)](https://twitter.com/allenholub/status/1264681987010203650)
 - [Git Vizualized](https://dev.to/lydiahallie/cs-visualized-useful-git-commands-37p1)
 - [How to Do Code Reviews Like a Human](https://mtlynch.io/human-code-reviews-1/)
