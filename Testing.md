@@ -3,6 +3,8 @@
 *Program testing can be used to show the presence of bugs, but never to show their absence!* (Edsger Dijkstra)
 - Testing is the nature of scientific theories (vs. mathematical) - it's falsifiable but not provable.
 
+*Programmers don’t get paid to write tests, they get paid to write code that works.* ([Kent Beck](https://stackoverflow.com/a/153565/632259))
+
 ## Table of contents
 
 - [Properties of a valuable test](#properties-of-a-valuable-test)
