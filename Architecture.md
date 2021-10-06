@@ -30,6 +30,8 @@
 
 *The only way to go fast, is to go well.* (Robert Martin)
 
+Architecture is what happens, not what is planned. *[e]*
+
 Architecture consists of
 - **Structure** - components, relations, styles used
 - **Functional requirements** 
@@ -585,7 +587,7 @@ The difference between efficiency and effectiveness is a difference between know
 - Robert C. Martin: Clean Code
 - Mark Seemann: Dependency Injection in .NET
 - http://alistair.cockburn.us/Hexagonal+architecture
-- Sam Newman: Building Microservices
+- Sam Newman: Building Microservices *[e]*
 - http://www.laputan.org/mud
 - Michael T. Nyguard - Release it! (2nd edition)
 - Joshua Bloch: How to Design a Good API and Why it Matters
