@@ -1,4 +1,5 @@
 - [Services](#services)
+  * [Domain-Driven Design](#domain-driven-design)
 - [Architecture of Microservices](#architecture-of-microservices)
   * [Layers](#layers)
     + [Hardware Layer](#hardware-layer)
@@ -32,6 +33,7 @@ Services are coarse grained units of logic.
 Services interact by way of exchanging explicitly defined messages via their endpoints. The messages and endpoints are described by service contracts.
 - A service interacts with other services using asynchronous communication patterns.
 - SOA models stable business abstractions. That's why it doesn't fit when business is not well known - like in startups or generic extensible "platforms".
+- With event-driven collaboration, we want to broadcast an event, and a typical way to implement that broadcast would be to put the event into a message. The message is the medium; the event is the payload. *[a]*
 
 The nature of interactions between services should be such that no service should rely on the immediate availability of another service in order to handle a message. That is, we want to eliminate *temporal coupling* between services by limiting ourselves to *asynchronous communication* between services.
 
@@ -74,11 +76,15 @@ A *physically monolithic deployment* is okay for most cases, a *logically monoli
 
 A monolith is complicated, distributed systems are inherently complex.
 
-In the context of SOA, each service will have its own **Domain Model**. We strive for high cohesion within a service domain model by ensuring that the described business area is highly specific, but loosely coupled with business areas supported by other services.
+In the context of SOA, each service will have its own **Domain Model**. We strive for high cohesion within a service domain model by ensuring that the described business area is highly specific but loosely coupled with business areas supported by other services.
 
 The problem with modeling an entity a whole in a single place is that different services understand it differently and typically need only a part of it. Therefore, it's better to model only fragments of what and where is needed.
 
 By modeling entities in code, try to ignore their physical representation. Customer objects, for example, doesn't have to contain all fields from a real customer. 
+
+### Domain-Driven Design
+
+**Bounded contexts**, which are so important to DDD, are explicitly about hiding information - presenting a clear boundary to the wider system while hiding internal complexity that is able to change without impacting other parts of the system. This means that when we follow a DDD approach, whether we realize it or not, we are also adopting information hiding - and as we've seen, this is vital in helping to find stable microservices boundaries. *[a]*
 
 ## Architecture of Microservices
 
@@ -92,10 +98,16 @@ By modeling entities in code, try to ignore their physical representation. Custo
 - Decentralize all the things.
 - A microservice for an aggregate (DDD) is a perfect match.
 - Small teams working on small codebases tend to be more productive (two-pizza teams).
+- Full stack teams rather than full stack developers. *[a]*
+  - Moving specialist out of dedicated teams won't inhibit the specialists' ability to do their job; in fact, it will likely increase the bandwidth they have to focus on the difficult problems that really need their attention. *[a]*
 
 ![Principles of Modeling Microservices](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/principles-modeling-microservices.png)
 
 ### Layers
+
+Experience has shown that changes in functionality typically span multiple layers in these types of architectures - requiring changes in presentation, application, and data tiers.  *[a]*
+
+With microservices we have made a decision to prioritize high cohesion of business functionality over high cohesion of technical functionality. *[a]*
 
 #### Hardware Layer
 - The physical servers (owned by the company or rented from cloud providers)
@@ -119,6 +131,7 @@ By modeling entities in code, try to ignore their physical representation. Custo
 - Test, package, build, and release tools
 - Deployment pipeline
 - Microservice-level logging and monitoring
+  - See monitoring as an activity - something we can do - with observability being a property of the system. *[a]*
 
 #### Microservice Layer
 - The microservices
@@ -138,6 +151,7 @@ Avoid introducing pure infrastructure teams. Distributing responsibility for sha
 - There is no one “best” language to write a microservice in, but there are languages that are better suited than others to certain types of microservices.
 
 - Keep the middleware (as a message queue) dumb, and keep the smarts in the endpoints.
+  - The "smarts" in our system want to live in our code, where we can have full control over them. The API gateway, for example, is a pipe - we want it as simple as possible. With microservices, we are pushing for a model in which changes can be made and more easily released through independent deployability. Keeping smarts in our microservices helps this. If we now also have to make changes in intermediate layers, things become more problematic. *[a]*
 - Shared database is a bad idea: allows external parties to view and bind to internal implementation details, and ties consumers to a specific technology choice - we lose both strong cohesion and loose coupling.
 - Event-based collaboration is highly decoupled.
 - With SOA the unit of reuse should be the event, not the function.
@@ -145,6 +159,10 @@ Avoid introducing pure infrastructure teams. Distributing responsibility for sha
 - Try to avoid overusing the API Gateway (anti)pattern. Don't put too much logic in it.
 - Implementation of the pattern *backends for frontends* should stay in the services themselves.
 - Prefer choreography over orchestration.
+
+### Service Meshes
+
+With a service mesh, common functionality associated with inter-microservice communication is pushed into the mesh. This reduces the functionality that a microservice needs to implement internally, while also providing consistency across how certain things are done. *[a]*
 
 ### Sagas
 Saga is a long-running (long life-cycle) process with a state (encapsulates the process state).
@@ -158,6 +176,8 @@ Saga handles typically multiple types of messages (a message-handler only one).
 - Should be unit-tested (in opposite to message-handlers).
 
 Saga belongs always to only one business capability.
+
+The entire sage should be owned by a single team.
 
 ## Deploying Microservices
 
@@ -216,6 +236,7 @@ Ensure that you embrace the concept of independent deployability of your microse
   - Design ability to horizontal scaling.
 - **IX. Disposability**
   - Maximize robustness with fast startup and graceful shutdown.
+    - As we increase the robustness of our application, we introduce more complexity to our system. *[a]*
 - **X. Dev/Prod Parity**
   - Keep development, staging, and production as similar as possible.
   - Designed for Continuous Delivery.
