@@ -231,7 +231,7 @@ Microservices are an organization de-coupling strategy.
 ## References 
 - [Microservices by Martin Fowler](https://martinfowler.com/articles/microservices.html)
 - [Don't distribute your objects](https://www.drdobbs.com/errant-architectures/184414966)
-- Sam Newman: Building Microservices
+- Sam Newman: Building Microservices *[a]*
 - Susan J. Fowler: Production‑Ready Microservices
 - Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
 - [Complex Event Flows in Distributed Systems](https://www.infoq.com/presentations/event-flow-systems)
