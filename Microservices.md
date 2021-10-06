@@ -172,6 +172,8 @@ Microservices are an organization de-coupling strategy.
 - Avoid adding debugging logs in code that will be deployed to production — such logs are very costly.
 - Alerts must be set up for all key metrics.
 
+Ensure that you embrace the concept of independent deployability of your microservices. Get into the habit of deploying and releasing changes to a single microservice into production without having to deploy anything else. *[a]*
+
 **Full staging** - No communication between production and staging.
 - Coordinate and/or schedule deployments to staging to avoid the deployment of one service breaking the staging environment for all other related services.
 **Partial staging** - Microservices have their own staging environment, they communicate with the upstream clients and downstream dependencies that are running in production.
