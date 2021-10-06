@@ -278,6 +278,8 @@ An individual who makes a decision becomes more invested in its outcome. *[a]*
 
 *Enabling rather than directing:* The role of the leader is no longer that of controlling puppet master, but rather that of an empathetic crafter of culture. *[a]*
 
+Architects are surveying the landscape, spotting trends, helping connect people, and acting as a sounding board to help other teams get stuff done. They aren't a unit of control in this world; they are yet another enabling function. *[e]*
+
 Instead of exploiting technology to monitor employee performance, the leader must allow team members to monitor *him*. More than directing, leaders must exhibit personal transparency. *[a]*
 
 Instead of naming teams by what they do, the name should express the value they deliver. *[b]*
@@ -462,6 +464,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Evan Leybourn, Shane Hastie: #noprojects - A Culture of Continuous Value
 - Kent Beck: Extreme Programming Explained
 - Robert C. Martin: Clean Agile - Back to Basics
+- Sam Newman: Building microservices *[e]*
 - 97 Things Every Scrum Practitioner Should Know
 - Software Engineering at Google
 - Ripley, Miller: Fixing Your Scrum
