@@ -39,6 +39,8 @@ The nature of interactions between services should be such that no service shoul
 
 The more *autonomous* our services are, the more *loosely coupled* they are. And loose coupling is what gives us business agility, which is the key business driver for SOA.
 
+**Functions** are an abstract, customer-facing definition. The only thing they call upon are processes. **Processes** combine services in a specific sequence to deliver on a function. Services combine capabilities, usually executed according to their own internal process. Capabilities are the granular, individual tasks that, collectively, make things happen.
+
 **Application** is a piece of software leveraged by a user (via a user interface) to perform a task of value to the user.
 - A service never directly aligns with an application.
 - A service may contain zero or more applications - zero if the service is fully automated.
