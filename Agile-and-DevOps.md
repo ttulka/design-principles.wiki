@@ -9,7 +9,6 @@
 - [The Agile Manifesto](#the-agile-manifesto)
   - [Agile vs. Waterfall](#agile-vs-waterfall)
   - [Modern agile methods](#modern-agile-methods)
-  - [Good Team](#good-team)
   - [Heart of Agile](#heart-of-agile)
 - [Scrum](#scrum)
   - [Tao of Scrum](#tao-of-scrum)
@@ -17,6 +16,8 @@
 - [Extreme Programming (XP)](#extreme-programming-xp)
   - [Simplicity](#simplicity)
   - [Reflection](#reflection)
+- [Team Topologies](#team-topologies)
+  - [Good Team](#good-team)
 - [Testing](#testing)
   - [Ideal Testing Pyramid](#ideal-testing-pyramid)
 - [Documentation](#documentation)
@@ -258,60 +259,6 @@ Don't try to please everyone in a single release. Focus on one new target market
 
 Modern Agile tries to explain the agile principles to a non-technical members like customers.
 
-### Good team
-
-- *Psychological safety*: Can we take risks on this team without feeling insecure or embarrassed?
-- *Dependability*: Can we count on each other to do high quality work on time?
-- *Structure & clarity*: Are goals, roles, and execution plans on our team clear?
-- *Meaning of work*: Are we working on something that is personally important for each of us?
-- *Impact of work*: Do we fundamentally believe that the work we’re doing matters?
-
-Without trust, you can't have transparency.
-
-Fundamental structural differences separate commands from teams. The former is rooted in reductionist prediction, and very good at executing planned procedures efficiently. The latter is less efficient, but much more adaptable. *[a]*
-
-Team of teams is possible only if everyone knows *someone* on every team.
-
-Functional safety in an interdependent environment requires that every team possess a *holistic understanding* of the interaction between all the moving parts. Everyone has to see the system in its entirety for the plan to work. *[a]*
-
-An individual who makes a decision becomes more invested in its outcome. *[a]*
-
-*Enabling rather than directing:* The role of the leader is no longer that of controlling puppet master, but rather that of an empathetic crafter of culture. *[a]*
-
-Architects are surveying the landscape, spotting trends, helping connect people, and acting as a sounding board to help other teams get stuff done. They aren't a unit of control in this world; they are yet another enabling function. *[e]*
-
-Instead of exploiting technology to monitor employee performance, the leader must allow team members to monitor *him*. More than directing, leaders must exhibit personal transparency. *[a]*
-
-Instead of naming teams by what they do, the name should express the value they deliver. *[b]*
-
-#### Autonomous Teams
-
-Strategy without enablement will lead to zero progress but lots of frustration. Autonomy without strategy of feedback will resemble anarchy as teams can't judge the appropriateness of their decisions. And enablement without strategy will only make anarchy more efficient.
-
-Managing nonautonomous teams is comparatively easy: they'll largely do as told. Autonomous teams, in contrast, require leadership.
-- Autonomous teams need better management.
-
-#### Strong product teams vs. weak teams
-- Good teams have a compelling product vision that they pursue with a missionary-like passion. Bad teams are mercenaries.
-- Good teams get their inspiration and product ideas from their vision and objectives, from observing customers’ struggle, from
-analyzing the data customers generate from using their product, and from constantly seeking to apply new technology to solve
-real problems. Bad teams gather requirements from sales and customers.
-- Good teams understand who each of their key stakeholders are, they understand the constraints that these stakeholders operate in, and they are committed to inventing solutions that work not just for users and customers, but also work within the constraints of the business. Bad teams gather requirements from stakeholders.
-- Good teams are skilled in the many techniques to rapidly try out product ideas to determine which ones are truly worth building. Bad teams hold meetings to generate prioritized roadmaps.
-- Good teams love to have brainstorming discussions with smart thought leaders from across the company. Bad teams get offended when someone outside their team dares to suggest they do something.
-- Good teams have product, design, and engineering sit side by side, and they embrace the give and take between the functionality, the user experience, and the enabling technology. Bad teams sit in their respective silos, and ask that others make requests for their services in the form of documents and scheduling meetings.
-- Good teams are constantly trying out new ideas to innovate, but doing so in ways that protect the revenue and protect the brand. Bad teams are still waiting for permission to run a test.
-- Good teams insist they have the skill sets on their team, such as strong product design, necessary to create winning products. Bad teams don’t even know what product designers are.
-- Good teams ensure that their engineers have time to try out the prototypes in discovery every day so that they can contribute their thoughts on how to make the product better. Bad teams show the prototypes to the engineers during sprint planning so they can estimate.
-- Good teams engage directly with end users and customers every week, to better understand their customers, and to see the customer’s response to their latest ideas. Bad teams think they are the customer.
-- Good teams know that many of their favorite ideas won’t end up working for customers, and even the ones that could will need several iterations to get to the point where they provide the desired outcome. Bad teams just build what’s on the roadmap, and are satisfied with meeting dates and ensuring quality.
-- Good teams understand the need for speed and how rapid iteration is the key to innovation, and they understand this speed comes from the right techniques and not forced labor. Bad teams complain they are slow because their colleagues are not working hard enough.
-- Good teams make high-integrity commitments after they’ve evaluated the request and ensured they have a viable solution that will work for the customer and the business. Bad teams complain about being a sales-driven company.
-- Good teams instrument their work so they can immediately understand how their product is being used and make adjustments based on the data. Bad teams consider analytics and reporting a nice to have.
-- Good teams integrate and release continuously, knowing that a constant stream of smaller releases provides a much more stable solution for their customers. Bad teams test manually at the end of a painful integration phase and then release everything at once.
-- Good teams obsess over their reference customers. Bad teams obsess over their competitors.
-- Good teams celebrate when they achieve a significant impact to the business results. Bad teams celebrate when they finally release something.
-
 ### Heart of Agile
 - *Collaborate* - closely with others to generate and develop better starting ideas. Communicate often to smooth transitions.
 - *Deliver* - small probes initially to learn how the world really works. Expand deliveries as you learn to predict and influence outcomes.
@@ -439,6 +386,103 @@ The values are intended to balance and support each other. Improving communicati
 
 Good teams don't just do their work, they think about *how* they are working and *why* they are working. They analyze why they succeeded or failed. They don't try to hide their mistakes, but expose them and learn from them.
 
+## Team Topologies
+
+**Stream-aligned team**
+- Primary team type in an organization, and the purpose of the other fundamental team topologies is to reduce the burden on the stream-aligned teams.
+- Aligned to a single, valuable stream of work; this might be a single product or service, a single set of features, a single user journey, or a single user persona.
+- It's critical not to assume each capability maps to an individual rile in the team; that would mean teams would have to include at least nine members to match the list. Instead, we're talking about being able, as a team, to understand and act upon the above capabilities. This might mean having a mix of generalists and a few specialists.
+
+**Enabling team**
+- Composed of specialists in a given technical (or product) domain.
+- Has the required bandwidth to research, try out options, and make informed suggestions on adequate tooling, practices, frameworks, and any of the ecosystem choices around the application stack.
+- Should exist only for a few weeks or months; there should not be a permanent dependency on an enabling team.
+- Has the mission of architecture or innovation teams, but with a better dynamic.
+
+**Complicated-subsystem team**
+- Has a special remit for a subsystem that is too complicated to be dealt with by a normal stream-aligned team or platform team.
+- Optional and only used when really necessary.
+
+**Platform team**
+- Provides internal services to reduce the cognitive load that would be required from stream-aligned teams to develop these underlying services.
+- A good platform provides standards, templates, APIs, and well-proven best practices for Dev teams to use to innovate rapidly and effectively. A good platform should make it easy for Dev teams to do the right things in the right way for the organization.
+
+Team assignments are the first draft of the architecture. *[d]*
+
+Relying on individuals to comprehend and effectively deal with the volume and nature of information required to build and evolve modern software is not sustainable. Who is on the team matters less than the team dynamics; and that when it comes to measuring performance, teams matter more than individuals. *[d]*
+
+A team is not simply a collection of individuals with the same manager but an entity with its own learning, goals, mission, and reasonable autonomy. A team learns and delivers together because when this happens, the results far outperform mere collections of individuals. *[d]*
+
+Teams need trust to operate effectively, but if the size of a group grows too large for the necessary level of trust, that group can no longer be as effective as it was when it was a smaller unit. *[d]*
+
+Instead of choosing between a monolithic architecture or a microservices architecture, design the software to fit the maximum team cognitive load. Only then can we hope to achieve sustainable, safe, rapid software delivery. *[d]*
+
+The "team-sized" architecture focuses on people first, and is a more sustainable and humane approach to software architecture than either monolithic or microservices architectures, both of which focus on the technology first.
+
+An obsession with "feature delivery" ignores the human-related and team-related dynamics inherent in modern software, leading to a lack of engagement from staff, especially when the cognitive load is exceeded. *[d]*
+
+### Good team
+
+- *Psychological safety*: Can we take risks on this team without feeling insecure or embarrassed?
+- *Dependability*: Can we count on each other to do high quality work on time?
+- *Structure & clarity*: Are goals, roles, and execution plans on our team clear?
+- *Meaning of work*: Are we working on something that is personally important for each of us?
+- *Impact of work*: Do we fundamentally believe that the work we’re doing matters?
+
+Without trust, you can't have transparency.
+
+Fundamental structural differences separate commands from teams. The former is rooted in reductionist prediction, and very good at executing planned procedures efficiently. The latter is less efficient, but much more adaptable. *[a]*
+
+Team of teams is possible only if everyone knows *someone* on every team.
+
+Functional safety in an interdependent environment requires that every team possess a *holistic understanding* of the interaction between all the moving parts. Everyone has to see the system in its entirety for the plan to work. *[a]*
+
+An individual who makes a decision becomes more invested in its outcome. *[a]*
+
+*Enabling rather than directing:* The role of the leader is no longer that of controlling puppet master, but rather that of an empathetic crafter of culture. *[a]*
+
+Architects are surveying the landscape, spotting trends, helping connect people, and acting as a sounding board to help other teams get stuff done. They aren't a unit of control in this world; they are yet another enabling function. *[e]*
+
+Instead of exploiting technology to monitor employee performance, the leader must allow team members to monitor *him*. More than directing, leaders must exhibit personal transparency. *[a]*
+
+Instead of naming teams by what they do, the name should express the value they deliver. *[b]*
+
+#### Team Interaction Modes
+
+What is needed is colocation of purposes, not just colocation of bodies. *[d]*
+
+- **Collaboration**: working closely together with another team for a defined period to discover patterns, approaches, and limitations. Responsibility is shared and boundaries blurred, but problems are solved rapidly and the organization learns quickly.
+- **X-as-a-Service**: consuming or providing something with minimal collaboration via clearly-defined responsibilities and easy-to-consume APIs.
+- **Facilitating**: helping (or being helped by) another team to clear impediments, learn or adopt new approaches for a defined period of time.
+
+#### Autonomous Teams
+
+Strategy without enablement will lead to zero progress but lots of frustration. Autonomy without a strategy of feedback will resemble anarchy as teams can't judge the appropriateness of their decisions. And enablement without strategy will only make anarchy more efficient.
+
+Managing nonautonomous teams is comparatively easy: they'll largely do as told. Autonomous teams, in contrast, require leadership.
+- Autonomous teams need better management.
+
+#### Strong product teams vs. weak teams
+- Good teams have a compelling product vision that they pursue with a missionary-like passion. Bad teams are mercenaries.
+- Good teams get their inspiration and product ideas from their vision and objectives, from observing customers’ struggle, from
+analyzing the data customers generate from using their product, and from constantly seeking to apply new technology to solve
+real problems. Bad teams gather requirements from sales and customers.
+- Good teams understand who each of their key stakeholders are, they understand the constraints that these stakeholders operate in, and they are committed to inventing solutions that work not just for users and customers, but also work within the constraints of the business. Bad teams gather requirements from stakeholders.
+- Good teams are skilled in the many techniques to rapidly try out product ideas to determine which ones are truly worth building. Bad teams hold meetings to generate prioritized roadmaps.
+- Good teams love to have brainstorming discussions with smart thought leaders from across the company. Bad teams get offended when someone outside their team dares to suggest they do something.
+- Good teams have product, design, and engineering sit side by side, and they embrace the give and take between the functionality, the user experience, and the enabling technology. Bad teams sit in their respective silos, and ask that others make requests for their services in the form of documents and scheduling meetings.
+- Good teams are constantly trying out new ideas to innovate, but doing so in ways that protect the revenue and protect the brand. Bad teams are still waiting for permission to run a test.
+- Good teams insist they have the skill sets on their team, such as strong product design, necessary to create winning products. Bad teams don’t even know what product designers are.
+- Good teams ensure that their engineers have time to try out the prototypes in discovery every day so that they can contribute their thoughts on how to make the product better. Bad teams show the prototypes to the engineers during sprint planning so they can estimate.
+- Good teams engage directly with end users and customers every week, to better understand their customers, and to see the customer’s response to their latest ideas. Bad teams think they are the customer.
+- Good teams know that many of their favorite ideas won’t end up working for customers, and even the ones that could will need several iterations to get to the point where they provide the desired outcome. Bad teams just build what’s on the roadmap, and are satisfied with meeting dates and ensuring quality.
+- Good teams understand the need for speed and how rapid iteration is the key to innovation, and they understand this speed comes from the right techniques and not forced labor. Bad teams complain they are slow because their colleagues are not working hard enough.
+- Good teams make high-integrity commitments after they’ve evaluated the request and ensured they have a viable solution that will work for the customer and the business. Bad teams complain about being a sales-driven company.
+- Good teams instrument their work so they can immediately understand how their product is being used and make adjustments based on the data. Bad teams consider analytics and reporting a nice to have.
+- Good teams integrate and release continuously, knowing that a constant stream of smaller releases provides a much more stable solution for their customers. Bad teams test manually at the end of a painful integration phase and then release everything at once.
+- Good teams obsess over their reference customers. Bad teams obsess over their competitors.
+- Good teams celebrate when they achieve a significant impact to the business results. Bad teams celebrate when they finally release something.
+
 ## Testing
 
 If it's hard to write a test, it's a signal that you have a design problem, not a testing problem. Loosely coupled, highly cohesive code is easy to test.
@@ -469,6 +513,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Software Engineering at Google
 - Ripley, Miller: Fixing Your Scrum
 - Marty Cagan: INSPIRED: How to Create Tech Products Customers Love
+- Pais, Skelton: Team Topologies *[d]*
 - https://www.scrumguides.org
 - https://agilemanifesto.org
 - http://modernagile.org
