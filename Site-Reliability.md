@@ -199,3 +199,4 @@ Any software, no matter how big, small, complex, or simple it is, inevitably con
 - [Sharding Effects](https://www.youtube.com/watch?v=tekgG9CMRj0)
 - [High Scalability Blog](http://highscalability.com/)
 - [Fit Rest API URLs with signing](https://blog.ploeh.dk/2020/10/26/fit-urls/)
+- [Avoiding fallback in distributed systems](https://aws.amazon.com/builders-library/avoiding-fallback-in-distributed-systems/)
