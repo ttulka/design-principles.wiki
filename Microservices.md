@@ -72,6 +72,8 @@ Service |------------------|
 
 Building a **distributed** solution is not always more complex than building a **monolithic** one. The primary difference is that in distributed systems we tend to model the necessary complexity in the domain and make it explicit through the process to minimize the accidental complexity. In a monolithic system, because there is usually no explicit modeling of necessary complexity it is more difficult to know when we cross the boundary from necessary to accidental complexity - that makes it harder to understand (because the complexity is internal and not modeled).
 
+To design a proper microservices-based system, we have to optimize both global (between services) and local (within a service) complexities. *[b]*
+
 A *physically monolithic deployment* is okay for most cases, a *logically monolithic design*, where everything is coupled to everything, is evil.
 
 **Don't distribute your objects** - states that no remote calls outside the service should be made in order to get all data needed to fulfill the particular use case.
@@ -257,6 +259,7 @@ Ensure that you embrace the concept of independent deployability of your microse
 - [Microservices by Martin Fowler](https://martinfowler.com/articles/microservices.html)
 - [Don't distribute your objects](https://www.drdobbs.com/errant-architectures/184414966)
 - Sam Newman: Building Microservices *[a]*
+- Vlad Khononov: Learning Domain-Driven Design *[b]*
 - Susan J. Fowler: Production‑Ready Microservices
 - Sagas: https://www.youtube.com/watch?v=H-kVOxEwQzk
 - [Complex Event Flows in Distributed Systems](https://www.infoq.com/presentations/event-flow-systems)
