@@ -71,30 +71,47 @@ A domain model is not a model of real life; it is a system of **abstractions on 
 - Any changes from a business perspective need to be reflected in the code model.
 - The code *is* the model; the code *is* the truth.
 
+A useful model is not a copy of the real world. Instead, a model is intended to solve a problem, and it should provide just enough information for that purpose. *[a]*
+
+The purpose of abstracting is not to be vague but to create a new semantic level in which one can be *absolutely* precise. *[a]*
+
 ### Bounded Context
 
 A **bounded context** is the boundary of a model that represents domain concepts, their relationships, and their rules.
-- The same subdomain could be represented by an infinite number of modelling choices.
+- The same subdomain could be represented by an infinite number of modeling choices.
+
+Bounded contexts are the consistency boundaries of ubiquitous languages. A language's terminology, principles, and business rules are only consistent inside its bounded context. *[a]*
+
+A ubiquitous language is ubiquitous only in the boundaries of its bounded context. *[a]*
+
+Subdomains are identified by analyzing the business domain, bounded contexts, on the other hand, are designed. We decide how to divide the business domain into smaller, manageable problem domains. *[a]*
+- **Subdomains are discovered and bounded contexts are designed.**
+- Division of the domain into bounded contexts is a strategic design decision.
 
 Models are defined based on team structure, ambiguity in language, business process alignment, or physical deployment.
 - Provides conceptual consistency.
 - Bounded contexts don’t have to be consistent with each other.
 - Names can have different meanings in different contexts.
 - Based on their responsibilities and behavior.
-- Ideally there would be a one-to-one mapping between models and subdomains, but this is not always the case.
+- Ideally, there would be a one-to-one mapping between models and subdomains, but this is not always the case.
 - Subdomain could contain more than a single model and a model could span more than a single subdomain.
-- Bounded context could include concepts from multiple subdomains. Or a single subdomain could be modelled as multiple bounded contexts.
+- Bounded context could include concepts from multiple subdomains. Or a single subdomain could be modeled as multiple bounded contexts.
 
 Bounded contexts combine at run time to carry out full use cases, so teams need a big-picture understanding of how their bounded context(s) fit into the wider system.
 - Retain some communication between teams.
 
 #### Bounded Context vs Service Boundary
 
+The bounded context pattern is the domain-driven design tool for defining physical and ownership boundaries. *[a]*
+
 - A Bounded Context defines the boundaries of the biggest services possible. 
 - A Bounded Context can be decomposed into multiple service boundaries.
-- A service boundaries are based on service responsibilities and behavior. 
+- A service's boundaries are based on service responsibilities and behavior. 
     - A Product in service A must have the same meaning as a Product in service B when both services are in the same BC (same sub-domain).
 - A service is defined by its logical boundaries, not a physical deployment unit.
+
+A bounded context should be implemented, evolved, and maintained by one team only. *[a]*
+- However, a single team can own multiple bounded contexts. 
 
 ## Building Blocks
 
@@ -365,6 +382,7 @@ The problem domain and the solution domain need to share a common vocabulary for
 - Scott Millett, Nick Tune: Patterns, Principles, and Practices of Domain-Driven Design
 - Vaughn Vernon: Effective Aggregate Design
 - Debasish Ghosh: DSLs in Action
+- Vlad Khononov: Learning Domain-Driven Design *[a]*
 - https://www.infoq.com/articles/ddd-in-practice/
 - https://lostechies.com/jimmybogard/2014/05/13/a-better-domain-events-pattern
 - https://blog.jayway.com/2013/03/08/aggregates-event-sourcing-distilled
