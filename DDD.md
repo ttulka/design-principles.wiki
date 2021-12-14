@@ -87,6 +87,7 @@ A ubiquitous language is ubiquitous only in the boundaries of its bounded contex
 Subdomains are identified by analyzing the business domain, bounded contexts, on the other hand, are designed. We decide how to divide the business domain into smaller, manageable problem domains. *[a]*
 - **Subdomains are discovered and bounded contexts are designed.**
 - Division of the domain into bounded contexts is a strategic design decision.
+- Each bounded context can contain multiple subdomains.
 
 Models are defined based on team structure, ambiguity in language, business process alignment, or physical deployment.
 - Provides conceptual consistency.
@@ -323,6 +324,8 @@ Support logging is a business requirement and should be reflected explicitly in 
 Domain events signify something that **has happened** in the problem domain that the business cares about.
 
 You can use events to record **changes to a model** or as a form of **communication across aggregates**.
+
+The data included in domain events is not intended to describe the aggregates' state. Instead, it describes a business event that happened during its lifecycle. *[a]*
 
 **Internal events** are internal to a domain model–they are not shared between bounded contexts.
 - Because internal events are limited in scope to a single bounded context, it is okay to put domain objects on them.
