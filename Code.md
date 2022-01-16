@@ -3,6 +3,8 @@
 The essence of development is composition.
 The essence of software design is problem decomposition.
 
+A thing is well designed if it adapts to the people who use it. For code, that means it must adapt by changing - *Easier to change* principle. *[b]*
+
 - [Complexity](#complexity)
 - [Coupling and Cohesion](#coupling-and-cohesion)
 - [Reuse](#reuse)
@@ -293,6 +295,7 @@ Imperative style technically can't be combined with declarative. Once you start 
 ## References 
 - Robert C. Martin: Clean Code
 - Robert C. Martin: Clean Architecture *[a]*
+- Thomas, Hunt: The Pragmatic Programmer *[b]* 
 - Neal Ford: Functional Thinking
 - https://pragprog.com/articles/tell-dont-ask
 - Jez Humble: Continuous Delivery
