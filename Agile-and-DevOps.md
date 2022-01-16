@@ -139,6 +139,9 @@ While building trust gives teams the ability to reconfigure and "do the right th
 A good argument is based on facts and reasoning; trust and authority; and emotions!
 
 ### Learning Culture
+
+Your ability to learn new things is your most important strategic asset. *[f]*
+
 *By removing blame, you remove fear; by removing fear, you enable honesty; and honesty enables prevention.* (Bethany Marci)
 - When engineers make mistakes and feel safe when giving details about it, they are not only willing to be held accountable, they are also enthusiastic in helping the rest of the company avoid the same error in the future.
 - DevOps must allow this sort of innovation and the resulting risks of people making mistakes.
@@ -514,6 +517,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Ripley, Miller: Fixing Your Scrum
 - Marty Cagan: INSPIRED: How to Create Tech Products Customers Love
 - Pais, Skelton: Team Topologies *[d]*
+- Thomas, Hunt: The Pragmatic Programmer *[f]* 
 - https://www.scrumguides.org
 - https://agilemanifesto.org
 - http://modernagile.org
