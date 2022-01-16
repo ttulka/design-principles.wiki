@@ -3,7 +3,9 @@
 The essence of development is composition.
 The essence of software design is problem decomposition.
 
-A thing is well designed if it adapts to the people who use it. For code, that means it must adapt by changing - *Easier to change* principle. *[b]*
+*Easier to change* principle: A thing is well designed if it adapts to the people who use it. For code, that means it must adapt by changing. *[b]*
+- Every design principle out there is a special case of ETC.
+- When it comes to thinking about software, ETC is a guide, helping you choose between paths, just like all other values.
 
 - [Complexity](#complexity)
 - [Coupling and Cohesion](#coupling-and-cohesion)
@@ -57,6 +59,7 @@ Excessive complexity is extremely unhealthy for people and companies.
 - **You Ain’t ’Gonna Need It** (YAGNI) - any behavior we add defensively is potentially wasted effort.
 - Using design patterns doesn't automatically improve a system; it only does so if the design patterns fit. As with many ideas in software design, the notion that design patterns are good doesn't necessarily mean that more design patterns are better.
 - Of all the aspects of a software system, maintenance is the most costly. *[a]*
+  - Maintenance is not a discrete activity, but a routine part of the entire development process. *[b]*
 
 ```
 +------------------+-------+---------+--------+----------+
@@ -146,6 +149,7 @@ E.g.: An accounting service is a usable asset, not a reusable one. Another servi
 - You will not make the deadline by making a mess. Indeed, the mess will slow you down instantly and will force you to miss the deadline. The only way to make the deadline—the only way to go fast—is to keep the code as clean as possible at all times.
 - Code, without tests, is not clean.
 - Don't use the same code (a method) if it doesn't belong to the same use case (it's better to violate DRY here).
+- DRY is about the duplication of *knowledge*, of *intent*. It's about expressing the same thing in two different places, possibly in two totally different ways. *[b]*
 - Ideally, when you have finished with each change, the system will have the structure it would have had if you had designed it from the start with that change in mind.
 - **Duplication** of logic suggests that there are concepts hidden in the code that are not yet visible because they haven't been isolated and named. 
 - **Abstraction** tells you where your code *relies* upon an idea.
