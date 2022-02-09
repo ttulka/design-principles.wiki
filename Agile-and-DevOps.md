@@ -76,6 +76,8 @@ Project thinking vs. Constant change
 If you want to speed up a project, look to reduce friction instead of adding more resources.  *[b]*
 - Adding more resources is likely to increase complexity, exacerbating the problem.
 
+We know that just adding more people to a team does not make that team go faster. In a lovely study of more than 4,000 software projects that compared the relative performance in teams of 5 or fewer and teams of 20 or more, the teams of 5 took only one week longer than the teams of 20 people over a 9-month period. So small teams are nearly 4 times as productive. *[g]*
+
 Outsourcing IT has severe drawbacks in the digital age because it excludes the organization from the critical innovation cycle.
 
 Digital transformation is driven by democratization; giving everyone rapid access to resources. *[b]*
