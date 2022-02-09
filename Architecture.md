@@ -272,7 +272,9 @@ Keep **domain** (business) related code separate from **technical details**.
 ![Ports and adapters - in-outside](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/Ports-and-adapters_in-outside.png)
 
 - May end up creating a lot of adapting and abstracting code, which is not really necessary.
-- It's still possible, but mostly undesirable, to bypass the business logic layer to skip around adjacent neighbors (like calling the repository directly from the controller) - _relaxed layered architecture_.
+- It's still possible, but mostly undesirable, to bypass the business logic layer to skip around adjacent neighbors (like calling the repository directly from the controller) - _relaxed layered architecture.
+
+Designing with the assumption that we will always add Ports & Adapters at these points of communication between modules and services is a much stronger default stance than not. Even if the “adapter” is a placeholder for the future, having that placeholder in place gives us the opportunity, should the nature of the API change in any way to cope with those changes without having to rewrite all of our code. *[f]*
 
 Clean Architecture comes at a cost. Since the domain layer is completely decoupled from the outer layers like persistence and UI, we have to maintain a model of our application's entities in each of the layers.
 - We have to translate between both representations when the domain layer sends and receives data to and from the other outer layer (eg. persistence). 
