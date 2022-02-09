@@ -518,6 +518,7 @@ If it's hard to write a test, it's a signal that you have a design problem, not 
 - Marty Cagan: INSPIRED: How to Create Tech Products Customers Love
 - Pais, Skelton: Team Topologies *[d]*
 - Thomas, Hunt: The Pragmatic Programmer *[f]* 
+- David Farley: Modern Software Engineering *[g]*
 - https://www.scrumguides.org
 - https://agilemanifesto.org
 - http://modernagile.org
