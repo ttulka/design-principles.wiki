@@ -597,6 +597,7 @@ The difference between efficiency and effectiveness is a difference between know
 - Gregor Hohpe: Cloud Strategy *[b]*
 - Gregor Hohpe: The Software Architect Elevator *[c]*
 - Allen Holub: Holub on Patterns *[d]*
+- David Farley: Modern Software Engineering *[f]*
 - [Rest API best practices reloaded](https://www.javacodegeeks.com/2014/05/rest-api-best-practices-reloaded.html)
 - [Simon Brown - Modular Monoliths](https://m.youtube.com/watch?v=5OjqD-ow8GE)
 - [Modular Monolith](https://www.kamilgrzybek.com/design/modular-monolith-primer/)
