@@ -113,6 +113,9 @@ DevOps model encourages the whole team to make decisions and overtake responsibi
 
 A group called the DevOps team sitting between development and operations with the goal of moving faster and automating releases into production is an antipattern.
 
+Most orgs have a usually small number of people “heroes” (from The Phoenix Project) who are called on to “save the day” when things go wrong or who are called on for the tricky changes that need to be made. If you have a hero in your organization, she needs to be working to spread her knowledge and to work with others to make the system more understandable. This is profoundly more valuable than the more usual firefighting that “heroes” more
+commonly undertake. *[g]*
+
 Heroic efforts are a sign of dysfunction. If you need them, something's seriously wrong.
 
 A new layout with an old culture can deliver the worst of both worlds: countless managers, eager to adopt the new trend that promises innovation but reluctant to abandon the org chart, have done away with cubicles only to produce a noisier, more distracting environment that is neither efficient nor effective. *[a]*
