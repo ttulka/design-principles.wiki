@@ -93,6 +93,9 @@ By modeling entities in code, try to ignore their physical representation. Custo
 
 ## Architecture of Microservices
 
+Microservices is an organizational-scaling pattern. That is its advantage. If you don’t need to scale up development in your organization, you don’t need
+microservices (although “services” may be a great idea)! *[c]*
+
 - Think of microservices as a specific approach for SOA.
 - The architectural decisions here shouldn’t be made by the individual developer who is building a microservice, but should be part of the architectural design of the microservice ecosystem as a whole.
 
