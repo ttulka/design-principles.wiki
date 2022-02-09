@@ -122,6 +122,8 @@ A monolith is complicated, distributed systems are inherently complex.
 
 High Cohesion by business responsibility often leads to loose coupling.
 
+Separation of concerns is really a specific take on modularity and cohesion. *[c]*
+
 ## Reuse
 
 **Reusability**
