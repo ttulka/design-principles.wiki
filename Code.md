@@ -7,6 +7,8 @@ The essence of software design is problem decomposition.
 - Every design principle out there is a special case of ETC.
 - When it comes to thinking about software, ETC is a guide, helping you choose between paths, just like all other values.
 
+It is a mistake to optimize code to reduce typing. We are optimizing for the wrong thing. Code is a communication tool; we should use it to communicate. *[c]*
+
 - [Complexity](#complexity)
 - [Coupling and Cohesion](#coupling-and-cohesion)
 - [Reuse](#reuse)
@@ -300,6 +302,7 @@ Imperative style technically can't be combined with declarative. Once you start 
 - Robert C. Martin: Clean Code
 - Robert C. Martin: Clean Architecture *[a]*
 - Thomas, Hunt: The Pragmatic Programmer *[b]* 
+- David Farley: Modern Software Engineering *[c]*
 - Neal Ford: Functional Thinking
 - https://pragprog.com/articles/tell-dont-ask
 - Jez Humble: Continuous Delivery
