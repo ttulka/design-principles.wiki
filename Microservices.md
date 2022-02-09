@@ -190,6 +190,8 @@ The trickiest idea here is that the services are “independently deployable.”
 *Independently deployable* components of software have been around for a long time in lots of different contexts, but now they are part of the definition of an architectural style and a central part.
 This is the key defining characteristic of microservices without this idea; they don’t introduce anything new. *[c]*
 
+The real value in microservices is that we can build, test, and deploy them independently, of other services that they run alongside, and even of other services that they interact with. *[c]*
+
 Microservices are an organization de-coupling strategy.
 
 - A microservice can be **deployed independently** of the rest of the system.
