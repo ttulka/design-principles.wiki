@@ -186,6 +186,10 @@ The entire sage should be owned by a single team.
 
 ## Deploying Microservices
 
+The trickiest idea here is that the services are “independently deployable.”
+*Independently deployable* components of software have been around for a long time in lots of different contexts, but now they are part of the definition of an architectural style and a central part.
+This is the key defining characteristic of microservices without this idea; they don’t introduce anything new. *[c]*
+
 Microservices are an organization de-coupling strategy.
 
 - A microservice can be **deployed independently** of the rest of the system.
