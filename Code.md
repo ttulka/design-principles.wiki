@@ -326,4 +326,5 @@ Imperative style technically can't be combined with declarative. Once you start 
 - [The broken promise of re-use](https://blog.codecentric.de/en/2015/10/the-broken-promise-of-re-use/)
 - [Reusability Fallacy](https://www.ufried.com/blog/reusability_fallacy_1/)
 - [Falsehoods Programmers Believe About Names](https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names)
+- [CUPID properties of code for humans](https://dannorth.net/2022/02/10/cupid-for-joyful-coding/)
 - https://quickref.dev
