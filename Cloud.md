@@ -103,6 +103,36 @@ Principles for building software-as-a-service.
 - Scale horizontally (distribute big resources among more smaller)
 - Automate changes in architecture and infrastructure
 
+## Digital Transformation
+
+Adopting new technology is fairly easy. Adjusting your way of thinking and working takes much more time. *[a]*
+
+Digital companies like FAANG have changed the existing business model, not only the medium.
+
+Organizations don't transform by sticking new labels on existing structures. *[a]*
+
+Digital companies don't have the luxury of a well-defined target picture. Rather, they live in a world of constant change. *[a]*
+
+Instead of being a good guesser, companies need to be fast learners so that they can figure out quickly what works and what doesn't. *[a]*
+
+Organizations that look at the cloud from an infrastructure point of view, seeing servers, storage, and network, will thus miss out on the key benefits of cloud platforms. Instead, organizations should take an application-centric view on their cloud strategy. *[a]*
+
+Moving to the cloud with your old way of working is the cardinal sin of cloud migration: you'll get yet another data center. *[a]*
+
+A cloud strategy's objective should not be limited to getting existing applications to run in the cloud somehow. Rather, applications should measurably benefit from running in the cloud; for example, by scaling horizontally or becoming resilient thanks to a globally distributed deployment. *[a]*
+
+People who sell you stuff will promote an ideal that's rare and difficult, if not impossible, to achieve. *[a]*
+
+It's best to first get things rolling, perhaps with fewer constraints and more handholding than desired, and then define governance based on what has been learned. *[a]*
+
+Folks coming from a digital company know the target picture but they don't know the path, especially from your starting point. *[a]*
+
+The friction that's likely to exist in the organization equates to everyone wading knee-deep in the mud. In such an environment a superstar sprinter won't be moving a whole lot faster than the rest of the folks. Instead, they will grow frustrated and soon leave. *[a]*
+
+Don't build elaborate APIs that mimic the back-end system's design. Instead, build consumer-driven APIs that provide the services in a format that the front-ends prefer.  *[a]*
+
+Interfaces should reflect where we are heading, not where we came from.
+
 ## Multi-Tenancy Patterns
 ```
 +------+ +------+     +------+ +------+     +---------------+
