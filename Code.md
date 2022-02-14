@@ -127,6 +127,8 @@ Separation of concerns is really a specific take on modularity and cohesion. *[c
 
 ## Reuse
 
+Reuse is a dangerous word because it describes components that were designed to be widely used but aren't. (Gregor Hohpe)
+
 **Reusability**
 
 Reusability means tight coupling. 
