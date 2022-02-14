@@ -121,6 +121,8 @@ Moving to the cloud with your old way of working is the cardinal sin of cloud mi
 
 A cloud strategy's objective should not be limited to getting existing applications to run in the cloud somehow. Rather, applications should measurably benefit from running in the cloud; for example, by scaling horizontally or becoming resilient thanks to a globally distributed deployment. *[a]*
 
+You should be cautious not to transform your existing operating model to the cloud. Instead, you need to bring some elements of the cloud operating model to your environment. *[a]*
+
 People who sell you stuff will promote an ideal that's rare and difficult, if not impossible, to achieve. *[a]*
 
 It's best to first get things rolling, perhaps with fewer constraints and more handholding than desired, and then define governance based on what has been learned. *[a]*
@@ -132,6 +134,18 @@ The friction that's likely to exist in the organization equates to everyone wadi
 Don't build elaborate APIs that mimic the back-end system's design. Instead, build consumer-driven APIs that provide the services in a format that the front-ends prefer.  *[a]*
 
 Interfaces should reflect where we are heading, not where we came from.
+
+The most expensive server is the one that's not doing anything. Even at a 30% discount. *[a]*
+
+Ways to split a hybrid cloud:
+1. Tier: Front vs Back
+1. Generation: New vs Old
+1. Criticality: Non-critical vs Critical
+1. Life Cycle: Development vs Production
+1. Data classification: Non-sensitive vs Sensitive
+1. Data freshness: Backup vs Operational
+1. Operational state: Disaster Recovery vs Business as usual
+1. Workload demand: Burst vs Steady
 
 ## Multi-Tenancy Patterns
 ```
