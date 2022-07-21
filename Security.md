@@ -123,7 +123,7 @@ Best used by server-side apps where the source code isn't publicly exposed (like
 
 The server-side app requires an end user, however, because it relies on interaction with the end user's web browser, which redirects the user and then receives the authorization code.
 
-![Authorization Code Flow](https://developer.okta.com/img/oauth_auth_code_flow.png)
+![Authorization Code Flow](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/oauth_auth_code_flow.png)
 
 The extra step of exchanging an authorization code and client secret for an access token is added to make the flow more secure, as all the other steps are done via the less secure front channel. This exchange is performed via the back channel. The client secret is never transmitted via a front channel.
 
@@ -139,7 +139,7 @@ The PKCE-enhanced Authorization Code flow requires your application to generate 
 
 When the authorization code is sent in the access token request, the code verifier is sent as part of the request. The authorization server recomputes the challenge from the verifier using an agreed-upon hash algorithm and then compares that. If the two code challenges and verifier match, then it knows that both requests were sent by the same client.
 
-![Authorization Code Flow with PKCE](https://developer.okta.com/img/authorization/oauth-auth-code-pkce-grant-flow.png)
+![Authorization Code Flow with PKCE](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/oauth-auth-code-pkce-grant-flow.png)
 
 ### Implicit Flow 
 
@@ -165,7 +165,7 @@ It requires that the client can store a client secret and can be trusted with th
 
 It doesn't require redirects like the Authorization Code or Implicit flows, and involves a single authenticated call to the /token endpoint.
 
-![Resource Owner Password Flow](https://developer.okta.com/img/authorization/oauth-password-grant-flow.png)
+![Resource Owner Password Flow](https://raw.githubusercontent.com/ttulka/design-principles/master/assets/oauth-password-grant-flow.png)
 
 ## OpenID Connect
 
