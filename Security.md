@@ -139,7 +139,7 @@ The PKCE-enhanced Authorization Code flow requires your application to generate 
 
 When the authorization code is sent in the access token request, the code verifier is sent as part of the request. The authorization server recomputes the challenge from the verifier using an agreed-upon hash algorithm and then compares that. If the two code challenges and verifier match, then it knows that both requests were sent by the same client.
 
-![Authorization Code Flow with PKCE](https://developer.okta.com/img/oauth_auth_code_flow_pkce.png)
+![Authorization Code Flow with PKCE](https://developer.okta.com/img/authorization/oauth-auth-code-pkce-grant-flow.png)
 
 ### Implicit Flow 
 
@@ -153,7 +153,7 @@ The client must be capable of interacting with the resource owner's user agent a
 
 Because it is intended for less-trusted clients, the Implicit flow doesn't support refresh tokens.
 
-![Implicit Flow](https://developer.okta.com/img/oauth_implicit_flow.png)
+![Implicit Flow](https://developer.okta.com/img/authorization/oauth-implicit-grant-flow.png)
 
 ### Resource Owner Password Flow
 
@@ -165,7 +165,7 @@ It requires that the client can store a client secret and can be trusted with th
 
 It doesn't require redirects like the Authorization Code or Implicit flows, and involves a single authenticated call to the /token endpoint.
 
-![Resource Owner Password Flow](https://developer.okta.com/img/oauth_password_flow.png)
+![Resource Owner Password Flow](https://developer.okta.com/img/authorization/oauth-password-grant-flow.png)
 
 ## OpenID Connect
 
