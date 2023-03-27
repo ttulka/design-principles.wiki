@@ -60,3 +60,4 @@ Event sourcing is an implementation strategy for the persistence of state, e.g. 
 - Events in Microservices World: https://m.youtube.com/watch?v=kyNL7yCvQQc 
 - Event thinking microservices: https://www.infoq.com/news/2019/10/event-thinking-microservices/
 - Temporal Modeling: https://youtu.be/KNqOWT0lOYY
+- [Event driven Hello World program](https://foojay.io/today/event-driven-hello-world-program/)
