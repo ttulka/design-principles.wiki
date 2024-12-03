@@ -82,6 +82,8 @@ Simplicity is often not an easy goal to achieve. Programmers love complexity, so
 
 Changes make implicit complexity explicit. *[g]*
 
+Strategy refers to the "what", while tactics cover the "how". *[g]*
+
 - Architecture evolves with the time: *how it is* (documentation) --> *how it should be* (plan).
   - Architecture (design and implementation) is an iterative process.
 - Every decision is always made in a context.
