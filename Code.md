@@ -40,6 +40,8 @@ It is a mistake to optimize code to reduce typing. We are optimizing for the wro
 
 The problem complexity defines the essential complexity. The solution complexity cannot be lower than the problem complexity. Otherwise, the solution would not solve the problem. Ideally, the solution complexity equals the problem complexity. In that case, we do not have any accidental complexity.
 
+Changes make implicit complexity explicit. *[d]*
+
 Symptoms of complexity:
 1. *Change amplification*: Simple change requires code modifications in many different places.
 2. *Cognitive load*: How much a developer needs to know in order to complete a task.
@@ -308,6 +310,7 @@ Imperative style technically can't be combined with declarative. Once you start 
 - Robert C. Martin: Clean Architecture *[a]*
 - Thomas, Hunt: The Pragmatic Programmer *[b]* 
 - David Farley: Modern Software Engineering *[c]*
+- Vlad Khononov: Balancing Coupling in Software Design *[d]*
 - Neal Ford: Functional Thinking
 - https://pragprog.com/articles/tell-dont-ask
 - Jez Humble: Continuous Delivery
