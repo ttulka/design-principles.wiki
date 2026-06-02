@@ -104,7 +104,8 @@ allowing for smaller failures along the way.* [1]
 
 *It’s not the customer’s job to solve their own problems. It’s your job to ask them the right questions.* [1]
 
-<img width="500" alt="Knowns and unknowns" src="https://github.com/user-attachments/assets/4fecd4a1-d63c-429b-a74c-1db7ace5eae9" />
+<img width="200" alt="Knowns and unknowns" src="https://github.com/user-attachments/assets/4fecd4a1-d63c-429b-a74c-1db7ace5eae9" />
+
 - *Known knowns*: facts that you gather from data or critical requirements from customers
 - *Known unknowns*: clarified enough that you know which question to ask. They are assumptions that you want to test, data points that you can investigate, or problems that you can identify and explore
 - *Unknown knowns*: intuitions; experiment and validate to avoid biases
