@@ -46,6 +46,8 @@ they do for the customer or user that has the value—solving a problem, for exa
 or fulfilling a desire or need. Doing this repeatedly and reliably is what
 guides a company to success.* [1]
 
+*It doesn’t matter how good your engineering team is if they are not given something worthwhile to build.* [2]
+
 ### Strategy
 
 *A good strategy is not a plan; it’s a framework that helps you make decisions.
@@ -164,6 +166,11 @@ good, but we need to remember that this is not the only measure of success. So
 we need other ways to help us communicate and talk about progress at different
 levels.* [1]
 
+*Confidence is an important trait because the entire product team,
+executive team, and sales organization is looking to the product manager
+to convince them that what they are investing their time and money and
+careers in will be successful, and that the vision is a good one.* [2]
+
 ### Product manager
 
 **Product managers** are responsible for the *why*? Why are we building this? How does it deliver value to our customers? How does it help meet the goals of the business? 
@@ -208,6 +215,13 @@ product management is not dependent on Scrum. This role should exist with any
 framework or process, and companies need to understand that in order to set
 their people up for success.* [1]
 
+The problem of splitting the role of product manager into two people 
+(such as PM, high-level product requirements; and PO, low-level, technical, product requirements) 
+is that neither person truly owns the product and, more
+importantly, neither person feels nor behaves like they are ultimately
+responsible for the product. Further, you cannot define high-level requirements
+independent of detailed requirements and especially the user experience. 
+
 *Agile methodologies distribute the responsibilities of the project manager
 across the team. These cross-functional teams have all the key players dedicated
 to ship a feature, so less coordination is needed across departments. Thus,
@@ -243,3 +257,4 @@ Product managers don’t feel like they can say no because of the potential for 
 
 ## References
 - [1] Escaping the Build Trap: Melissa Perri
+- [2] Inspired by Marty Cagan
