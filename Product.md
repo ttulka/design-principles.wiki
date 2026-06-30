@@ -2,6 +2,13 @@
 
 **Outcomes** are the things that result when we finally deliver those features and the customer problems are solved. True value is realized in these outcomes, both for the business and for the user or customer.
 
+*We spend most of our time talking about outputs. So, it’s not
+surprising that we tend to confuse the two. Even when teams intend to choose an
+outcome, they often fall into the trap of selecting an output. I see teams set their
+outcome as “Launch an Android app” instead of “Increase mobile engagement”.* [3]
+
+*Make sure your outcome represents a number even if you aren’t sure yet how to measure it.* [3]
+
 ## The build trap
 
 - Measuring output, the number of things being produced, instead of the value associated with the outcome
@@ -17,9 +24,36 @@
 
 <img width="300" alt="The product death cycle" src="https://github.com/user-attachments/assets/bc8a6521-632c-462f-a02b-bf23771eb853" />
 
-*It’s not the customer’s job to come up
-with their own solutions. That is your job. You need to deeply understand their
-problems and then determine the best solutions for them.* [1]
+*Customers don’t always know what they want. Most aren’t well-versed in technology. 
+Nor do they have time to dream up what’s possible. That’s our job.* [3]
+
+*It’s not the customer’s job to come up with their own solutions. 
+That is your job. You need to deeply understand their problems and then determine the best solutions for them.* [1]
+
+*You can’t simply ask your customers about their
+behavior and expect to get an accurate answer. Most will obligingly give you what
+sounds like a reasonable answer. But you won’t know if they are telling you about
+their »ideal« behavior or their »actual« behavior. Nor will you know if they are simply
+telling you a coherent story that sounds true but isn’t true in practice.* [3]
+
+*The purpose of customer interviewing is not to ask your customers what you
+should build. Instead, the purpose of an interview is to discover and explore
+opportunities. Remember, opportunities are customer needs, pain points, and
+desires. They are opportunities to intervene in your customers’ lives in a positive way.* [3]
+
+*Since we can’t ask our customers direct questions about their behavior, the best
+way to learn about their needs, pain points, and desires is to ask them to share
+specific stories about their experience. You’ll need to translate your research
+questions into interview questions that elicit these stories. Memories about recent
+instances are more reliable than our generalizations about our own behavior or our
+answers to direct questions.
+Instead of asking, “What criteria do you use when purchasing a pair of
+jeans?”—a direct question that encourages our participant to speculate about their
+behavior—we want to ask, “Tell me about the last time you purchased a pair of
+jeans.” The story will help us uncover what criteria our participant used when
+purchasing a pair of jeans, but because the answer is situated in a specific instance
+(an actual time when they bought jeans), it will reflect their actual behavior, not
+their perceived behavior.* [3]
 
 *Waiters are reactive thinkers, not strategic thinkers. they are not focused on the "why", 
 they tend to focus a lot on the "when". There’s usually an
@@ -33,6 +67,10 @@ focus on their problems instead of your own solutions. Fall in love with those
 problems. Also, go seek out data to prove and validate your ideas. Turn to concrete
 evidence, rather than opinions.* [1]
 
+*The focus on outcomes at the cost of the customer is not uncommon. At many companies, there is a tension between
+business needs and customer needs. When you get bombarded with a handful of
+ads before you can start reading a newspaper article, it’s because the newspaper
+prioritized their need for ad revenue over the reader’s need for a pleasant reading experience.* [3]
 
 ## Product-led 
 - Focus on *why*
@@ -40,11 +78,28 @@ evidence, rather than opinions.* [1]
 - Producing value for customers, hitting business goals, and innovating against competitors OVER shipping more software
 - Iterating on shipped features to collect user feedback and improve, learn continuously
 - Understanding the market and how the business works, the vision and goal of the company, empathy for the users and their needs
+- Focusing on the *opportunity* space (problem space + desire space) rather than on the solution space
 
 *Products and services are not inherently valuable. It’s what
 they do for the customer or user that has the value—solving a problem, for example,
 or fulfilling a desire or need. Doing this repeatedly and reliably is what
 guides a company to success.* [1]
+
+*Opportunities are solutions in disguise. Often in an interview, your
+customer will ask for solutions. Sometimes they will even sound like opportunities.
+For example, you might hear a customer say, “I wish I could fast-forward through
+commercials.” You might be tempted to capture this as an opportunity. However,
+this is really a solution request. The easiest way to distinguish between an
+opportunity and a solution is to ask, “Is there more than one way to address this
+opportunity?” In this example, the only way to allow people to fast-forward
+through commercials is to offer a fast-forward solution. This isn’t an opportunity at
+all. Instead, we want to uncover the implied opportunity. Maybe it’s as simple as,
+“I don’t like commercials.” Why does this reframing help? If we then ask, “How
+might we address ‘I don’t like commercials’?” we can generate several options. We
+can create more entertaining commercials—like those we see during the Super
+Bowl. We can allow you to fast-forward through commercials like the customer
+suggested. Or we can offer a commercial-free subscription. An opportunity should
+have more than one potential solution. Otherwise, it’s simply a solution in disguise.* [3]
 
 *It doesn’t matter how good your engineering team is if they are not given something worthwhile to build.* [2]
 
@@ -113,6 +168,18 @@ allowing for smaller failures along the way.* [1]
 - *Unknown knowns*: intuitions; experiment and validate to avoid biases
 - *Unknown unknowns*: the moments of surprise that need to be discovered
 
+*Instead of framing our decisions as “whether or not” decisions, develop a “compare and contrast” mindset. Instead of asking,
+“Should we solve this customer need?” we’ll ask, “Which of these customer needs
+is most important for us to address right now?” We’ll compare and contrast our
+options. Instead of falling in love with our first idea, we’ll ask, “What else could
+we build?” or “How else might we address this opportunity?”* [3]
+
+*When you are asked to deliver a specific solution, work backward. Take the
+time to consider, “If our customers had this solution, what would it do for them?”
+If you are talking to customers regularly, ask them. Try to uncover the implied
+opportunity. Even if it’s a wild guess, starting to consider customer needs, pain
+points, and desires will help you deliver a better solution.* [3]
+
 ### Start with Why
 - Why even do this project?
 - What’s the desired result that we hope to achieve here?
@@ -155,6 +222,8 @@ doing first. When you think of building and releasing that first version of the 
 you need to consider the trade-offs between the amount of value you can capture
 with the scope of the release and the time it takes to get it out the door. It’s an
 optimization problem. [1]
+
+*Assess opportunities using the following criteria: opportunity sizing, market factors, company factors, and customer factors.* [3]
 
 *One main reason companies fail to make a transition,
 it’s the lack of leadership buy-in to move to an outcome-oriented company. Leaders
@@ -255,6 +324,16 @@ action, and then fund those decisions.* [1]
 Stakeholders and management use them to just usher their own ideas through. 
 Product managers don’t feel like they can say no because of the potential for strong backlash.* [1]
 
+*Brainstorming groups are subject to what they call “the
+illusion of group productivity.” This is a phenomenon in which groups
+overestimate their performance. They also report high levels of satisfaction with
+their work despite their lesser performance. Individuals generating ideas alone still
+generated more ideas, more diverse ideas, and more original ideas than
+brainstorming groups. The individuals simply had to work harder to get there.
+However, since the brainstorming groups spent less time stuck, their perception
+was that their performance was higher.* [3]
+
 ## References
 - [1] Escaping the Build Trap: Melissa Perri
 - [2] Inspired by Marty Cagan
+- [3] Continuous Discovery Habits by Teresa Torres
